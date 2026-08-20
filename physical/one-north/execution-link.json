@@ -1,0 +1,9 @@
+{
+  "baseline_id": "tree-baseline-QTSZ08-v1",
+  "execution_case_id": "QTSZ08__Balanced__baseline",
+  "selected_alternative": "Balanced",
+  "execution_id": "mx-mt0b6m3l-4",
+  "record_hash": "72c173a696741432f5f533285ab64e767a375e56f78f04e1e2002a449c3950de",
+  "binding": {"physical_quantity":"tree_shade_proxy_score", "value":0.6, "model_node":"input.treeShade"},
+  "downstream_required_nodes": ["derived.treeGreen", "derived.greenMitigation", "intervention.shading_+_trees.fit", "intervention.shading_+_trees.contribution.green", "aggregate.coreScore", "aggregate.auxScore", "aggregate.mean", "risk.score", "rank.formalRisk"]
+}

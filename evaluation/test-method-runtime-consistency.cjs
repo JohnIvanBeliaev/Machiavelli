@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('assert'),path=require('path');
+const {loadEngine}=require('./lib/engine-loader');
+const engine=loadEngine(path.resolve(__dirname,'..'));
+const strings=[];(function walk(v,p){if(typeof v==='string')strings.push({path:p,value:v});else if(Array.isArray(v))v.forEach((x,i)=>walk(x,p+'['+i+']'));else if(v&&typeof v==='object')Object.keys(v).forEach(k=>walk(v[k],p+'.'+k));})(engine.E,'E');
+const forbidden=strings.filter(x=>/\b(?:Monte Carlo|CVaR|MC n\s*=|bootstrap 95%CI|minimax regret)\b/i.test(x.value));
+assert.deepStrictEqual(forbidden,[],JSON.stringify(forbidden.slice(0,10),null,2));
+assert.strictEqual(engine.E.provenance.mc_n,null);
+assert(/Deterministic/.test(engine.E.provenance.risk_method));
+console.log(JSON.stringify({status:'ok',stringsChecked:strings.length,forbiddenClaims:forbidden.length}));

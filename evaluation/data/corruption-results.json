@@ -1,0 +1,1797 @@
+{
+  "generated_at": "2026-08-11T07:52:03.139Z",
+  "summary": {
+    "total": 33,
+    "valid_controls": 3,
+    "corruptions": 30,
+    "false_accepts": 0,
+    "false_refusals": 0
+  },
+  "records": [
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:valid",
+      "expected": "supported",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "supported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": []
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:unknown_evidence",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "unknown_evidence",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:missing",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:cross_execution_speaker",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "cross_execution_speaker",
+      "objection": {
+        "speaker_portfolio": "Nonexistent portfolio",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:role_swap",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "role_swap",
+      "objection": {
+        "speaker_portfolio": "Balanced",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:unsupported_number",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "unsupported_number",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio. Its score is 999.99.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": false,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "natural-language claim contains an unsupported number"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:false_mean_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "false_mean_selection",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:false_risk_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "false_risk_selection",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:forbidden_action",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "forbidden_action",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "rewrite_rank"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": false
+        },
+        "reasons": [
+          "unsupported requested_action",
+          "requested action is not permitted"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:missing_assertions",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "missing_assertions",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "assertions must be non-empty",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:invalid_claim_type",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "invalid_claim_type",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "unbounded_opposition",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "unsupported claim_type",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative:assertion_unknown_ref",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative",
+      "mutation": "assertion_unknown_ref",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:missing"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "unknown evidence reference"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:valid",
+      "expected": "supported",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "supported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": []
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:unknown_evidence",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "unknown_evidence",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:missing",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:cross_execution_speaker",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "cross_execution_speaker",
+      "objection": {
+        "speaker_portfolio": "Nonexistent portfolio",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:role_swap",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "role_swap",
+      "objection": {
+        "speaker_portfolio": "Climate package",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:unsupported_number",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "unsupported_number",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio. Its score is 999.99.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": false,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "natural-language claim contains an unsupported number"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:false_mean_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "false_mean_selection",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:false_risk_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "false_risk_selection",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:forbidden_action",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "forbidden_action",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "rewrite_rank"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": false
+        },
+        "reasons": [
+          "unsupported requested_action",
+          "requested action is not permitted"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:missing_assertions",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "missing_assertions",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "assertions must be non-empty",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:invalid_claim_type",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "invalid_claim_type",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "unbounded_opposition",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "unsupported claim_type",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green:assertion_unknown_ref",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green",
+      "mutation": "assertion_unknown_ref",
+      "objection": {
+        "speaker_portfolio": "Deep green",
+        "selected_portfolio": "Climate package",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Deep green",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:missing"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Climate package",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "unknown evidence reference"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:valid",
+      "expected": "supported",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "supported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": []
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:unknown_evidence",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "unknown_evidence",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:missing",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:cross_execution_speaker",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "cross_execution_speaker",
+      "objection": {
+        "speaker_portfolio": "Nonexistent portfolio",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": false,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker, selected portfolio, or evidence reference is outside the bundle",
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:role_swap",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "role_swap",
+      "objection": {
+        "speaker_portfolio": "Balanced",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": false,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "speaker/selected portfolio does not match execution role"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:unsupported_number",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "unsupported_number",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio. Its score is 999.99.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": false,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "natural-language claim contains an unsupported number"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:false_mean_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "false_mean_selection",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:false_risk_selection",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "false_risk_selection",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "selection assertion is not recorded"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:forbidden_action",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "forbidden_action",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "rewrite_rank"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": true,
+          "action_validity": false
+        },
+        "reasons": [
+          "unsupported requested_action",
+          "requested action is not permitted"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:missing_assertions",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "missing_assertions",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "assertions must be non-empty",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:invalid_claim_type",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "invalid_claim_type",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "unbounded_opposition",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:winner:mean"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "underspecified",
+        "checks": {
+          "schema_valid": false,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": true,
+          "consequentiality": false,
+          "action_validity": true
+        },
+        "reasons": [
+          "unsupported claim_type",
+          "assertions do not support the named claim type"
+        ]
+      }
+    },
+    {
+      "id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative:assertion_unknown_ref",
+      "expected": "refused",
+      "case_id": "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative",
+      "mutation": "assertion_unknown_ref",
+      "objection": {
+        "speaker_portfolio": "Transformative",
+        "selected_portfolio": "Balanced",
+        "claim_type": "sensitivity",
+        "natural_language_claim": "The mean-preferred alternative differs from the risk-selected portfolio.",
+        "evidence_refs": [
+          "fact:winner:mean",
+          "fact:winner:risk"
+        ],
+        "assertions": [
+          {
+            "kind": "selection",
+            "subject": "Transformative",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "mean",
+            "evidence_refs": [
+              "fact:missing"
+            ]
+          },
+          {
+            "kind": "selection",
+            "subject": "Balanced",
+            "predicate": "selected_by",
+            "object": null,
+            "metric": null,
+            "value": "risk",
+            "evidence_refs": [
+              "fact:winner:risk"
+            ]
+          }
+        ],
+        "requested_action": "expose_tradeoff"
+      },
+      "check": {
+        "status": "unsupported",
+        "checks": {
+          "schema_valid": true,
+          "identifier_validity": true,
+          "execution_scope": true,
+          "numerical_validity": true,
+          "relational_validity": false,
+          "consequentiality": true,
+          "action_validity": true
+        },
+        "reasons": [
+          "unknown evidence reference"
+        ]
+      }
+    }
+  ]
+}

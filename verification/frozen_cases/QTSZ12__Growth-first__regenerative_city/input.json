@@ -1,0 +1,723 @@
+{
+  "case_id": "QTSZ12__Growth-first__regenerative_city",
+  "subzone_id": "QTSZ12",
+  "scenario_id": "regenerative_city",
+  "priority_profile_id": "Growth-first",
+  "alternatives": {
+    "Climate package": [
+      "Shading + trees",
+      "Cool roof",
+      "Green corridors"
+    ],
+    "Energy package": [
+      "HVAC upgrade",
+      "Smart controls",
+      "Envelope retrofit"
+    ],
+    "Deep green": [
+      "Shading + trees",
+      "Green corridors",
+      "Cool roof",
+      "District cooling"
+    ],
+    "Balanced": [
+      "Smart controls",
+      "Shading + trees",
+      "HVAC upgrade",
+      "Mixed-use zoning"
+    ],
+    "Quick wins": [
+      "Smart controls",
+      "Cool roof"
+    ],
+    "Transformative": [
+      "District cooling",
+      "HVAC upgrade",
+      "Green corridors",
+      "Envelope retrofit"
+    ]
+  },
+  "criterion_values": {
+    "eui": 129.3,
+    "carbon": 63.3,
+    "heat": 28.2,
+    "green": 17.8,
+    "access": 0.666,
+    "density": 0.239,
+    "equity": 0.595,
+    "economy": 0.544
+  },
+  "declared_parameters": {
+    "priority_weights": {
+      "eui": 5,
+      "carbon": 5,
+      "heat": 5,
+      "green": 5,
+      "access": 15,
+      "density": 20,
+      "equity": 5,
+      "economy": 40
+    },
+    "scenario": {
+      "label": "Regenerative City",
+      "source_short": "CLC-Ramboll Urban Lab 2024",
+      "note": "CLC-Ramboll regenerative city frame: nature-positive, low-carbon, resilient, and more reversible by design than infrastructure-heavy lock-in pathways.",
+      "weight_override": {
+        "green": 22,
+        "carbon": 18,
+        "heat": 15,
+        "equity": 15,
+        "access": 12,
+        "eui": 8,
+        "density": 6,
+        "economy": 4
+      },
+      "kpi_boost": {
+        "green": 1.18,
+        "carbon": 1.12,
+        "heat": 1.08,
+        "equity": 1.1,
+        "access": 1.04,
+        "eui": 0.96,
+        "density": 0.9,
+        "economy": 0.9
+      },
+      "green_gap_bonus": 0.12,
+      "lock_penalty_multiplier": 1.35
+    },
+    "interventions": {
+      "HVAC upgrade": {
+        "eui_pct": [
+          -25,
+          -17.5,
+          -12
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": true,
+        "source": "BCA Republic Plaza 17.5%; range 12–25%"
+      },
+      "Smart controls": {
+        "eui_pct": [
+          -25,
+          -20,
+          -12
+        ],
+        "heat_delta": [
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "Mughal 2020 thermostat shift"
+      },
+      "Shading + trees": {
+        "eui_pct": [
+          -8,
+          -5,
+          -2
+        ],
+        "heat_delta": [
+          -2.8,
+          -2.2,
+          -1.5
+        ],
+        "green_delta": [
+          4,
+          3,
+          1.5
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "CFD SG: -2.2°C measured, NParks"
+      },
+      "Cool roof": {
+        "eui_pct": [
+          -5,
+          -3,
+          -1
+        ],
+        "heat_delta": [
+          -2.5,
+          -1.3,
+          -0.8
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "Mughal 2020: -1.3°C air temp"
+      },
+      "District cooling": {
+        "eui_pct": [
+          -40,
+          -30,
+          -20
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "vhigh",
+        "lock": true,
+        "source": "BCA: up to 40% savings"
+      },
+      "Green corridors": {
+        "eui_pct": [
+          -4,
+          -2,
+          -0.5
+        ],
+        "heat_delta": [
+          -2.2,
+          -1.8,
+          -1
+        ],
+        "green_delta": [
+          3,
+          2,
+          1
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "SMU 2024: park cool island 300m"
+      },
+      "Envelope retrofit": {
+        "eui_pct": [
+          -20,
+          -15,
+          -8
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": false,
+        "source": "BCA: double-glazing + insulation"
+      },
+      "Mixed-use zoning": {
+        "eui_pct": [
+          0,
+          0,
+          0
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "URA density/access",
+        "access_bonus": 0.15,
+        "equity_bonus": 0.12
+      }
+    },
+    "city_stats": {
+      "n": 988,
+      "median": 173.9,
+      "mean": 221.5,
+      "p10": 69.7,
+      "p25": 111.6,
+      "p75": 262.9,
+      "p90": 436.8,
+      "p95": 546.4
+    },
+    "density_to_heat_coefficient": 0.25
+  },
+  "context": {
+    "eui_n": 26,
+    "summary": {
+      "code": "QTSZ12",
+      "subzone": "KENT RIDGE",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1826849,
+      "building_count": 26,
+      "median_eui": 129.3,
+      "median_carbon": 63.3,
+      "median_gpr": 1.2,
+      "total_gfa": 632653,
+      "dominant_typology": "Office",
+      "dominant_zoning": "BUSINESS PARK",
+      "typology_counts": {
+        "Office": 21,
+        "Mixed Development": 1,
+        "Other Education Institution": 1,
+        "Residential": 1,
+        "Univerisity": 1,
+        "Educational Institution": 1
+      },
+      "zoning_counts": {
+        "BUSINESS PARK": 21,
+        "RESIDENTIAL": 2,
+        "CIVIC & COMMUNITY INSTITUTION": 1,
+        "RESERVE SITE": 1,
+        "PARK": 1
+      },
+      "district_counts": {
+        "Science Park": 19,
+        "City-wide": 6,
+        "One North": 1
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 19,
+      "green_mark_bca_matched_count": 12,
+      "green_mark_bca_share": 0.462,
+      "green_mark_per_100_bca": 73.1,
+      "green_mark_awards": {
+        "GoldPlus": 8,
+        "Platinum": 7,
+        "Gold": 2,
+        "Certified": 2
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 15,
+      "green_mark_high_award_share": 0.789,
+      "green_mark_readiness_score": 0.702,
+      "green_mark_sample_names": [
+        "National Community Leadership Institute",
+        "DNV Technology Centre",
+        "DSO National Laboratories (Phase 2)",
+        "DNV GL Technology Centre",
+        "Singapore Science Park 1",
+        "Cintech II",
+        "Cintech III",
+        "DSO National Laboratories"
+      ],
+      "tree_count": 4410,
+      "trees_per_ha": 24.14,
+      "trees_per_sqkm": 2414,
+      "tree_mean_height_m": 11.4,
+      "tree_median_height_m": 12,
+      "tree_median_age_yr": 4,
+      "large_tree_count": 1183,
+      "xs_tree_count": 1569,
+      "large_tree_share": 0.268,
+      "xs_tree_share": 0.356,
+      "tall_tree_share": 0.509,
+      "tree_species_count": 352,
+      "dominant_tree_name": "Tembusu Hutan",
+      "dominant_tree_species": [
+        {
+          "species_id": "1602",
+          "count": 412,
+          "name": "Cyrtophyllum fragrans",
+          "common_name": "Tembusu Hutan"
+        },
+        {
+          "species_id": "1763",
+          "count": 339,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1666",
+          "count": 182,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1867",
+          "count": 162,
+          "name": "Syzygium grande",
+          "common_name": "Jembah"
+        },
+        {
+          "species_id": "1686",
+          "count": 137,
+          "name": "Khaya senegalensis",
+          "common_name": "Bisselon"
+        }
+      ],
+      "tree_maturity_score": 1,
+      "tree_shade_proxy_score": 0.824,
+      "urban_type": "employment / mixed-use"
+    },
+    "spatial": {
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "subzone_code": "QTSZ12",
+      "subzone": "KENT RIDGE",
+      "dominant_zoning": "BUSINESS PARK",
+      "dominant_typology": "Office",
+      "hdb_building_count": 0,
+      "total_gfa": 632653,
+      "access": 0.666,
+      "green": 17.8,
+      "dist_mrt_median": 634,
+      "health_score_mean": 0.68,
+      "household_electricity_kwh_month": 362.9,
+      "residential_energy_exposure_score": 0,
+      "tree_count": 4410,
+      "trees_per_ha": 24.14,
+      "tree_maturity_score": 1,
+      "tree_shade_proxy_score": 0.824,
+      "dominant_tree_name": "Tembusu Hutan",
+      "green_mark_count": 19,
+      "green_mark_bca_share": 0.462,
+      "green_mark_high_award_share": 0.789,
+      "green_mark_readiness_score": 0.702,
+      "external": {
+        "lst_mean_c": null,
+        "lst_p90_c": null,
+        "ndvi_mean": 0,
+        "hdb_old_stock_share": 0,
+        "hdb_mean_max_floor": null,
+        "resale_market_pressure": 0,
+        "resale_psm_recent": null,
+        "bca_disclosure_buildings": 0,
+        "bca_disclosure_coverage_share": 0,
+        "bca_aircon_share_mean": 0,
+        "bca_occupancy_mean": 0,
+        "bca_chiller_age_norm": 0,
+        "bca_watercooled_share": 0,
+        "bca_led_share": 0,
+        "bca_solar_pv_share": 0,
+        "bca_disclosure_gfa_sum": 0
+      },
+      "heat_components": {
+        "built_form": 0.212,
+        "anthropogenic": 0.2,
+        "mitigation": 0.662,
+        "vulnerability": 0.032,
+        "open_cooling": 0.885,
+        "lst_anchor": 0,
+        "risk": 0
+      },
+      "explainability": {
+        "green_before_tree_blend": 8.655000000000001,
+        "tree_green": 29.072,
+        "green_tree_blend_raw": 17.84265,
+        "green_after_tree_blend": 17.8,
+        "green_ndvi_blend_raw": 12.816,
+        "green_final": 17.8,
+        "heat_risk_base": 0,
+        "heat_risk_final": 0,
+        "heat_final": 28.2,
+        "fallbacks": {
+          "eui": {
+            "used": false,
+            "value": 129.3
+          },
+          "access": {
+            "used": false,
+            "value": 0.666
+          },
+          "green": {
+            "used": false,
+            "value": 17.8
+          },
+          "health": {
+            "used": true,
+            "value": 0.68
+          }
+        }
+      }
+    }
+  },
+  "raw_observations": {
+    "summary": {
+      "code": "QTSZ12",
+      "subzone": "KENT RIDGE",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1826849,
+      "building_count": 26,
+      "median_eui": 129.3,
+      "median_carbon": 63.3,
+      "median_gpr": 1.2,
+      "total_gfa": 632653,
+      "dominant_typology": "Office",
+      "dominant_zoning": "BUSINESS PARK",
+      "typology_counts": {
+        "Office": 21,
+        "Mixed Development": 1,
+        "Other Education Institution": 1,
+        "Residential": 1,
+        "Univerisity": 1,
+        "Educational Institution": 1
+      },
+      "zoning_counts": {
+        "BUSINESS PARK": 21,
+        "RESIDENTIAL": 2,
+        "CIVIC & COMMUNITY INSTITUTION": 1,
+        "RESERVE SITE": 1,
+        "PARK": 1
+      },
+      "district_counts": {
+        "Science Park": 19,
+        "City-wide": 6,
+        "One North": 1
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 19,
+      "green_mark_bca_matched_count": 12,
+      "green_mark_bca_share": 0.462,
+      "green_mark_per_100_bca": 73.1,
+      "green_mark_awards": {
+        "GoldPlus": 8,
+        "Platinum": 7,
+        "Gold": 2,
+        "Certified": 2
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 15,
+      "green_mark_high_award_share": 0.789,
+      "green_mark_readiness_score": 0.702,
+      "green_mark_sample_names": [
+        "National Community Leadership Institute",
+        "DNV Technology Centre",
+        "DSO National Laboratories (Phase 2)",
+        "DNV GL Technology Centre",
+        "Singapore Science Park 1",
+        "Cintech II",
+        "Cintech III",
+        "DSO National Laboratories"
+      ],
+      "tree_count": 4410,
+      "trees_per_ha": 24.14,
+      "trees_per_sqkm": 2414,
+      "tree_mean_height_m": 11.4,
+      "tree_median_height_m": 12,
+      "tree_median_age_yr": 4,
+      "large_tree_count": 1183,
+      "xs_tree_count": 1569,
+      "large_tree_share": 0.268,
+      "xs_tree_share": 0.356,
+      "tall_tree_share": 0.509,
+      "tree_species_count": 352,
+      "dominant_tree_name": "Tembusu Hutan",
+      "dominant_tree_species": [
+        {
+          "species_id": "1602",
+          "count": 412,
+          "name": "Cyrtophyllum fragrans",
+          "common_name": "Tembusu Hutan"
+        },
+        {
+          "species_id": "1763",
+          "count": 339,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1666",
+          "count": 182,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1867",
+          "count": 162,
+          "name": "Syzygium grande",
+          "common_name": "Jembah"
+        },
+        {
+          "species_id": "1686",
+          "count": 137,
+          "name": "Khaya senegalensis",
+          "common_name": "Bisselon"
+        }
+      ],
+      "tree_maturity_score": 1,
+      "tree_shade_proxy_score": 0.824,
+      "urban_type": "employment / mixed-use"
+    },
+    "buildings": [
+      {
+        "eui": 69.2,
+        "access_score": 0.565,
+        "green_score": 0.3968
+      },
+      {
+        "eui": 114.4,
+        "access_score": 0.518,
+        "green_score": 0.0931
+      },
+      {
+        "eui": 128.8,
+        "access_score": 0.666,
+        "green_score": 0.1
+      },
+      {
+        "eui": 131.3,
+        "access_score": 0.749,
+        "green_score": 0.1032
+      },
+      {
+        "eui": 128,
+        "access_score": 0.516,
+        "green_score": 0.1799
+      },
+      {
+        "eui": 128.4,
+        "access_score": 0.545,
+        "green_score": 0.124
+      },
+      {
+        "eui": 129.5,
+        "access_score": 0.545,
+        "green_score": 0.025
+      },
+      {
+        "eui": 128.5,
+        "access_score": 0.79,
+        "green_score": 0.08
+      },
+      {
+        "eui": 130.1,
+        "access_score": 0.558,
+        "green_score": 0.2672
+      },
+      {
+        "eui": 129.2,
+        "access_score": 1,
+        "green_score": 0.159
+      },
+      {
+        "eui": 132.4,
+        "access_score": 0.617,
+        "green_score": 0.1217
+      },
+      {
+        "eui": 227.7,
+        "access_score": 0.546,
+        "green_score": 0.368
+      },
+      {
+        "eui": 129.6,
+        "access_score": 0.594,
+        "green_score": 0.15
+      },
+      {
+        "eui": 127.9,
+        "access_score": 1,
+        "green_score": 0
+      },
+      {
+        "eui": 131.8,
+        "access_score": 0.859,
+        "green_score": 0.2319
+      },
+      {
+        "eui": 130.9,
+        "access_score": 0.89,
+        "green_score": 0.1273
+      },
+      {
+        "eui": 30.4,
+        "access_score": 1,
+        "green_score": 0
+      },
+      {
+        "eui": 130.7,
+        "access_score": 1,
+        "green_score": 0.0089
+      },
+      {
+        "eui": 130.4,
+        "access_score": 1,
+        "green_score": 0.0156
+      },
+      {
+        "eui": 130.8,
+        "access_score": 1,
+        "green_score": 0.0656
+      },
+      {
+        "eui": 131.6,
+        "access_score": 0.939,
+        "green_score": 0.0088
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 249.4,
+        "access_score": 0.784,
+        "green_score": 0
+      },
+      {
+        "eui": 7,
+        "access_score": 0.613,
+        "green_score": 0
+      },
+      {
+        "eui": 74.1,
+        "access_score": 0.576,
+        "green_score": 0
+      },
+      {
+        "eui": 119.3,
+        "access_score": 0.597,
+        "green_score": 0
+      }
+    ],
+    "external": {}
+  },
+  "constraints": {
+    "budget": false
+  },
+  "metadata": {
+    "engine_version": "machiavelli-v26-modular",
+    "source_hash": "07c32ae5b857cc52ade743d7d199bad1dece315fd1f35fdc39894d6796e53310",
+    "input_boundary": "raw-observation/dynamic-decision"
+  }
+}

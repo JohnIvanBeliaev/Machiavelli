@@ -1,0 +1,637 @@
+{
+  "case_id": "QTSZ13__Balanced__baseline",
+  "subzone_id": "QTSZ13",
+  "scenario_id": "baseline",
+  "priority_profile_id": "Balanced",
+  "alternatives": {
+    "Climate package": [
+      "Shading + trees",
+      "Cool roof",
+      "Green corridors"
+    ],
+    "Energy package": [
+      "HVAC upgrade",
+      "Smart controls",
+      "Envelope retrofit"
+    ],
+    "Deep green": [
+      "Shading + trees",
+      "Green corridors",
+      "Cool roof",
+      "District cooling"
+    ],
+    "Balanced": [
+      "Smart controls",
+      "Shading + trees",
+      "HVAC upgrade",
+      "Mixed-use zoning"
+    ],
+    "Quick wins": [
+      "Smart controls",
+      "Cool roof"
+    ],
+    "Transformative": [
+      "District cooling",
+      "HVAC upgrade",
+      "Green corridors",
+      "Envelope retrofit"
+    ]
+  },
+  "criterion_values": {
+    "eui": 130.6,
+    "carbon": 63.6,
+    "heat": 28.3,
+    "green": 11.5,
+    "access": 0.776,
+    "density": 0.301,
+    "equity": 0.603,
+    "economy": 0.574
+  },
+  "declared_parameters": {
+    "priority_weights": {
+      "eui": 12.5,
+      "carbon": 12.5,
+      "heat": 12.5,
+      "green": 12.5,
+      "access": 12.5,
+      "density": 12.5,
+      "equity": 12.5,
+      "economy": 12.5
+    },
+    "scenario": {
+      "label": "Baseline 2024",
+      "source_short": "Current open-data baseline",
+      "note": "Current BCA-linked subzone baseline without additional policy stress or source-driven KPI emphasis."
+    },
+    "interventions": {
+      "HVAC upgrade": {
+        "eui_pct": [
+          -25,
+          -17.5,
+          -12
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": true,
+        "source": "BCA Republic Plaza 17.5%; range 12–25%"
+      },
+      "Smart controls": {
+        "eui_pct": [
+          -25,
+          -20,
+          -12
+        ],
+        "heat_delta": [
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "Mughal 2020 thermostat shift"
+      },
+      "Shading + trees": {
+        "eui_pct": [
+          -8,
+          -5,
+          -2
+        ],
+        "heat_delta": [
+          -2.8,
+          -2.2,
+          -1.5
+        ],
+        "green_delta": [
+          4,
+          3,
+          1.5
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "CFD SG: -2.2°C measured, NParks"
+      },
+      "Cool roof": {
+        "eui_pct": [
+          -5,
+          -3,
+          -1
+        ],
+        "heat_delta": [
+          -2.5,
+          -1.3,
+          -0.8
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "Mughal 2020: -1.3°C air temp"
+      },
+      "District cooling": {
+        "eui_pct": [
+          -40,
+          -30,
+          -20
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "vhigh",
+        "lock": true,
+        "source": "BCA: up to 40% savings"
+      },
+      "Green corridors": {
+        "eui_pct": [
+          -4,
+          -2,
+          -0.5
+        ],
+        "heat_delta": [
+          -2.2,
+          -1.8,
+          -1
+        ],
+        "green_delta": [
+          3,
+          2,
+          1
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "SMU 2024: park cool island 300m"
+      },
+      "Envelope retrofit": {
+        "eui_pct": [
+          -20,
+          -15,
+          -8
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": false,
+        "source": "BCA: double-glazing + insulation"
+      },
+      "Mixed-use zoning": {
+        "eui_pct": [
+          0,
+          0,
+          0
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "URA density/access",
+        "access_bonus": 0.15,
+        "equity_bonus": 0.12
+      }
+    },
+    "city_stats": {
+      "n": 988,
+      "median": 173.9,
+      "mean": 221.5,
+      "p10": 69.7,
+      "p25": 111.6,
+      "p75": 262.9,
+      "p90": 436.8,
+      "p95": 546.4
+    },
+    "density_to_heat_coefficient": 0.25
+  },
+  "context": {
+    "eui_n": 14,
+    "summary": {
+      "code": "QTSZ13",
+      "subzone": "PASIR PANJANG 1",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1084792,
+      "building_count": 14,
+      "median_eui": 130.6,
+      "median_carbon": 63.6,
+      "median_gpr": 1.7,
+      "total_gfa": 1407752,
+      "dominant_typology": "Office",
+      "dominant_zoning": "BUSINESS PARK",
+      "typology_counts": {
+        "Office": 9,
+        "Retail": 1,
+        "Residential": 1,
+        "Educational Institution": 1,
+        "Private School": 1,
+        "Hotel": 1
+      },
+      "zoning_counts": {
+        "BUSINESS PARK": 12,
+        "COMMERCIAL & RESIDENTIAL": 1,
+        "RESIDENTIAL": 1
+      },
+      "district_counts": {
+        "Science Park": 9,
+        "City-wide": 4,
+        "One North": 1
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 13,
+      "green_mark_bca_matched_count": 6,
+      "green_mark_bca_share": 0.429,
+      "green_mark_per_100_bca": 92.9,
+      "green_mark_awards": {
+        "Gold": 5,
+        "Certified": 3,
+        "GoldPlus": 3,
+        "Platinum": 2
+      },
+      "green_mark_latest_year": 2020,
+      "green_mark_median_year": 2019,
+      "green_mark_high_award_count": 5,
+      "green_mark_high_award_share": 0.385,
+      "green_mark_readiness_score": 0.73,
+      "green_mark_sample_names": [
+        "The Aries",
+        "The Alpha",
+        "The Gemini",
+        "Teletech Park",
+        "Institute of Microelectronics (IME) at Science Park",
+        "FM Global Centre",
+        "FM Global",
+        "The Galen"
+      ],
+      "tree_count": 2380,
+      "trees_per_ha": 21.94,
+      "trees_per_sqkm": 2194,
+      "tree_mean_height_m": 10.4,
+      "tree_median_height_m": 9,
+      "tree_median_age_yr": 6,
+      "large_tree_count": 369,
+      "xs_tree_count": 1174,
+      "large_tree_share": 0.155,
+      "xs_tree_share": 0.493,
+      "tall_tree_share": 0.48,
+      "tree_species_count": 103,
+      "dominant_tree_name": "Palmiste",
+      "dominant_tree_species": [
+        {
+          "species_id": "1388",
+          "count": 190,
+          "name": "Roystonea oleracea",
+          "common_name": "Palmiste"
+        },
+        {
+          "species_id": "1763",
+          "count": 132,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1795",
+          "count": 119,
+          "name": "Planchonella obovata",
+          "common_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut"
+        },
+        {
+          "species_id": "1813",
+          "count": 108,
+          "name": "Samanea saman",
+          "common_name": "Monkey-pod"
+        },
+        {
+          "species_id": "1816",
+          "count": 106,
+          "name": "Sandoricum koetjape",
+          "common_name": "Lolly Fruit"
+        }
+      ],
+      "tree_maturity_score": 0.843,
+      "tree_shade_proxy_score": 0.72,
+      "urban_type": "employment / mixed-use"
+    },
+    "spatial": {
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "subzone_code": "QTSZ13",
+      "subzone": "PASIR PANJANG 1",
+      "dominant_zoning": "BUSINESS PARK",
+      "dominant_typology": "Office",
+      "hdb_building_count": 0,
+      "total_gfa": 1407752,
+      "access": 0.776,
+      "green": 11.5,
+      "dist_mrt_median": 471,
+      "health_score_mean": 0.68,
+      "household_electricity_kwh_month": 362.9,
+      "residential_energy_exposure_score": 0,
+      "tree_count": 2380,
+      "trees_per_ha": 21.94,
+      "tree_maturity_score": 0.843,
+      "tree_shade_proxy_score": 0.72,
+      "dominant_tree_name": "Palmiste",
+      "green_mark_count": 13,
+      "green_mark_bca_share": 0.429,
+      "green_mark_high_award_share": 0.385,
+      "green_mark_readiness_score": 0.73,
+      "external": {
+        "lst_mean_c": null,
+        "lst_p90_c": null,
+        "ndvi_mean": 0,
+        "hdb_old_stock_share": 0,
+        "hdb_mean_max_floor": null,
+        "resale_market_pressure": 0,
+        "resale_psm_recent": null,
+        "bca_disclosure_buildings": 0,
+        "bca_disclosure_coverage_share": 0,
+        "bca_aircon_share_mean": 0,
+        "bca_occupancy_mean": 0,
+        "bca_chiller_age_norm": 0,
+        "bca_watercooled_share": 0,
+        "bca_led_share": 0,
+        "bca_solar_pv_share": 0,
+        "bca_disclosure_gfa_sum": 0
+      },
+      "heat_components": {
+        "built_form": 0.32,
+        "anthropogenic": 0.232,
+        "mitigation": 0.525,
+        "vulnerability": 0.032,
+        "open_cooling": 0.857,
+        "lst_anchor": 0,
+        "risk": 0.017
+      },
+      "explainability": {
+        "green_before_tree_blend": 0.325,
+        "tree_green": 25.218,
+        "green_tree_blend_raw": 11.526850000000001,
+        "green_after_tree_blend": 11.5,
+        "green_ndvi_blend_raw": 8.28,
+        "green_final": 11.5,
+        "heat_risk_base": 0.01734002765081033,
+        "heat_risk_final": 0.01734002765081033,
+        "heat_final": 28.3,
+        "fallbacks": {
+          "eui": {
+            "used": false,
+            "value": 130.6
+          },
+          "access": {
+            "used": false,
+            "value": 0.776
+          },
+          "green": {
+            "used": false,
+            "value": 11.5
+          },
+          "health": {
+            "used": true,
+            "value": 0.68
+          }
+        }
+      }
+    }
+  },
+  "raw_observations": {
+    "summary": {
+      "code": "QTSZ13",
+      "subzone": "PASIR PANJANG 1",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1084792,
+      "building_count": 14,
+      "median_eui": 130.6,
+      "median_carbon": 63.6,
+      "median_gpr": 1.7,
+      "total_gfa": 1407752,
+      "dominant_typology": "Office",
+      "dominant_zoning": "BUSINESS PARK",
+      "typology_counts": {
+        "Office": 9,
+        "Retail": 1,
+        "Residential": 1,
+        "Educational Institution": 1,
+        "Private School": 1,
+        "Hotel": 1
+      },
+      "zoning_counts": {
+        "BUSINESS PARK": 12,
+        "COMMERCIAL & RESIDENTIAL": 1,
+        "RESIDENTIAL": 1
+      },
+      "district_counts": {
+        "Science Park": 9,
+        "City-wide": 4,
+        "One North": 1
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 13,
+      "green_mark_bca_matched_count": 6,
+      "green_mark_bca_share": 0.429,
+      "green_mark_per_100_bca": 92.9,
+      "green_mark_awards": {
+        "Gold": 5,
+        "Certified": 3,
+        "GoldPlus": 3,
+        "Platinum": 2
+      },
+      "green_mark_latest_year": 2020,
+      "green_mark_median_year": 2019,
+      "green_mark_high_award_count": 5,
+      "green_mark_high_award_share": 0.385,
+      "green_mark_readiness_score": 0.73,
+      "green_mark_sample_names": [
+        "The Aries",
+        "The Alpha",
+        "The Gemini",
+        "Teletech Park",
+        "Institute of Microelectronics (IME) at Science Park",
+        "FM Global Centre",
+        "FM Global",
+        "The Galen"
+      ],
+      "tree_count": 2380,
+      "trees_per_ha": 21.94,
+      "trees_per_sqkm": 2194,
+      "tree_mean_height_m": 10.4,
+      "tree_median_height_m": 9,
+      "tree_median_age_yr": 6,
+      "large_tree_count": 369,
+      "xs_tree_count": 1174,
+      "large_tree_share": 0.155,
+      "xs_tree_share": 0.493,
+      "tall_tree_share": 0.48,
+      "tree_species_count": 103,
+      "dominant_tree_name": "Palmiste",
+      "dominant_tree_species": [
+        {
+          "species_id": "1388",
+          "count": 190,
+          "name": "Roystonea oleracea",
+          "common_name": "Palmiste"
+        },
+        {
+          "species_id": "1763",
+          "count": 132,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1795",
+          "count": 119,
+          "name": "Planchonella obovata",
+          "common_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut"
+        },
+        {
+          "species_id": "1813",
+          "count": 108,
+          "name": "Samanea saman",
+          "common_name": "Monkey-pod"
+        },
+        {
+          "species_id": "1816",
+          "count": 106,
+          "name": "Sandoricum koetjape",
+          "common_name": "Lolly Fruit"
+        }
+      ],
+      "tree_maturity_score": 0.843,
+      "tree_shade_proxy_score": 0.72,
+      "urban_type": "employment / mixed-use"
+    },
+    "buildings": [
+      {
+        "eui": 133.1,
+        "access_score": 0.714,
+        "green_score": 0.0065
+      },
+      {
+        "eui": 127.3,
+        "access_score": 0.784,
+        "green_score": 0.2189
+      },
+      {
+        "eui": 118.8,
+        "access_score": 0.76,
+        "green_score": 0.144
+      },
+      {
+        "eui": 127.4,
+        "access_score": 0.721,
+        "green_score": 0.094
+      },
+      {
+        "eui": 129.6,
+        "access_score": 0.793,
+        "green_score": 0.1695
+      },
+      {
+        "eui": 136,
+        "access_score": 0.88,
+        "green_score": 0.107
+      },
+      {
+        "eui": 129.4,
+        "access_score": 0.9,
+        "green_score": 0.008
+      },
+      {
+        "eui": 137.4,
+        "access_score": 0.864,
+        "green_score": 0
+      },
+      {
+        "eui": 130.8,
+        "access_score": 0.554,
+        "green_score": 0
+      },
+      {
+        "eui": 130.3,
+        "access_score": 0.667,
+        "green_score": 0
+      },
+      {
+        "eui": 73.4
+      },
+      {
+        "eui": 296.7,
+        "access_score": 0.85,
+        "green_score": 0
+      },
+      {
+        "eui": 2516,
+        "access_score": 0.776,
+        "green_score": 0
+      },
+      {
+        "eui": 186,
+        "access_score": 0.609,
+        "green_score": 0
+      }
+    ],
+    "external": {}
+  },
+  "constraints": {
+    "budget": false
+  },
+  "metadata": {
+    "engine_version": "machiavelli-v26-modular",
+    "source_hash": "07c32ae5b857cc52ade743d7d199bad1dece315fd1f35fdc39894d6796e53310",
+    "input_boundary": "raw-observation/dynamic-decision"
+  }
+}

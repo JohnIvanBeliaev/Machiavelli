@@ -1,0 +1,2 @@
+case_id,state_from,state_to,original_alternative,new_fixed_bundle_winner,engine_version,execution_id,margin_before,margin_after,delta_margin
+"RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE","Climate-first/baseline","Balanced/baseline","Deep green","Balanced","machiavelli-v26-modular","mx-mt0av06a-3","5.335163974381558","-8.418074961440198","-13.753238935821756"

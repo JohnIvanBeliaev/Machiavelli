@@ -1,0 +1,7 @@
+{
+  "operation": "exact_tie",
+  "scores": {
+    "B": 10,
+    "A": 10
+  }
+}

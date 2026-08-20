@@ -1,0 +1,14 @@
+{
+  "contract_id": "tree-object-to-tree-shade-v1",
+  "scope": "One North / QTSZ08",
+  "source_of_truth": "assets/app.js and tools/build_tree_summary.js",
+  "stages": [
+    {"from":"tree point records","to":"subzone aggregates","operation":"point-in-polygon assignment; height 0<h<=60; age 0<age<=200","status":"DERIVED"},
+    {"from":"tree_count and area_sqm","to":"trees_per_ha","formula":"tree_count / (area_sqm / 10000)","status":"DERIVED"},
+    {"from":"large_share, tall_share, median_age_years","to":"maturity_score","formula":"clamp(large_share*2.2 + tall_share*0.9 + (median_age_years/30)*0.35, 0, 1)","status":"MODEL_PROXY"},
+    {"from":"trees_per_ha, maturity_score, mean_height_m","to":"tree_shade_proxy_score","formula":"clamp((trees_per_ha/35)*0.45 + maturity_score*0.45 + (mean_height_m/18)*0.10, 0, 1)","status":"MODEL_PROXY"},
+    {"from":"tree_shade_proxy_score","to":"input.treeShade","formula":"clamp(tree_shade_proxy_score || 0, 0, 1)","status":"MODEL_INPUT"}
+  ],
+  "explicit_non_equivalences": ["tree_shade_proxy_score is not measured shade area", "tree_count is not canopy area", "maturity_score is not measured biological maturity"],
+  "unavailable_quantities": ["canopy_area_m2", "shade_area_m2"]
+}

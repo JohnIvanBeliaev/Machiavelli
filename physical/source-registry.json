@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "source_id": "trees-sg-csv-2026-04-23",
+      "role": "tree point records",
+      "path_at_audit": "C:/Users/aiina/Downloads/sgtreesdata-main/sgtreesdata-main/data/trees.csv",
+      "bytes": 47568853,
+      "sha256": "5dd28a89bbbf1bcb71c9070f071a95841172dba9e17facfeb057fba35ba74413",
+      "epistemic_status": "REPORTED_SOURCE_RECORDS"
+    },
+    {
+      "source_id": "ura-mp2019-subzone-boundary",
+      "role": "point-in-polygon boundary",
+      "path_at_audit": "tmp/tree-recompute/MasterPlan2019SubzoneBoundaryNoSeaGEOJSON.geojson",
+      "bytes": 3180569,
+      "sha256": "77e30aa02b1784b649d9b6f23e3b2ebb825af787de554f3a3fb76bbee3013c42",
+      "epistemic_status": "REPORTED_BOUNDARY"
+    },
+    {
+      "source_id": "tree-summary-build",
+      "role": "authoritative aggregation and proxy formulas",
+      "path_at_audit": "C:/Users/aiina/Documents/Codex/Main_Project/urban_project_working_copy/tools/build_tree_summary.js",
+      "epistemic_status": "MODEL_TRANSFORMATION"
+    },
+    {
+      "source_id": "bca-bebr-2024-workbook",
+      "role": "reported building GFA and EUI",
+      "path_at_audit": "C:/Users/aiina/Downloads/bca-building-energy-benchmarking-report-and-data-2024.xlsx",
+      "sha256": "74e65f28e887e24f5b8172772234a783343ecf0e8edc5c0d9e418cac919e9153",
+      "epistemic_status": "SOURCE_REPORTED"
+    },
+    {
+      "source_id": "current-map-data-buildings",
+      "role": "current engine building records after augmentation, zoning and subzone assignment",
+      "path_at_audit": "machiavelli_v26_modular/assets/data/map-data.js",
+      "sha256": "c3b85a48865e92a08fc47be898a48baf0f4b11acb9fd0256d0487fef09559dbd",
+      "epistemic_status": "MIXED_SOURCE_DERIVED"
+    },
+    {
+      "source_id": "one-north-adjusted-floors-csv",
+      "role": "candidate footprint, height, floors and GFA table",
+      "path_at_audit": "C:/Users/aiina/Downloads/One-North_Buildings_with_Adjusted_Floors.csv",
+      "sha256": "1c447e2a77e4b98c14333700ca174596d0229c958c7419f2956d77b88b1dcfe2",
+      "epistemic_status": "MIXED_DERIVED_WITH_INVALID_GFA_FIELD"
+    },
+    {
+      "source_id": "three-district-building-model",
+      "role": "district-model building attributes used by historical map augmentation",
+      "path_at_audit": "C:/Users/aiina/Downloads/BuildingS_3 districts.csv",
+      "sha256": "a0b3d44835d5ac01e456c4acbb0e6909e451304bc675090231609ffd6b935c23",
+      "epistemic_status": "DERIVED_MODEL_DATA"
+    },
+    {
+      "source_id": "ura-master-plan-2019-building-layer",
+      "role": "official building polygon layer; partial coverage, not a complete existing-building footprint inventory",
+      "path_at_audit": "C:/Users/aiina/Downloads/MasterPlan2019Buildinglayer.geojson",
+      "sha256": "49e6c5ea7d6263ee432762732de7840b6316bd9ed375a249803d1efc4377fc1b",
+      "epistemic_status": "SOURCE_REPORTED_GEOMETRY_PARTIAL_COVERAGE"
+    },
+    {
+      "source_id": "hdb-existing-building-2026-08-copy",
+      "role": "complete HDB active-block footprint geometry, outside One North scope",
+      "path_at_audit": "C:/Users/aiina/Downloads/HDBExistingBuilding (1).geojson",
+      "sha256": "7c987511548de3a82da403cabca02702031e02ade8703a9e401417883dfeb702",
+      "epistemic_status": "SOURCE_REPORTED_GEOMETRY_HDB_ONLY"
+    },
+    {
+      "source_id": "machine-building-footprints-31d",
+      "role": "machine-extracted footprint candidates used for the Galaxis spatial-link audit",
+      "path_at_audit": "C:/Users/aiina/Downloads/31d_buildings.csv/31d_buildings.csv",
+      "sha256": "399bffa819656d0d563ef5c7cde5d6f43b5d94eb469b273068e871ed676c0d7e",
+      "epistemic_status": "MACHINE_EXTRACTED_GEOMETRY_WITH_CONFIDENCE"
+    },
+    {
+      "source_id": "one-north-building-height-grid-v3",
+      "role": "100 m scenario building-height grid; explicitly not a building observation",
+      "path_at_audit": "C:/Users/aiina/Downloads/cooling-district-mvp-v3-osm/data/grid/one-north/building_height.tif",
+      "sha256": "d90ce58b01363ad5dd7ae100dd52ee53ff61e2be68971871b36e4a809be25e38",
+      "epistemic_status": "COARSE_SCENARIO_INPUT_NOT_BUILDING_OBSERVATION"
+    }
+  ]
+}

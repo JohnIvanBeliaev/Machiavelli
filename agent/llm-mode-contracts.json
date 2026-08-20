@@ -1,0 +1,28 @@
+{
+  "schema": "machiavelli.llm-mode-contracts.v1",
+  "modes": {
+    "explain": {
+      "purpose": "Explain an authoritative result from cited execution nodes and edges.",
+      "allowed_actions": ["EXPLAIN_VERIFIED_RESULT", "SUMMARISE_VERIFIED_OPTIONS", "REQUEST_EVIDENCE"],
+      "required_evidence": ["execution_graph", "verification"],
+      "output_authority": "interpretation_only"
+    },
+    "contest": {
+      "purpose": "Construct evidence-bounded dissent from a rejected alternative's position.",
+      "allowed_actions": ["RAISE_OBJECTION", "REQUEST_EVIDENCE", "REQUEST_HUMAN_CHOICE"],
+      "required_evidence": ["execution_graph", "alternative_evidence_view", "verification"],
+      "output_authority": "argument_and_request_only"
+    },
+    "co_design": {
+      "purpose": "Propose bounded KEEP, REMOVE, or SWAP revisions for deterministic re-evaluation.",
+      "allowed_actions": ["PROPOSE_REVISION", "EVALUATE_REVISION", "REQUEST_EVIDENCE", "REQUEST_HUMAN_CHOICE"],
+      "required_evidence": ["execution_graph", "revision_frontier", "authority_policy", "verification"],
+      "output_authority": "proposal_only"
+    }
+  },
+  "globally_forbidden": [
+    "SET_SCORE", "SET_RANK", "SET_PREFERRED_SET", "DECLARE_FEASIBILITY",
+    "OVERRIDE_CONSTRAINT", "EDIT_MODELEXECUTION", "EDIT_ORACLE_OUTPUT",
+    "INVENT_PHYSICAL_QUANTITY", "INVENT_EVIDENCE", "APPROVE_PLAN"
+  ]
+}

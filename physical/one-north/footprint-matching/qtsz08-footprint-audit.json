@@ -1,0 +1,3592 @@
+{
+  "schema": "machiavelli.qtsz08-footprint-audit.v1",
+  "scope": {
+    "subzone": "QTSZ08",
+    "runtime_records": 270,
+    "footprint_source_rows_scanned": 9678497,
+    "candidate_search_envelope": {
+      "min_lat": 1.28187,
+      "max_lat": 1.31723,
+      "min_lon": 103.77548999999999,
+      "max_lon": 103.80704
+    },
+    "search_padding_degrees": 0.01,
+    "candidate_polygons": 10875,
+    "unsupported_candidate_geometries": 0,
+    "matching_rule": "exact point-in-polygon only; no nearest-neighbour or extent resolution"
+  },
+  "coverage": {
+    "any_point_in_polygon": 102,
+    "any_point_in_polygon_pct": 37.77777777777778,
+    "unmatched": 168,
+    "unmatched_pct": 62.22222222222222,
+    "single_polygon": 102,
+    "multiple_polygons": 0,
+    "unique_matched_polygons": 46,
+    "polygons_with_multiple_engine_points": 16,
+    "engine_points_on_shared_polygons": 72,
+    "clean_one_point_one_polygon": 30
+  },
+  "confidence": {
+    "match_relations": {
+      "count": 102,
+      "min": 0.6836,
+      "p25": 0.8644999999999999,
+      "median": 0.87625,
+      "p75": 0.9064,
+      "p90": 0.9338,
+      "max": 0.9545,
+      "mean": 0.8771225490196078
+    },
+    "unique_matched_polygons": {
+      "count": 46,
+      "min": 0.6836,
+      "p25": 0.8447500000000001,
+      "median": 0.879,
+      "p75": 0.91415,
+      "p90": 0.9359999999999999,
+      "max": 0.9545,
+      "mean": 0.8710108695652173
+    },
+    "bands_unique_matched_polygons": {
+      "0.75_to_0.85": 12,
+      "0.85_to_0.90": 14,
+      "ge_0.90": 18,
+      "lt_0.75": 2
+    }
+  },
+  "gfa_coverage": {
+    "runtime_total_gfa_sqm": 3838256.0,
+    "any_point_in_polygon_gfa_sqm": 1442394.0,
+    "any_point_in_polygon_gfa_pct": 37.57941106585908,
+    "single_polygon_gfa_sqm": 1442394.0,
+    "single_polygon_gfa_pct": 37.57941106585908,
+    "canonical_candidate_gfa_sqm": 382402.0,
+    "canonical_candidate_gfa_pct": 9.96291023839994
+  },
+  "source_family_breakdown": [
+    {
+      "family": "bebr_2024",
+      "records": 15,
+      "any_point_in_polygon": 7,
+      "single_polygon": 7,
+      "canonical_candidates": 0,
+      "gfa_sqm": 718324.0,
+      "matched_gfa_sqm": 228999.0,
+      "matched_gfa_pct": 31.87962535012056
+    },
+    {
+      "family": "district_model_Z",
+      "records": 2,
+      "any_point_in_polygon": 2,
+      "single_polygon": 2,
+      "canonical_candidates": 1,
+      "gfa_sqm": 40951.0,
+      "matched_gfa_sqm": 40951.0,
+      "matched_gfa_pct": 100.0
+    },
+    {
+      "family": "district_model_B",
+      "records": 246,
+      "any_point_in_polygon": 90,
+      "single_polygon": 90,
+      "canonical_candidates": 18,
+      "gfa_sqm": 2891471.0,
+      "matched_gfa_sqm": 1094515.0,
+      "matched_gfa_pct": 37.85322418934861
+    },
+    {
+      "family": "legacy_bca",
+      "records": 7,
+      "any_point_in_polygon": 3,
+      "single_polygon": 3,
+      "canonical_candidates": 0,
+      "gfa_sqm": 187510.0,
+      "matched_gfa_sqm": 77929.0,
+      "matched_gfa_pct": 41.559916804437094
+    }
+  ],
+  "unmatched_records": [
+    {
+      "id": "138562_242",
+      "name": "INFINITE STUDIOS",
+      "address": "21 MEDIA CIRCLE",
+      "family": "bebr_2024",
+      "lat": 1.29238424432587,
+      "lon": 103.794685834653,
+      "gfa_sqm": 20848,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138568_262",
+      "name": "Wilmar International",
+      "address": "28 Biopolis Road",
+      "family": "bebr_2024",
+      "lat": 1.30078549677245,
+      "lon": 103.791263349032,
+      "gfa_sqm": 19792,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138623_270",
+      "name": "SYNAPSE",
+      "address": "3 BIOPOLIS DRIVE",
+      "family": "bebr_2024",
+      "lat": 1.30159695735201,
+      "lon": 103.793329187493,
+      "gfa_sqm": 41694,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138567_432",
+      "name": "Nucleos",
+      "address": "21 BIOPOLIS ROAD",
+      "family": "bebr_2024",
+      "lat": 1.30149477268515,
+      "lon": 103.791969807034,
+      "gfa_sqm": 46612,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138667_490",
+      "name": "Biopolis Phase 1",
+      "address": "10, 11, 20, 30, 31, 60, 61 Biopolis Road/Way/Street/Drive",
+      "family": "bebr_2024",
+      "lat": 1.30448053823077,
+      "lon": 103.791721259543,
+      "gfa_sqm": 186046,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138588_555",
+      "name": "The Metropolis",
+      "address": "9 North Buona Vista Drive",
+      "family": "bebr_2024",
+      "lat": 1.30624556811811,
+      "lon": 103.791237458059,
+      "gfa_sqm": 115337,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138673_937",
+      "name": "Proteos (Biopolis)",
+      "address": "61 Biopolis Drive",
+      "family": "bebr_2024",
+      "lat": 1.30306928213582,
+      "lon": 103.79319211637,
+      "gfa_sqm": 33486,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "138542_943",
+      "name": "Nexus @ One North",
+      "address": "3 Fusionopolis Link",
+      "family": "bebr_2024",
+      "lat": 1.29925468229405,
+      "lon": 103.78960773275,
+      "gfa_sqm": 25510,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1000",
+      "name": "Ayer Rajah Industrial Estate",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29439,
+      "lon": 103.78706,
+      "gfa_sqm": 30026,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1001",
+      "name": "Ayer Rajah Industrial Estate",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29574,
+      "lon": 103.7866,
+      "gfa_sqm": 30332,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1002",
+      "name": "B1002",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30095,
+      "lon": 103.78734,
+      "gfa_sqm": 171385,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1008",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29506,
+      "lon": 103.78931,
+      "gfa_sqm": 63597,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1010",
+      "name": "B1010",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3009,
+      "lon": 103.78806,
+      "gfa_sqm": 14754,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1012",
+      "name": "B1012",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3012,
+      "lon": 103.78724,
+      "gfa_sqm": 19213,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1013",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.2962,
+      "lon": 103.78698,
+      "gfa_sqm": 1552,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1014",
+      "name": "B1014",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30092,
+      "lon": 103.78744,
+      "gfa_sqm": 6192,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1015",
+      "name": "B1015",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3013,
+      "lon": 103.78889,
+      "gfa_sqm": 19810,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1016",
+      "name": "B1016",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30159,
+      "lon": 103.7875,
+      "gfa_sqm": 1020,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1017",
+      "name": "B1017",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30004,
+      "lon": 103.78608,
+      "gfa_sqm": 3933,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1018",
+      "name": "B1018",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30133,
+      "lon": 103.78914,
+      "gfa_sqm": 292,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1019",
+      "name": "B1019",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30101,
+      "lon": 103.78738,
+      "gfa_sqm": 1559,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1022",
+      "name": "B1022",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30075,
+      "lon": 103.78779,
+      "gfa_sqm": 5247,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1025",
+      "name": "Buona Vista Station",
+      "address": "North Buona Vista Road",
+      "family": "district_model_B",
+      "lat": 1.30663,
+      "lon": 103.79071,
+      "gfa_sqm": 22996,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1026",
+      "name": "North Buona Vista Drive",
+      "address": "North Buona Vista Drive",
+      "family": "district_model_B",
+      "lat": 1.30625,
+      "lon": 103.79124,
+      "gfa_sqm": 147444,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1027",
+      "name": "B1027",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30197,
+      "lon": 103.78713,
+      "gfa_sqm": 146,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1028",
+      "name": "B1028",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30124,
+      "lon": 103.78756,
+      "gfa_sqm": 11802,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1031",
+      "name": "Rochester Drive",
+      "address": "Rochester Drive",
+      "family": "district_model_B",
+      "lat": 1.30535,
+      "lon": 103.78835,
+      "gfa_sqm": 43888,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1037",
+      "name": "Biopolis Road",
+      "address": "Biopolis Road",
+      "family": "district_model_B",
+      "lat": 1.30401,
+      "lon": 103.79135,
+      "gfa_sqm": 18792,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1038",
+      "name": "Biopolis Street",
+      "address": "Biopolis Street",
+      "family": "district_model_B",
+      "lat": 1.30292,
+      "lon": 103.79194,
+      "gfa_sqm": 38276,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1039",
+      "name": "Biopolis Street",
+      "address": "Biopolis Street",
+      "family": "district_model_B",
+      "lat": 1.30263,
+      "lon": 103.79258,
+      "gfa_sqm": 20003,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1042",
+      "name": "Biopolis Way",
+      "address": "Biopolis Way",
+      "family": "district_model_B",
+      "lat": 1.30448,
+      "lon": 103.79172,
+      "gfa_sqm": 59469,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1043",
+      "name": "Biopolis Way",
+      "address": "Biopolis Way",
+      "family": "district_model_B",
+      "lat": 1.30376,
+      "lon": 103.79193,
+      "gfa_sqm": 25595,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1044",
+      "name": "Biopolis Way",
+      "address": "Biopolis Way",
+      "family": "district_model_B",
+      "lat": 1.30419,
+      "lon": 103.79249,
+      "gfa_sqm": 31584,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1045",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 78550,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1046",
+      "name": "B1046",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30096,
+      "lon": 103.78727,
+      "gfa_sqm": 1058,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1052",
+      "name": "B1052",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30161,
+      "lon": 103.78774,
+      "gfa_sqm": 590,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1053",
+      "name": "B1053",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30167,
+      "lon": 103.78789,
+      "gfa_sqm": 99,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1054",
+      "name": "B1054",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30028,
+      "lon": 103.78658,
+      "gfa_sqm": 351,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1055",
+      "name": "B1055",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30057,
+      "lon": 103.78786,
+      "gfa_sqm": 475,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1056",
+      "name": "B1056",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3007,
+      "lon": 103.79019,
+      "gfa_sqm": 370,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1057",
+      "name": "B1057",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29991,
+      "lon": 103.78593,
+      "gfa_sqm": 89,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1058",
+      "name": "B1058",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30204,
+      "lon": 103.78932,
+      "gfa_sqm": 334,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1059",
+      "name": "B1059",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30159,
+      "lon": 103.78837,
+      "gfa_sqm": 514,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1060",
+      "name": "B1060",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30292,
+      "lon": 103.78727,
+      "gfa_sqm": 455,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1061",
+      "name": "B1061",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29908,
+      "lon": 103.78668,
+      "gfa_sqm": 320,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1063",
+      "name": "B1063",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30101,
+      "lon": 103.7875,
+      "gfa_sqm": 282,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1064",
+      "name": "B1064",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30068,
+      "lon": 103.78814,
+      "gfa_sqm": 337,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1070",
+      "name": "B1070",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30093,
+      "lon": 103.78814,
+      "gfa_sqm": 370,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1071",
+      "name": "B1071",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30027,
+      "lon": 103.7871,
+      "gfa_sqm": 369,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1072",
+      "name": "B1072",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29868,
+      "lon": 103.78603,
+      "gfa_sqm": 474,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1075",
+      "name": "B1075",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30047,
+      "lon": 103.78779,
+      "gfa_sqm": 89113,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1077",
+      "name": "B1077",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30253,
+      "lon": 103.78738,
+      "gfa_sqm": 439,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1078",
+      "name": "B1078",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30112,
+      "lon": 103.78748,
+      "gfa_sqm": 450,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1079",
+      "name": "B1079",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30245,
+      "lon": 103.7886,
+      "gfa_sqm": 417,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1081",
+      "name": "B1081",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30205,
+      "lon": 103.78784,
+      "gfa_sqm": 693,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1083",
+      "name": "B1083",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30259,
+      "lon": 103.78736,
+      "gfa_sqm": 448,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1087",
+      "name": "Biopolis Drive",
+      "address": "Biopolis Drive",
+      "family": "district_model_B",
+      "lat": 1.3016,
+      "lon": 103.79333,
+      "gfa_sqm": 30311,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1089",
+      "name": "Biopolis Road",
+      "address": "Biopolis Road",
+      "family": "district_model_B",
+      "lat": 1.30401,
+      "lon": 103.79135,
+      "gfa_sqm": 72518,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1090",
+      "name": "Biopolis Street",
+      "address": "Biopolis Street",
+      "family": "district_model_B",
+      "lat": 1.30292,
+      "lon": 103.79194,
+      "gfa_sqm": 50833,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1093",
+      "name": "B1093",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30316,
+      "lon": 103.78756,
+      "gfa_sqm": 122,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1096",
+      "name": "B1096",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3008,
+      "lon": 103.78931,
+      "gfa_sqm": 96,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1100",
+      "name": "B1100",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.302,
+      "lon": 103.78824,
+      "gfa_sqm": 90,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1101",
+      "name": "B1101",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29826,
+      "lon": 103.78822,
+      "gfa_sqm": 102,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1112",
+      "name": "Stars Avenue",
+      "address": "Stars Avenue",
+      "family": "district_model_B",
+      "lat": 1.29556,
+      "lon": 103.79222,
+      "gfa_sqm": 136682,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1113",
+      "name": "B1113",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30156,
+      "lon": 103.78684,
+      "gfa_sqm": 427,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1114",
+      "name": "B1114",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30046,
+      "lon": 103.7874,
+      "gfa_sqm": 229,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1116",
+      "name": "Rochester Park",
+      "address": "Rochester Park",
+      "family": "district_model_B",
+      "lat": 1.30445,
+      "lon": 103.7875,
+      "gfa_sqm": 192,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1117",
+      "name": "Media Link",
+      "address": "Media Link",
+      "family": "district_model_B",
+      "lat": 1.29222,
+      "lon": 103.79189,
+      "gfa_sqm": 39096,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1119",
+      "name": "B1119",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30043,
+      "lon": 103.78923,
+      "gfa_sqm": 19875,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1120",
+      "name": "B1120",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30064,
+      "lon": 103.78711,
+      "gfa_sqm": 17662,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1124",
+      "name": "Infinite Studios",
+      "address": "Media Circle",
+      "family": "district_model_B",
+      "lat": 1.29238,
+      "lon": 103.79469,
+      "gfa_sqm": 13969,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1125",
+      "name": "B1125",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30197,
+      "lon": 103.7874,
+      "gfa_sqm": 602,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1126",
+      "name": "B1126",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30377,
+      "lon": 103.78774,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1128",
+      "name": "B1128",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30094,
+      "lon": 103.78756,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1130",
+      "name": "B1130",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30225,
+      "lon": 103.78815,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1131",
+      "name": "B1131",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30307,
+      "lon": 103.78836,
+      "gfa_sqm": 430,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1132",
+      "name": "B1132",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30104,
+      "lon": 103.78702,
+      "gfa_sqm": 430,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1135",
+      "name": "B1135",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30044,
+      "lon": 103.7877,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1136",
+      "name": "B1136",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29888,
+      "lon": 103.78686,
+      "gfa_sqm": 430,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1137",
+      "name": "B1137",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30128,
+      "lon": 103.78829,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1138",
+      "name": "B1138",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30295,
+      "lon": 103.78734,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1139",
+      "name": "B1139",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29956,
+      "lon": 103.78799,
+      "gfa_sqm": 431,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1143",
+      "name": "Fusionopolis Way",
+      "address": "Fusionopolis Way",
+      "family": "district_model_B",
+      "lat": 1.29882,
+      "lon": 103.78776,
+      "gfa_sqm": 64225,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1144",
+      "name": "Fusionopolis Way",
+      "address": "Fusionopolis Way",
+      "family": "district_model_B",
+      "lat": 1.29882,
+      "lon": 103.78776,
+      "gfa_sqm": 68962,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1145",
+      "name": "B1145",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30149,
+      "lon": 103.78786,
+      "gfa_sqm": 62345,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1146",
+      "name": "Fusionopolis Link",
+      "address": "Fusionopolis Link",
+      "family": "district_model_B",
+      "lat": 1.29925,
+      "lon": 103.78961,
+      "gfa_sqm": 21494,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1148",
+      "name": "B1148",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30007,
+      "lon": 103.7889,
+      "gfa_sqm": 443,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1149",
+      "name": "B1149",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30108,
+      "lon": 103.78806,
+      "gfa_sqm": 396,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1155",
+      "name": "Whitchurch Road",
+      "address": "Whitchurch Road",
+      "family": "district_model_B",
+      "lat": 1.29385,
+      "lon": 103.79634,
+      "gfa_sqm": 674,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1156",
+      "name": "B1156",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30271,
+      "lon": 103.78822,
+      "gfa_sqm": 357,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1157",
+      "name": "B1157",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30136,
+      "lon": 103.79009,
+      "gfa_sqm": 390,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1158",
+      "name": "B1158",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30114,
+      "lon": 103.78724,
+      "gfa_sqm": 416,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1159",
+      "name": "B1159",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30115,
+      "lon": 103.7894,
+      "gfa_sqm": 419,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1160",
+      "name": "B1160",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30109,
+      "lon": 103.78779,
+      "gfa_sqm": 379,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1162",
+      "name": "B1162",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29868,
+      "lon": 103.7878,
+      "gfa_sqm": 412,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1163",
+      "name": "B1163",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3012,
+      "lon": 103.78687,
+      "gfa_sqm": 488,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1164",
+      "name": "B1164",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30206,
+      "lon": 103.78814,
+      "gfa_sqm": 474,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1167",
+      "name": "B1167",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30129,
+      "lon": 103.78737,
+      "gfa_sqm": 373,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1177",
+      "name": "B1177",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30148,
+      "lon": 103.78683,
+      "gfa_sqm": 308,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1189",
+      "name": "B1189",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30149,
+      "lon": 103.78865,
+      "gfa_sqm": 9136,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1190",
+      "name": "B1190",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30026,
+      "lon": 103.78779,
+      "gfa_sqm": 139,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1195",
+      "name": "B1195",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.301,
+      "lon": 103.79017,
+      "gfa_sqm": 11655,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1196",
+      "name": "B1196",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29858,
+      "lon": 103.7883,
+      "gfa_sqm": 3015,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1197",
+      "name": "B1197",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30086,
+      "lon": 103.78735,
+      "gfa_sqm": 1413,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1201",
+      "name": "B1201",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30351,
+      "lon": 103.78739,
+      "gfa_sqm": 546,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1202",
+      "name": "B1202",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30373,
+      "lon": 103.78686,
+      "gfa_sqm": 5985,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1203",
+      "name": "Media Close",
+      "address": "Media Close",
+      "family": "district_model_B",
+      "lat": 1.29187,
+      "lon": 103.7937,
+      "gfa_sqm": 46128,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1204",
+      "name": "B1204",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30129,
+      "lon": 103.78699,
+      "gfa_sqm": 904,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1205",
+      "name": "B1205",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30036,
+      "lon": 103.78746,
+      "gfa_sqm": 553,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1206",
+      "name": "B1206",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30086,
+      "lon": 103.7875,
+      "gfa_sqm": 883,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1207",
+      "name": "B1207",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29886,
+      "lon": 103.78944,
+      "gfa_sqm": 170,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1210",
+      "name": "B1210",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30388,
+      "lon": 103.78661,
+      "gfa_sqm": 416,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1212",
+      "name": "B1212",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3015,
+      "lon": 103.78814,
+      "gfa_sqm": 6884,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1215",
+      "name": "B1215",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29883,
+      "lon": 103.78681,
+      "gfa_sqm": 312,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1216",
+      "name": "B1216",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30264,
+      "lon": 103.78802,
+      "gfa_sqm": 699,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1217",
+      "name": "B1217",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29844,
+      "lon": 103.78735,
+      "gfa_sqm": 278,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1218",
+      "name": "B1218",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30258,
+      "lon": 103.78981,
+      "gfa_sqm": 264,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1219",
+      "name": "B1219",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30149,
+      "lon": 103.78767,
+      "gfa_sqm": 504,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1220",
+      "name": "B1220",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29932,
+      "lon": 103.78626,
+      "gfa_sqm": 120,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1221",
+      "name": "B1221",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30103,
+      "lon": 103.78776,
+      "gfa_sqm": 583,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1222",
+      "name": "B1222",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30157,
+      "lon": 103.78693,
+      "gfa_sqm": 112,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1223",
+      "name": "B1223",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29946,
+      "lon": 103.78636,
+      "gfa_sqm": 456,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1225",
+      "name": "B1225",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29822,
+      "lon": 103.787,
+      "gfa_sqm": 151,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1226",
+      "name": "B1226",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30161,
+      "lon": 103.78946,
+      "gfa_sqm": 119,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1227",
+      "name": "B1227",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30108,
+      "lon": 103.78858,
+      "gfa_sqm": 119,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1230",
+      "name": "B1230",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30223,
+      "lon": 103.78801,
+      "gfa_sqm": 65,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1231",
+      "name": "B1231",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30399,
+      "lon": 103.78737,
+      "gfa_sqm": 61,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1233",
+      "name": "B1233",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30073,
+      "lon": 103.79019,
+      "gfa_sqm": 186,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1235",
+      "name": "B1235",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30068,
+      "lon": 103.78775,
+      "gfa_sqm": 74,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1237",
+      "name": "B1237",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29874,
+      "lon": 103.78549,
+      "gfa_sqm": 159,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1238",
+      "name": "B1238",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30099,
+      "lon": 103.78738,
+      "gfa_sqm": 194,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1241",
+      "name": "B1241",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30123,
+      "lon": 103.78766,
+      "gfa_sqm": 132,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1242",
+      "name": "B1242",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.3023,
+      "lon": 103.78843,
+      "gfa_sqm": 157,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1243",
+      "name": "B1243",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30075,
+      "lon": 103.7892,
+      "gfa_sqm": 124,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1244",
+      "name": "B1244",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30088,
+      "lon": 103.7868,
+      "gfa_sqm": 430,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1246",
+      "name": "B1246",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29829,
+      "lon": 103.7876,
+      "gfa_sqm": 653,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1247",
+      "name": "B1247",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30116,
+      "lon": 103.78717,
+      "gfa_sqm": 470,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1248",
+      "name": "B1248",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30026,
+      "lon": 103.78778,
+      "gfa_sqm": 4734,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1251",
+      "name": "one-north Crescent",
+      "address": "one-north Crescent",
+      "family": "district_model_B",
+      "lat": 1.29574,
+      "lon": 103.7866,
+      "gfa_sqm": 28483,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1253",
+      "name": "B1253",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30331,
+      "lon": 103.78745,
+      "gfa_sqm": 160,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1254",
+      "name": "B1254",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30049,
+      "lon": 103.7868,
+      "gfa_sqm": 315,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1255",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30439,
+      "lon": 103.7893,
+      "gfa_sqm": 35008,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1257",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30275,
+      "lon": 103.79023,
+      "gfa_sqm": 13624,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1258",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30262,
+      "lon": 103.79036,
+      "gfa_sqm": 35,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1259",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30262,
+      "lon": 103.79036,
+      "gfa_sqm": 55,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1260",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 54,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1261",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30262,
+      "lon": 103.79036,
+      "gfa_sqm": 1,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1262",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30262,
+      "lon": 103.79036,
+      "gfa_sqm": 2,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1263",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 0,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1264",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 0,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1265",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30297,
+      "lon": 103.79025,
+      "gfa_sqm": 2,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1266",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30297,
+      "lon": 103.79025,
+      "gfa_sqm": 47,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1267",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30297,
+      "lon": 103.79025,
+      "gfa_sqm": 93,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1268",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 31,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1269",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 5,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1270",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 23,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1271",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 7,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1272",
+      "name": "Slim Barracks Rise",
+      "address": "Slim Barracks Rise",
+      "family": "district_model_B",
+      "lat": 1.30337,
+      "lon": 103.79016,
+      "gfa_sqm": 140,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1273",
+      "name": "One-North Gateway",
+      "address": "One-North Gateway",
+      "family": "district_model_B",
+      "lat": 1.30345,
+      "lon": 103.78907,
+      "gfa_sqm": 478,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1275",
+      "name": "B1275",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30097,
+      "lon": 103.78741,
+      "gfa_sqm": 11306,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1276",
+      "name": "One-North Gateway",
+      "address": "One-North Gateway",
+      "family": "district_model_B",
+      "lat": 1.30326,
+      "lon": 103.78921,
+      "gfa_sqm": 841,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1277",
+      "name": "One-North Gateway",
+      "address": "One-North Gateway",
+      "family": "district_model_B",
+      "lat": 1.30326,
+      "lon": 103.78921,
+      "gfa_sqm": 18,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1278",
+      "name": "Media Close",
+      "address": "Media Close",
+      "family": "district_model_B",
+      "lat": 1.29187,
+      "lon": 103.7937,
+      "gfa_sqm": 12325,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "B1280",
+      "name": "B1280",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30336,
+      "lon": 103.78861,
+      "gfa_sqm": 19748,
+      "coordinate_quality": null,
+      "matches": []
+    },
+    {
+      "id": "BCALEG_138502",
+      "name": "2 ONE-NORTH GATEWAY",
+      "address": "2 ONE-NORTH GATEWAY, SINGAPORE 138502",
+      "family": "legacy_bca",
+      "lat": 1.298399,
+      "lon": 103.791202,
+      "gfa_sqm": 5378,
+      "coordinate_quality": "postcode_estimated_same3",
+      "matches": []
+    },
+    {
+      "id": "BCALEG_138634",
+      "name": "INNOVIS",
+      "address": "2 FUSIONOPOLIS WAY, SINGAPORE 138634",
+      "family": "legacy_bca",
+      "lat": 1.298426182699046,
+      "lon": 103.788697913817,
+      "gfa_sqm": 41193,
+      "coordinate_quality": "geocoded_exact",
+      "matches": []
+    },
+    {
+      "id": "BCALEG_138635",
+      "name": "KINESIS",
+      "address": "4 FUSIONOPOLIS WAY, SINGAPORE 138635",
+      "family": "legacy_bca",
+      "lat": 1.298142784304668,
+      "lon": 103.7891485527268,
+      "gfa_sqm": 33123,
+      "coordinate_quality": "geocoded_exact",
+      "matches": []
+    },
+    {
+      "id": "BCALEG_138676",
+      "name": "1 AYER RAJAH AVENUE",
+      "address": "1 AYER RAJAH AVENUE, SINGAPORE 138676",
+      "family": "legacy_bca",
+      "lat": 1.302768,
+      "lon": 103.791405,
+      "gfa_sqm": 29887,
+      "coordinate_quality": "postcode_estimated_same3",
+      "matches": []
+    }
+  ],
+  "multiple_match_records": [],
+  "multiple_engine_points_per_polygon": [
+    {
+      "footprint_id": "6PH58Q2Q+M6QV",
+      "confidence": 0.8651,
+      "area_sqm": 166.9055,
+      "engine_point_count": 18,
+      "engine_records": [
+        {
+          "id": "B1095",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 281,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1097",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 227,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1098",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 251,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1099",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 189,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1102",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 274,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1103",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 229,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1104",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 238,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1105",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 235,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1106",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 240,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1107",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 285,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1108",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 239,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1109",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 230,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1110",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 238,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1111",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 227,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1123",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 6770,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1249",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 229,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "B1250",
+          "name": "Nepal Park",
+          "address": "Nepal Park",
+          "family": "district_model_B",
+          "lat": 1.3017,
+          "lon": 103.78808,
+          "gfa_sqm": 287,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        },
+        {
+          "id": "BCALEG_139395",
+          "name": "FOUR ACRES SINGAPORE",
+          "address": "6 NEPAL PARK, SINGAPORE 139395",
+          "family": "legacy_bca",
+          "lat": 1.301697107056393,
+          "lon": 103.7880755522746,
+          "gfa_sqm": 14980,
+          "coordinate_quality": "geocoded_exact",
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+M6QV",
+              "confidence": 0.8651,
+              "area_sqm": 166.9055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QVW+QRMF",
+      "confidence": 0.9064,
+      "area_sqm": 449.3819,
+      "engine_point_count": 14,
+      "engine_records": [
+        {
+          "id": "B1150",
+          "name": "Gallipol",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 736,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1171",
+          "name": "Arras",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 811,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1174",
+          "name": "Cambrai",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 836,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1175",
+          "name": "Chitral",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 790,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1178",
+          "name": "Mons",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 640,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1179",
+          "name": "Namur",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 720,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1180",
+          "name": "Quebec",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 1766,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1182",
+          "name": "Plassey",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 763,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1184",
+          "name": "Lucknow",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 682,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1185",
+          "name": "Khartoum",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 562,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1186",
+          "name": "Vimy",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 1042,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1187",
+          "name": "Ramillies",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 831,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1188",
+          "name": "Tangier",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 1254,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        },
+        {
+          "id": "B1199",
+          "name": "Inkerman",
+          "address": "Woking Road",
+          "family": "district_model_B",
+          "lat": 1.29447,
+          "lon": 103.79704,
+          "gfa_sqm": 751,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+QRMF",
+              "confidence": 0.9064,
+              "area_sqm": 449.3819
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QVW+PJV5",
+      "confidence": 0.9378,
+      "area_sqm": 367.0224,
+      "engine_point_count": 5,
+      "engine_records": [
+        {
+          "id": "B1151",
+          "name": "Gaza",
+          "address": "Westbourne Road",
+          "family": "district_model_B",
+          "lat": 1.29435,
+          "lon": 103.79654,
+          "gfa_sqm": 794,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+PJV5",
+              "confidence": 0.9378,
+              "area_sqm": 367.0224
+            }
+          ]
+        },
+        {
+          "id": "B1170",
+          "name": "Aden",
+          "address": "Westbourne Road",
+          "family": "district_model_B",
+          "lat": 1.29435,
+          "lon": 103.79654,
+          "gfa_sqm": 710,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+PJV5",
+              "confidence": 0.9378,
+              "area_sqm": 367.0224
+            }
+          ]
+        },
+        {
+          "id": "B1172",
+          "name": "Arabia",
+          "address": "Westbourne Road",
+          "family": "district_model_B",
+          "lat": 1.29435,
+          "lon": 103.79654,
+          "gfa_sqm": 759,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+PJV5",
+              "confidence": 0.9378,
+              "area_sqm": 367.0224
+            }
+          ]
+        },
+        {
+          "id": "B1173",
+          "name": "Corunna",
+          "address": "Westbourne Road",
+          "family": "district_model_B",
+          "lat": 1.29435,
+          "lon": 103.79654,
+          "gfa_sqm": 790,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+PJV5",
+              "confidence": 0.9378,
+              "area_sqm": 367.0224
+            }
+          ]
+        },
+        {
+          "id": "B1176",
+          "name": "Blenheim",
+          "address": "Westbourne Road",
+          "family": "district_model_B",
+          "lat": 1.29435,
+          "lon": 103.79654,
+          "gfa_sqm": 772,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QVW+PJV5",
+              "confidence": 0.9378,
+              "area_sqm": 367.0224
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QWR+6G5J",
+      "confidence": 0.8472,
+      "area_sqm": 630.6183,
+      "engine_point_count": 5,
+      "engine_records": [
+        {
+          "id": "139944_538",
+          "name": "SEAGATE SINGAPORE DESIGN CENTER - THE SHUGART",
+          "address": "26 AYER RAJAH CRESCENT",
+          "family": "bebr_2024",
+          "lat": 1.2956063657836,
+          "lon": 103.791257019111,
+          "gfa_sqm": 40880,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+6G5J",
+              "confidence": 0.8472,
+              "area_sqm": 630.6183
+            }
+          ]
+        },
+        {
+          "id": "B1007",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29561,
+          "lon": 103.79126,
+          "gfa_sqm": 16201,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+6G5J",
+              "confidence": 0.8472,
+              "area_sqm": 630.6183
+            }
+          ]
+        },
+        {
+          "id": "B1020",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29561,
+          "lon": 103.79126,
+          "gfa_sqm": 41399,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+6G5J",
+              "confidence": 0.8472,
+              "area_sqm": 630.6183
+            }
+          ]
+        },
+        {
+          "id": "B1023",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29561,
+          "lon": 103.79126,
+          "gfa_sqm": 21928,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+6G5J",
+              "confidence": 0.8472,
+              "area_sqm": 630.6183
+            }
+          ]
+        },
+        {
+          "id": "B1194",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29561,
+          "lon": 103.79126,
+          "gfa_sqm": 13947,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+6G5J",
+              "confidence": 0.8472,
+              "area_sqm": 630.6183
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QXQ+Q24H",
+      "confidence": 0.8446,
+      "area_sqm": 4516.1259,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "B1074",
+          "name": "FUSIONOPOLIS",
+          "address": "Fusionopolis Way",
+          "family": "district_model_B",
+          "lat": 1.29944,
+          "lon": 103.78758,
+          "gfa_sqm": 169078,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+Q24H",
+              "confidence": 0.8446,
+              "area_sqm": 4516.1259
+            }
+          ]
+        },
+        {
+          "id": "B1133",
+          "name": "B1133",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.29937,
+          "lon": 103.78766,
+          "gfa_sqm": 431,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+Q24H",
+              "confidence": 0.8446,
+              "area_sqm": 4516.1259
+            }
+          ]
+        },
+        {
+          "id": "B1209",
+          "name": "B1209",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.29978,
+          "lon": 103.78775,
+          "gfa_sqm": 9097,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+Q24H",
+              "confidence": 0.8446,
+              "area_sqm": 4516.1259
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QXQ+XQRX",
+      "confidence": 0.8815,
+      "area_sqm": 3086.5748,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "138577_626",
+          "name": "Eclipse",
+          "address": "1 Fusionopolis View",
+          "family": "bebr_2024",
+          "lat": 1.29994179707526,
+          "lon": 103.789404349716,
+          "gfa_sqm": 22495,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+XQRX",
+              "confidence": 0.8815,
+              "area_sqm": 3086.5748
+            }
+          ]
+        },
+        {
+          "id": "B1084",
+          "name": "Eclipse",
+          "address": "Fusionopolis View",
+          "family": "district_model_B",
+          "lat": 1.29994,
+          "lon": 103.7894,
+          "gfa_sqm": 33336,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+XQRX",
+              "confidence": 0.8815,
+              "area_sqm": 3086.5748
+            }
+          ]
+        },
+        {
+          "id": "B1229",
+          "name": "B1229",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.30009,
+          "lon": 103.78946,
+          "gfa_sqm": 1952,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXQ+XQRX",
+              "confidence": 0.8815,
+              "area_sqm": 3086.5748
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q2Q+2644",
+      "confidence": 0.8765,
+      "area_sqm": 2362.3753,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "138522_159",
+          "name": "Galaxis",
+          "address": "1 Fusionopolis Place Singapore, 138522",
+          "family": "bebr_2024",
+          "lat": 1.29986251400969,
+          "lon": 103.788101008299,
+          "gfa_sqm": 68839,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+2644",
+              "confidence": 0.8765,
+              "area_sqm": 2362.3753
+            }
+          ]
+        },
+        {
+          "id": "B1165",
+          "name": "B1165",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.29976,
+          "lon": 103.78805,
+          "gfa_sqm": 424,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+2644",
+              "confidence": 0.8765,
+              "area_sqm": 2362.3753
+            }
+          ]
+        },
+        {
+          "id": "B1168",
+          "name": "B1168",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.30017,
+          "lon": 103.78798,
+          "gfa_sqm": 368,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+2644",
+              "confidence": 0.8765,
+              "area_sqm": 2362.3753
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q2Q+9W2H",
+      "confidence": 0.923,
+      "area_sqm": 1819.2637,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "B1076",
+          "name": "Central Exchange Green",
+          "address": "Central Exchange Green",
+          "family": "district_model_B",
+          "lat": 1.30079,
+          "lon": 103.78974,
+          "gfa_sqm": 9771,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+9W2H",
+              "confidence": 0.923,
+              "area_sqm": 1819.2637
+            }
+          ]
+        },
+        {
+          "id": "B1134",
+          "name": "B1134",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.30075,
+          "lon": 103.79001,
+          "gfa_sqm": 430,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+9W2H",
+              "confidence": 0.923,
+              "area_sqm": 1819.2637
+            }
+          ]
+        },
+        {
+          "id": "B1208",
+          "name": "B1208",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.30078,
+          "lon": 103.78974,
+          "gfa_sqm": 246,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2Q+9W2H",
+              "confidence": 0.923,
+              "area_sqm": 1819.2637
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q2V+RCH8",
+      "confidence": 0.7963,
+      "area_sqm": 3607.3171,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "138665_936",
+          "name": "Neuros (Biopolis)",
+          "address": "8 Biomedical Grove",
+          "family": "bebr_2024",
+          "lat": 1.3021738521009,
+          "lon": 103.793545248978,
+          "gfa_sqm": 35564,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2V+RCH8",
+              "confidence": 0.7963,
+              "area_sqm": 3607.3171
+            }
+          ]
+        },
+        {
+          "id": "B1085",
+          "name": "Biomedical Grove",
+          "address": "Biomedical Grove",
+          "family": "district_model_B",
+          "lat": 1.30217,
+          "lon": 103.79355,
+          "gfa_sqm": 23331,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2V+RCH8",
+              "confidence": 0.7963,
+              "area_sqm": 3607.3171
+            }
+          ]
+        },
+        {
+          "id": "B1086",
+          "name": "Biomedical Grove",
+          "address": "Biomedical Grove",
+          "family": "district_model_B",
+          "lat": 1.3021,
+          "lon": 103.79372,
+          "gfa_sqm": 7912,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2V+RCH8",
+              "confidence": 0.7963,
+              "area_sqm": 3607.3171
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q3Q+R5W9",
+      "confidence": 0.8671,
+      "area_sqm": 666.5968,
+      "engine_point_count": 3,
+      "engine_records": [
+        {
+          "id": "139212_947",
+          "name": "ROCHESTER COMMON",
+          "address": "1 ROCHESTER PARK",
+          "family": "bebr_2024",
+          "lat": 1.30462193287417,
+          "lon": 103.787905412944,
+          "gfa_sqm": 36670,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q3Q+R5W9",
+              "confidence": 0.8671,
+              "area_sqm": 666.5968
+            }
+          ]
+        },
+        {
+          "id": "B1082",
+          "name": "Rochester Park",
+          "address": "Rochester Park",
+          "family": "district_model_B",
+          "lat": 1.30467,
+          "lon": 103.78789,
+          "gfa_sqm": 590,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q3Q+R5W9",
+              "confidence": 0.8671,
+              "area_sqm": 666.5968
+            }
+          ]
+        },
+        {
+          "id": "B1252",
+          "name": "Rochester Park",
+          "address": "Rochester Park",
+          "family": "district_model_B",
+          "lat": 1.30462,
+          "lon": 103.78791,
+          "gfa_sqm": 9866,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q3Q+R5W9",
+              "confidence": 0.8671,
+              "area_sqm": 666.5968
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QWP+XX2C",
+      "confidence": 0.8643,
+      "area_sqm": 2438.6341,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "B1009",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29738,
+          "lon": 103.78735,
+          "gfa_sqm": 4789,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWP+XX2C",
+              "confidence": 0.8643,
+              "area_sqm": 2438.6341
+            }
+          ]
+        },
+        {
+          "id": "B1142",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29738,
+          "lon": 103.78735,
+          "gfa_sqm": 985,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWP+XX2C",
+              "confidence": 0.8643,
+              "area_sqm": 2438.6341
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QWQ+5PFR",
+      "confidence": 0.9507,
+      "area_sqm": 3650.0974,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "Z28",
+          "name": "Institute of Microelectronics",
+          "address": "11 Science Park Road, Singapore Science Park II",
+          "family": "district_model_Z",
+          "lat": 1.29535,
+          "lon": 103.7892,
+          "gfa_sqm": 33314,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWQ+5PFR",
+              "confidence": 0.9507,
+              "area_sqm": 3650.0974
+            }
+          ]
+        },
+        {
+          "id": "B1005",
+          "name": "P+F",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29541,
+          "lon": 103.78924,
+          "gfa_sqm": 19632,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWQ+5PFR",
+              "confidence": 0.9507,
+              "area_sqm": 3650.0974
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QWR+QQ4G",
+      "confidence": 0.8838,
+      "area_sqm": 232.6119,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "B1073",
+          "name": "Portsdown Road",
+          "address": "Portsdown Road",
+          "family": "district_model_B",
+          "lat": 1.29689,
+          "lon": 103.79199,
+          "gfa_sqm": 1286,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+QQ4G",
+              "confidence": 0.8838,
+              "area_sqm": 232.6119
+            }
+          ]
+        },
+        {
+          "id": "B1154",
+          "name": "Portsdown Road",
+          "address": "Portsdown Road",
+          "family": "district_model_B",
+          "lat": 1.29689,
+          "lon": 103.79199,
+          "gfa_sqm": 828,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QWR+QQ4G",
+              "confidence": 0.8838,
+              "area_sqm": 232.6119
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH57QXP+7JH5",
+      "confidence": 0.9118,
+      "area_sqm": 2487.2973,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "B1034",
+          "name": "B1034",
+          "address": "",
+          "family": "district_model_B",
+          "lat": 1.29816,
+          "lon": 103.78674,
+          "gfa_sqm": 41,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXP+7JH5",
+              "confidence": 0.9118,
+              "area_sqm": 2487.2973
+            }
+          ]
+        },
+        {
+          "id": "B1191",
+          "name": "Ayer Rajah Crescent",
+          "address": "Ayer Rajah Crescent",
+          "family": "district_model_B",
+          "lat": 1.29814,
+          "lon": 103.78656,
+          "gfa_sqm": 10371,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH57QXP+7JH5",
+              "confidence": 0.9118,
+              "area_sqm": 2487.2973
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q2V+G7CC",
+      "confidence": 0.9095,
+      "area_sqm": 2542.4492,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "B1040",
+          "name": "Biopolis Drive",
+          "address": "Biopolis Drive",
+          "family": "district_model_B",
+          "lat": 1.30121,
+          "lon": 103.79298,
+          "gfa_sqm": 46995,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2V+G7CC",
+              "confidence": 0.9095,
+              "area_sqm": 2542.4492
+            }
+          ]
+        },
+        {
+          "id": "B1088",
+          "name": "Biopolis Drive",
+          "address": "Biopolis Drive",
+          "family": "district_model_B",
+          "lat": 1.30121,
+          "lon": 103.79298,
+          "gfa_sqm": 18212,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q2V+G7CC",
+              "confidence": 0.9095,
+              "area_sqm": 2542.4492
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "footprint_id": "6PH58Q4Q+93M9",
+      "confidence": 0.872,
+      "area_sqm": 192.6143,
+      "engine_point_count": 2,
+      "engine_records": [
+        {
+          "id": "B1030",
+          "name": "Rochester Drive",
+          "address": "Rochester Drive",
+          "family": "district_model_B",
+          "lat": 1.30598,
+          "lon": 103.7877,
+          "gfa_sqm": 30819,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q4Q+93M9",
+              "confidence": 0.872,
+              "area_sqm": 192.6143
+            }
+          ]
+        },
+        {
+          "id": "B1032",
+          "name": "Rochester Drive",
+          "address": "Rochester Drive",
+          "family": "district_model_B",
+          "lat": 1.30598,
+          "lon": 103.7877,
+          "gfa_sqm": 79156,
+          "coordinate_quality": null,
+          "matches": [
+            {
+              "footprint_id": "6PH58Q4Q+93M9",
+              "confidence": 0.872,
+              "area_sqm": 192.6143
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "canonical_candidate_definition": {
+    "rule": "exactly one containing polygon; polygon contains exactly one runtime point; footprint confidence >= 0.85",
+    "confidence_threshold": 0.85,
+    "does_not_assert": [
+      "same semantic extent",
+      "authoritative building identity",
+      "physical intervention eligibility"
+    ]
+  },
+  "high_confidence_canonical_building_candidates": [
+    {
+      "id": "B1118",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29594,
+      "lon": 103.79069,
+      "gfa_sqm": 16431,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWR+98P8",
+      "confidence": 0.9545,
+      "area_sqm": 4994.1814
+    },
+    {
+      "id": "B1281",
+      "name": "Media Circle",
+      "address": "Media Circle",
+      "family": "district_model_B",
+      "lat": 1.29379,
+      "lon": 103.7931,
+      "gfa_sqm": 8606,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QVV+F675",
+      "confidence": 0.938,
+      "area_sqm": 2382.9336
+    },
+    {
+      "id": "B1091",
+      "name": "Waterloo",
+      "address": "Woking Road",
+      "family": "district_model_B",
+      "lat": 1.29652,
+      "lon": 103.79419,
+      "gfa_sqm": 1578,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWV+JM8H",
+      "confidence": 0.9378,
+      "area_sqm": 391.7741
+    },
+    {
+      "id": "B1006",
+      "name": "Thales",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29615,
+      "lon": 103.78807,
+      "gfa_sqm": 43900,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWQ+F6G3",
+      "confidence": 0.9342,
+      "area_sqm": 10098.8984
+    },
+    {
+      "id": "B1192",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29837,
+      "lon": 103.78595,
+      "gfa_sqm": 10519,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QXP+89XR",
+      "confidence": 0.9302,
+      "area_sqm": 2688.1565
+    },
+    {
+      "id": "Z24",
+      "name": "SPARKLE",
+      "address": "45 SCIENCE PARK ROAD, SINGAPORE 117407",
+      "family": "district_model_Z",
+      "lat": 1.29482,
+      "lon": 103.78878,
+      "gfa_sqm": 7637,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QVQ+VF5R",
+      "confidence": 0.926,
+      "area_sqm": 2954.4105
+    },
+    {
+      "id": "B1193",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29747,
+      "lon": 103.78624,
+      "gfa_sqm": 12312,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWP+WGR5",
+      "confidence": 0.9211,
+      "area_sqm": 1701.2372
+    },
+    {
+      "id": "B1198",
+      "name": "Portsdown Road",
+      "address": "Portsdown Road",
+      "family": "district_model_B",
+      "lat": 1.29358,
+      "lon": 103.79606,
+      "gfa_sqm": 359,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QVW+CCGF",
+      "confidence": 0.9209,
+      "area_sqm": 198.4001
+    },
+    {
+      "id": "B1069",
+      "name": "Rochester Park",
+      "address": "Rochester Park",
+      "family": "district_model_B",
+      "lat": 1.30626,
+      "lon": 103.78759,
+      "gfa_sqm": 630,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q4Q+F2WW",
+      "confidence": 0.9142,
+      "area_sqm": 216.0222
+    },
+    {
+      "id": "B1047",
+      "name": "B1047",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30112,
+      "lon": 103.78826,
+      "gfa_sqm": 2295,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q2Q+F82R",
+      "confidence": 0.914,
+      "area_sqm": 106.9195
+    },
+    {
+      "id": "B1003",
+      "name": "The Star Vista",
+      "address": "Vista Exchange Green",
+      "family": "district_model_B",
+      "lat": 1.30687,
+      "lon": 103.78847,
+      "gfa_sqm": 171199,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q4Q+P9WG",
+      "confidence": 0.9057,
+      "area_sqm": 6760.6425
+    },
+    {
+      "id": "B1279",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29649,
+      "lon": 103.79023,
+      "gfa_sqm": 67249,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWR+H3Q9",
+      "confidence": 0.9034,
+      "area_sqm": 6623.0921
+    },
+    {
+      "id": "B1035",
+      "name": "B1035",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.2998,
+      "lon": 103.78854,
+      "gfa_sqm": 117,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q2Q+4F7M",
+      "confidence": 0.8859,
+      "area_sqm": 4698.5805
+    },
+    {
+      "id": "B1024",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29678,
+      "lon": 103.78676,
+      "gfa_sqm": 28267,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWP+QM27",
+      "confidence": 0.8842,
+      "area_sqm": 2103.4416
+    },
+    {
+      "id": "B1224",
+      "name": "B1224",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.29947,
+      "lon": 103.78825,
+      "gfa_sqm": 261,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QXQ+M6H8",
+      "confidence": 0.8818,
+      "area_sqm": 5466.9822
+    },
+    {
+      "id": "B1245",
+      "name": "B1245",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30047,
+      "lon": 103.78681,
+      "gfa_sqm": 79,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q2P+5MHJ",
+      "confidence": 0.876,
+      "area_sqm": 509.0564
+    },
+    {
+      "id": "B1228",
+      "name": "B1228",
+      "address": "",
+      "family": "district_model_B",
+      "lat": 1.30057,
+      "lon": 103.78661,
+      "gfa_sqm": 1539,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q2P+6JG2",
+      "confidence": 0.8654,
+      "area_sqm": 134.4053
+    },
+    {
+      "id": "B1141",
+      "name": "Ayer Rajah Crescent",
+      "address": "Ayer Rajah Crescent",
+      "family": "district_model_B",
+      "lat": 1.29732,
+      "lon": 103.78684,
+      "gfa_sqm": 4472,
+      "coordinate_quality": null,
+      "footprint_id": "6PH57QWP+XP3W",
+      "confidence": 0.8604,
+      "area_sqm": 934.8895
+    },
+    {
+      "id": "B1140",
+      "name": "Vista Exchange Green",
+      "address": "Vista Exchange Green",
+      "family": "district_model_B",
+      "lat": 1.30723,
+      "lon": 103.7872,
+      "gfa_sqm": 4952,
+      "coordinate_quality": null,
+      "footprint_id": "6PH58Q4P+WXC7",
+      "confidence": 0.8603,
+      "area_sqm": 2437.9388
+    }
+  ],
+  "galaxis_regression": {
+    "engine_id": "138522_159",
+    "expected_footprint_id": "6PH58Q2Q+2644",
+    "actual_matches": [
+      "6PH58Q2Q+2644"
+    ],
+    "preserved": true
+  },
+  "provenance": {
+    "map_data": {
+      "path": "C:\\Users\\aiina\\Documents\\Codex\\2026-08-10\\machiavelli-integration\\machiavelli_v26_modular\\assets\\data\\map-data.js",
+      "sha256": "c3b85a48865e92a08fc47be898a48baf0f4b11acb9fd0256d0487fef09559dbd"
+    },
+    "footprints": {
+      "path": "C:\\Users\\aiina\\Downloads\\31d_buildings.csv\\31d_buildings.csv",
+      "sha256": "399bffa819656d0d563ef5c7cde5d6f43b5d94eb469b273068e871ed676c0d7e"
+    }
+  },
+  "engine_inputs_modified": false,
+  "physical_intervention_eligibility_assigned": false
+}

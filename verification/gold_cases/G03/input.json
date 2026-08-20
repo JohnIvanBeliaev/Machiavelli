@@ -1,0 +1,6 @@
+{
+  "operation": "effective_weight",
+  "declared": 10,
+  "target": 20,
+  "alpha": 0.55
+}

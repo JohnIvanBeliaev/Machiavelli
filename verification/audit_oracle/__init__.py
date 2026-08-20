@@ -1,0 +1,1 @@
+"""Independent Machiavelli verification oracle."""

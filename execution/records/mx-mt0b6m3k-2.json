@@ -1,0 +1,1452 @@
+{
+  "execution_id": "mx-mt0b6m3k-2",
+  "case_id": "QTSZ08__Balanced__baseline",
+  "engine_hash": "b2e2095a8c7702856eca30212c3b1123154ef403acbf2412aedb2f124b10cc76",
+  "configuration_hash": "d5aa979cabb68ae2cfc56562c667f572ecbaf81c357bf1e96b25c814960eb82c",
+  "input_snapshot": {
+    "kpis": {
+      "eui": 73.7,
+      "carbon": 36,
+      "heat": 28.4,
+      "green": 8.6,
+      "access": 0.812,
+      "density": 0,
+      "equity": 0.602,
+      "economy": 0.336
+    },
+    "treeShade": 0.6,
+    "treeMaturity": 0.369
+  },
+  "parameter_snapshot": {
+    "coreScoreBlend": 0.85,
+    "auxScoreBlend": 0.15,
+    "auxScoreCap": 5.5,
+    "subzoneScoreScale": 4,
+    "declaredPriorityWeights": {
+      "eui": 12.5,
+      "carbon": 12.5,
+      "heat": 12.5,
+      "green": 12.5,
+      "access": 12.5,
+      "density": 12.5,
+      "equity": 12.5,
+      "economy": 12.5
+    },
+    "scenarioTargetWeights": null,
+    "weightBlendAlpha": null,
+    "effectiveWeights": {
+      "eui": 12.5,
+      "carbon": 12.5,
+      "heat": 12.5,
+      "green": 12.5,
+      "access": 12.5,
+      "density": 12.5,
+      "equity": 12.5,
+      "economy": 12.5
+    },
+    "scenarioMultiplier": 1
+  },
+  "nodes": [
+    {
+      "id": "input.treeShade",
+      "type": "observedInput",
+      "value": 0.6,
+      "meta": {
+        "unit": "ratio",
+        "alternativeId": "Energy package"
+      }
+    },
+    {
+      "id": "derived.treeGreen",
+      "type": "derivedValue",
+      "value": 19.014,
+      "meta": {
+        "operation": "treeShade*28 + treeMaturity*6"
+      }
+    },
+    {
+      "id": "kpi.green",
+      "type": "derivedKpi",
+      "value": 8.6,
+      "meta": {
+        "unit": "percent"
+      }
+    },
+    {
+      "id": "derived.greenMitigation",
+      "type": "derivedValue",
+      "value": 0.364,
+      "meta": {
+        "role": "heat mitigation"
+      }
+    },
+    {
+      "id": "kpi.heat",
+      "type": "derivedKpi",
+      "value": 28.4,
+      "meta": {
+        "unit": "degC"
+      }
+    },
+    {
+      "id": "derived.heatStress",
+      "type": "derivedValue",
+      "value": 0.2,
+      "meta": {
+        "scenarioHeatAdd": 0,
+        "densityHeatAmplification": 0
+      }
+    },
+    {
+      "id": "clamp.greenTreeBlend",
+      "type": "clamp",
+      "value": 8.6,
+      "meta": {
+        "inputValue": 8.5563,
+        "min": 0,
+        "max": 38,
+        "clamped": true,
+        "rounding": "0.1",
+        "applied": true
+      }
+    },
+    {
+      "id": "clamp.greenNdviBlend",
+      "type": "clamp",
+      "value": 8.6,
+      "meta": {
+        "inputValue": 6.191999999999999,
+        "min": 0,
+        "max": 46,
+        "clamped": true,
+        "rounding": "0.1",
+        "applied": false
+      }
+    },
+    {
+      "id": "fallback.eui",
+      "type": "fallback",
+      "value": 73.7,
+      "meta": {
+        "used": false,
+        "reason": "missing source value",
+        "field": "eui"
+      }
+    },
+    {
+      "id": "fallback.access",
+      "type": "fallback",
+      "value": 0.8115,
+      "meta": {
+        "used": false,
+        "reason": "missing source value",
+        "field": "access"
+      }
+    },
+    {
+      "id": "fallback.green",
+      "type": "fallback",
+      "value": 8.6,
+      "meta": {
+        "used": false,
+        "reason": "missing source value",
+        "field": "green"
+      }
+    },
+    {
+      "id": "fallback.health",
+      "type": "fallback",
+      "value": 0.68,
+      "meta": {
+        "used": true,
+        "reason": "missing source value",
+        "field": "health"
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade",
+      "type": "intervention",
+      "value": "HVAC upgrade",
+      "meta": {
+        "alternativeId": "Energy package"
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.fit",
+      "type": "interventionFit",
+      "value": 0.6695044494336001,
+      "meta": {
+        "greenGap": 0.8053866666666667
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.eui",
+      "type": "kpiContribution",
+      "value": 5.2723475392896,
+      "meta": {
+        "kpi": "eui",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.carbon",
+      "type": "kpiContribution",
+      "value": 5.2723475392896,
+      "meta": {
+        "kpi": "carbon",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.heat",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "heat",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.green",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.access",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.equity",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.density",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.contribution.economy",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "fit": 0.6695044494336001
+      }
+    },
+    {
+      "id": "intervention.smart_controls",
+      "type": "intervention",
+      "value": "Smart controls",
+      "meta": {
+        "alternativeId": "Energy package"
+      }
+    },
+    {
+      "id": "intervention.smart_controls.fit",
+      "type": "interventionFit",
+      "value": 0.6843823260876801,
+      "meta": {
+        "greenGap": 0.8053866666666667
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.eui",
+      "type": "kpiContribution",
+      "value": 6.159440934789121,
+      "meta": {
+        "kpi": "eui",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.carbon",
+      "type": "kpiContribution",
+      "value": 6.159440934789121,
+      "meta": {
+        "kpi": "carbon",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.heat",
+      "type": "kpiContribution",
+      "value": 0.4516923352178689,
+      "meta": {
+        "kpi": "heat",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.green",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.access",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.equity",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.density",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.smart_controls.contribution.economy",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit",
+      "type": "intervention",
+      "value": "Envelope retrofit",
+      "meta": {
+        "alternativeId": "Energy package"
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.fit",
+      "type": "interventionFit",
+      "value": 0.6843823260876801,
+      "meta": {
+        "greenGap": 0.8053866666666667
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.eui",
+      "type": "kpiContribution",
+      "value": 4.619580701091841,
+      "meta": {
+        "kpi": "eui",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.carbon",
+      "type": "kpiContribution",
+      "value": 4.619580701091841,
+      "meta": {
+        "kpi": "carbon",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.heat",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "heat",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.green",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.access",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.equity",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.density",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.contribution.economy",
+      "type": "kpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "fit": 0.6843823260876801
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.eui",
+      "type": "weightedKpiContribution",
+      "value": 5.2723475392896,
+      "meta": {
+        "kpi": "eui",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.carbon",
+      "type": "weightedKpiContribution",
+      "value": 5.2723475392896,
+      "meta": {
+        "kpi": "carbon",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.heat",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "heat",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1.0095333333333334
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.green",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.access",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.equity",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.density",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.hvac_upgrade.weightedContribution.economy",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.eui",
+      "type": "weightedKpiContribution",
+      "value": 6.159440934789121,
+      "meta": {
+        "kpi": "eui",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.carbon",
+      "type": "weightedKpiContribution",
+      "value": 6.159440934789121,
+      "meta": {
+        "kpi": "carbon",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.heat",
+      "type": "weightedKpiContribution",
+      "value": 0.4559984688136126,
+      "meta": {
+        "kpi": "heat",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1.0095333333333334
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.green",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.access",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.equity",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.density",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.smart_controls.weightedContribution.economy",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.eui",
+      "type": "weightedKpiContribution",
+      "value": 4.619580701091841,
+      "meta": {
+        "kpi": "eui",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.carbon",
+      "type": "weightedKpiContribution",
+      "value": 4.619580701091841,
+      "meta": {
+        "kpi": "carbon",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.heat",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "heat",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1.0095333333333334
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.green",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "green",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.access",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "access",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.equity",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "equity",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.density",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "density",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "intervention.envelope_retrofit.weightedContribution.economy",
+      "type": "weightedKpiContribution",
+      "value": 0,
+      "meta": {
+        "kpi": "economy",
+        "effectiveWeight": 12.5,
+        "weightDenominator": 50,
+        "scenarioFactor": 1,
+        "postFactor": 1
+      }
+    },
+    {
+      "id": "aggregate.coreScore",
+      "type": "aggregate",
+      "value": 32.55873681915474,
+      "meta": {
+        "fullPrecision": true
+      }
+    },
+    {
+      "id": "aggregate.auxScore",
+      "type": "aggregate",
+      "value": 0,
+      "meta": {
+        "fullPrecision": true
+      }
+    },
+    {
+      "id": "aggregate.auxShift",
+      "type": "clamp",
+      "value": -4.883810522873212,
+      "meta": {
+        "preClamp": -4.883810522873212,
+        "min": -5.5,
+        "max": 5.5
+      }
+    },
+    {
+      "id": "aggregate.mean",
+      "type": "output",
+      "value": 27.674926296281527,
+      "meta": {
+        "fullPrecision": true
+      }
+    },
+    {
+      "id": "risk.uncertainty",
+      "type": "proxy",
+      "value": 5,
+      "meta": {
+        "min": 5,
+        "max": 18
+      }
+    },
+    {
+      "id": "risk.p05",
+      "type": "proxy",
+      "value": 22.674926296281527,
+      "meta": {
+        "operation": "mean - uncertainty"
+      }
+    },
+    {
+      "id": "risk.lowerTail",
+      "type": "proxy",
+      "value": 21.274926296281528,
+      "meta": {
+        "operation": "p05 - uncertainty * 0.28"
+      }
+    },
+    {
+      "id": "risk.lockPenalty",
+      "type": "penalty",
+      "value": 8.5,
+      "meta": {
+        "lock": "medium"
+      }
+    },
+    {
+      "id": "risk.score",
+      "type": "output",
+      "value": 17.674926296281527,
+      "meta": {
+        "operation": "mean - lockPenalty - 0.3*(mean-p05)"
+      }
+    },
+    {
+      "id": "rank.rank_mean",
+      "type": "formalRank",
+      "value": 4,
+      "meta": {
+        "basis": "_mean_full",
+        "fullPrecision": true
+      }
+    },
+    {
+      "id": "rank.rank_risk",
+      "type": "formalRank",
+      "value": 5,
+      "meta": {
+        "basis": "_risk_full",
+        "fullPrecision": true
+      }
+    },
+    {
+      "id": "constraint.feasibility",
+      "type": "constraint",
+      "value": true,
+      "meta": {
+        "label": "Admissible",
+        "reasons": [],
+        "penalty": 0
+      }
+    },
+    {
+      "id": "risk.formal",
+      "type": "output",
+      "value": 17.674926296281527,
+      "meta": {
+        "preFeasibilityRisk": 17.674926296281527,
+        "admissible": true
+      }
+    },
+    {
+      "id": "rank.formalRisk",
+      "type": "formalRank",
+      "value": 5,
+      "meta": {
+        "basis": "risk after feasibility",
+        "admissible": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input.treeShade",
+      "target": "derived.treeGreen",
+      "kind": "executedDependency",
+      "meta": {
+        "path": "green"
+      }
+    },
+    {
+      "source": "input.treeShade",
+      "target": "derived.greenMitigation",
+      "kind": "numericalContribution",
+      "meta": {
+        "coefficient": 0.38,
+        "path": "heat mitigation"
+      }
+    },
+    {
+      "source": "derived.greenMitigation",
+      "target": "kpi.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "heat-risk mitigation"
+      }
+    },
+    {
+      "source": "kpi.heat",
+      "target": "derived.heatStress",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "normalized heat stress"
+      }
+    },
+    {
+      "source": "derived.treeGreen",
+      "target": "clamp.greenTreeBlend",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "green blend"
+      }
+    },
+    {
+      "source": "clamp.greenTreeBlend",
+      "target": "kpi.green",
+      "kind": "executedDependency",
+      "meta": {}
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.fit",
+      "target": "intervention.hvac_upgrade.contribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "derived.heatStress",
+      "target": "intervention.smart_controls.contribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "heat effect * heat stress"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.fit",
+      "target": "intervention.smart_controls.contribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.fit",
+      "target": "intervention.envelope_retrofit.contribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "intervention auxiliary effect * fit"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.eui",
+      "target": "intervention.hvac_upgrade.weightedContribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.weightedContribution.eui",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "eui"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.carbon",
+      "target": "intervention.hvac_upgrade.weightedContribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.weightedContribution.carbon",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "carbon"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.heat",
+      "target": "intervention.hvac_upgrade.weightedContribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.green",
+      "target": "intervention.hvac_upgrade.weightedContribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.access",
+      "target": "intervention.hvac_upgrade.weightedContribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.equity",
+      "target": "intervention.hvac_upgrade.weightedContribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.density",
+      "target": "intervention.hvac_upgrade.weightedContribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.hvac_upgrade.contribution.economy",
+      "target": "intervention.hvac_upgrade.weightedContribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.eui",
+      "target": "intervention.smart_controls.weightedContribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.weightedContribution.eui",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "eui"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.carbon",
+      "target": "intervention.smart_controls.weightedContribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.weightedContribution.carbon",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "carbon"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.heat",
+      "target": "intervention.smart_controls.weightedContribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.weightedContribution.heat",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "heat"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.green",
+      "target": "intervention.smart_controls.weightedContribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.access",
+      "target": "intervention.smart_controls.weightedContribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.equity",
+      "target": "intervention.smart_controls.weightedContribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.density",
+      "target": "intervention.smart_controls.weightedContribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.smart_controls.contribution.economy",
+      "target": "intervention.smart_controls.weightedContribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.eui",
+      "target": "intervention.envelope_retrofit.weightedContribution.eui",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.weightedContribution.eui",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "eui"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.carbon",
+      "target": "intervention.envelope_retrofit.weightedContribution.carbon",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.weightedContribution.carbon",
+      "target": "aggregate.coreScore",
+      "kind": "numericalContribution",
+      "meta": {
+        "kpi": "carbon"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.heat",
+      "target": "intervention.envelope_retrofit.weightedContribution.heat",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.green",
+      "target": "intervention.envelope_retrofit.weightedContribution.green",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.access",
+      "target": "intervention.envelope_retrofit.weightedContribution.access",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.equity",
+      "target": "intervention.envelope_retrofit.weightedContribution.equity",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.density",
+      "target": "intervention.envelope_retrofit.weightedContribution.density",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "intervention.envelope_retrofit.contribution.economy",
+      "target": "intervention.envelope_retrofit.weightedContribution.economy",
+      "kind": "numericalContribution",
+      "meta": {
+        "operation": "KPI boost * effective weight share * score scale * scenario"
+      }
+    },
+    {
+      "source": "aggregate.coreScore",
+      "target": "aggregate.mean",
+      "kind": "numericalContribution",
+      "meta": {
+        "via": "auxShift"
+      }
+    },
+    {
+      "source": "aggregate.auxScore",
+      "target": "aggregate.mean",
+      "kind": "numericalContribution",
+      "meta": {
+        "via": "auxShift",
+        "cap": 5.5
+      }
+    },
+    {
+      "source": "aggregate.mean",
+      "target": "risk.p05",
+      "kind": "executedDependency",
+      "meta": {}
+    },
+    {
+      "source": "risk.uncertainty",
+      "target": "risk.p05",
+      "kind": "numericalContribution",
+      "meta": {}
+    },
+    {
+      "source": "risk.p05",
+      "target": "risk.lowerTail",
+      "kind": "executedDependency",
+      "meta": {}
+    },
+    {
+      "source": "aggregate.mean",
+      "target": "risk.score",
+      "kind": "numericalContribution",
+      "meta": {}
+    },
+    {
+      "source": "risk.p05",
+      "target": "risk.score",
+      "kind": "numericalContribution",
+      "meta": {
+        "coefficient": 0.3
+      }
+    },
+    {
+      "source": "risk.lockPenalty",
+      "target": "risk.score",
+      "kind": "numericalContribution",
+      "meta": {
+        "coefficient": -1
+      }
+    },
+    {
+      "source": "aggregate.mean",
+      "target": "rank.rank_mean",
+      "kind": "rankingOperation",
+      "meta": {
+        "tieTolerance": 1e-10
+      }
+    },
+    {
+      "source": "risk.score",
+      "target": "rank.rank_risk",
+      "kind": "rankingOperation",
+      "meta": {
+        "tieTolerance": 1e-10
+      }
+    },
+    {
+      "source": "risk.score",
+      "target": "constraint.feasibility",
+      "kind": "constraintCheck",
+      "meta": {}
+    },
+    {
+      "source": "constraint.feasibility",
+      "target": "risk.formal",
+      "kind": "executedDependency",
+      "meta": {}
+    },
+    {
+      "source": "risk.formal",
+      "target": "rank.formalRisk",
+      "kind": "rankingOperation",
+      "meta": {
+        "excluded": false
+      }
+    }
+  ],
+  "outputs": {
+    "alternative_id": "Energy package",
+    "core_score": 32.55873681915474,
+    "aux_score": 0,
+    "aux_shift": -4.883810522873212,
+    "mean_score": 27.674926296281527,
+    "downside_proxy": 22.674926296281527,
+    "lower_tail_proxy": 21.274926296281528,
+    "lock_in": 8.5,
+    "final_score": 17.674926296281527,
+    "feasible": true,
+    "rank": 5
+  },
+  "verification_status": {
+    "trace": "PASS",
+    "oracle": "PASS",
+    "trace_details": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  "record_hash": "24707a1fab6f7a0730b12f3869d4351b1cc28577454225afa3dd96917de04e87"
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "machiavelli.physical-building.golden-case.v1",
+  "building_id": "physical-building-galaxis-138522",
+  "identity": {
+    "engine_record_id": "138522_159",
+    "name": "Galaxis",
+    "address": "1 Fusionopolis Place Singapore, 138522",
+    "latitude": 1.29986251400969,
+    "longitude": 103.788101008299,
+    "subzone_id": "QTSZ08"
+  },
+  "status": "PARTIALLY_GROUNDED_EXTENT_UNRECONCILED",
+  "authoritative_engine_facts": {
+    "gfa_sqm": {
+      "value": 68839,
+      "status": "SOURCE_REPORTED",
+      "source": "BCA engine record 138522_159"
+    },
+    "eui_kwh_m2_yr": {
+      "value": 128.3,
+      "status": "SOURCE_REPORTED",
+      "source": "BCA engine record 138522_159"
+    },
+    "carbon": {
+      "value": 51.6,
+      "status": "SOURCE_REPORTED",
+      "source": "BCA engine record 138522_159"
+    },
+    "green_mark": {
+      "value": "Platinum",
+      "year": 2014,
+      "status": "SOURCE_REPORTED"
+    }
+  },
+  "candidate_table_facts": {
+    "height_m": {
+      "value": 62.0,
+      "status": "SOURCE_REPORTED_UNVERIFIED_LINEAGE"
+    },
+    "floors": {
+      "value": 18,
+      "status": "SOURCE_REPORTED_UNVERIFIED_LINEAGE"
+    },
+    "footprint_area_sqm": {
+      "value": 8419.540721,
+      "status": "SOURCE_REPORTED_UNVERIFIED_LINEAGE"
+    },
+    "gfa_bca_sqm": {
+      "value": 68839.0,
+      "status": "SOURCE_REPORTED",
+      "matches_engine_record": true
+    },
+    "gfa_calculated_sqm": {
+      "value": 522011.5247,
+      "status": "REJECTED_INVALID_DIMENSION",
+      "reason": "equals footprint area multiplied by height (m3), not floor area (m2)"
+    }
+  },
+  "machine_footprint_evidence": {
+    "source_kind": "MACHINE_EXTRACTED_BUILDING_FOOTPRINT",
+    "candidate_count_in_audit_window": 144,
+    "nearest_candidate": {
+      "source_centroid": {
+        "latitude": 1.30000112,
+        "longitude": 103.78808533
+      },
+      "source_area_sqm": 2362.3753,
+      "source_confidence": 0.8765,
+      "full_plus_code": "6PH58Q2Q+2644",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103.787942685584,
+              1.29964130546378
+            ],
+            [
+              103.787937811245,
+              1.29971293314609
+            ],
+            [
+              103.788160563732,
+              1.2997282886791
+            ],
+            [
+              103.788153612439,
+              1.29983043697132
+            ],
+            [
+              103.78829486901,
+              1.29984017454607
+            ],
+            [
+              103.788266730189,
+              1.30025367025927
+            ],
+            [
+              103.788213477198,
+              1.30024999923661
+            ],
+            [
+              103.788210626467,
+              1.30029189022396
+            ],
+            [
+              103.787947275492,
+              1.30027373596802
+            ],
+            [
+              103.787954729994,
+              1.30016419346172
+            ],
+            [
+              103.787916221784,
+              1.30016153887482
+            ],
+            [
+              103.787927765547,
+              1.29999190540248
+            ],
+            [
+              103.787894986189,
+              1.29998964573896
+            ],
+            [
+              103.787901532991,
+              1.2998934416264
+            ],
+            [
+              103.787880435127,
+              1.29989198723339
+            ],
+            [
+              103.787887776357,
+              1.29978410912358
+            ],
+            [
+              103.787908874217,
+              1.29978556351489
+            ],
+            [
+              103.787918803167,
+              1.2996396591191
+            ],
+            [
+              103.787942685584,
+              1.29964130546378
+            ]
+          ]
+        ]
+      },
+      "computed_area_sqm": 2367.663775725499,
+      "perimeter_m": 231.64962923594229,
+      "contains_engine_point": true,
+      "engine_point_to_boundary_m": 0.0,
+      "engine_point_to_vertex_mean_centroid_m": 13.555707788101106
+    },
+    "match_status": "SPATIALLY_LINKED_IDENTITY_PLAUSIBLE_EXTENT_UNRECONCILED",
+    "interpreted_entity_type": "BUILDING_MASS_OR_TOWER_FOOTPRINT_CANDIDATE",
+    "admission": "MAP_ONLY_PROVENANCE",
+    "numerical_contribution_edges_allowed": false,
+    "reason": "The engine coordinate falls inside the polygon, but the source has no shared identifier/name and its area does not reconcile with the candidate table footprint. The two records may describe a tower/building mass versus a wider development extent."
+  },
+  "height_raster_evidence": {
+    "source": "C:\\Users\\aiina\\Downloads\\cooling-district-mvp-v3-osm\\data\\grid\\one-north\\building_height.tif",
+    "grid_resolution_m": 100,
+    "status": "COARSE_SCENARIO_INPUT_NOT_BUILDING_OBSERVATION",
+    "admission": "NOT_ADMITTED_AS_GALAXIS_HEIGHT"
+  },
+  "execution_binding": {
+    "execution_id": "mx-mt0b6m3l-4",
+    "alternative": null,
+    "relation": "EVIDENCE_MEMBER_OF_EXECUTION_CONTEXT",
+    "binding_status": "SHADOW_ONLY",
+    "geometry_to_score_edge": "FORBIDDEN",
+    "note": "Galaxis participates in current subzone preprocessing through reported building attributes; this record does not invent a per-building runtime contribution edge."
+  },
+  "provenance": {
+    "adjusted_table": {
+      "path": "C:\\Users\\aiina\\Downloads\\One-North_Buildings_with_Adjusted_Floors.csv",
+      "sha256": "1c447e2a77e4b98c14333700ca174596d0229c958c7419f2956d77b88b1dcfe2",
+      "row_building_id": "223",
+      "row_objectid": "235"
+    },
+    "machine_footprints": {
+      "path": "C:\\Users\\aiina\\Downloads\\31d_buildings.csv\\31d_buildings.csv",
+      "sha256": "399bffa819656d0d563ef5c7cde5d6f43b5d94eb469b273068e871ed676c0d7e"
+    },
+    "height_raster": {
+      "path": "C:\\Users\\aiina\\Downloads\\cooling-district-mvp-v3-osm\\data\\grid\\one-north\\building_height.tif",
+      "sha256": "d90ce58b01363ad5dd7ae100dd52ee53ff61e2be68971871b36e4a809be25e38"
+    },
+    "execution": {
+      "path": "C:\\Users\\aiina\\Documents\\Codex\\2026-08-10\\machiavelli-integration\\machiavelli_v26_modular\\execution\\records\\mx-mt0b6m3l-4.json",
+      "sha256": "71af071e2dfb7479a6250c1e1560658d927114a57f29e71a94727b5503383f57"
+    }
+  }
+}

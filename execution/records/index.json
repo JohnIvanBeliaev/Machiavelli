@@ -1,0 +1,49 @@
+{
+  "case_id": "QTSZ08__Balanced__baseline",
+  "engine_hash": "b2e2095a8c7702856eca30212c3b1123154ef403acbf2412aedb2f124b10cc76",
+  "winner": "Balanced",
+  "executions": [
+    {
+      "alternative_id": "Climate package",
+      "execution_id": "mx-mt0b6m3i-1",
+      "record_hash": "4b93854cc047c0f2e862d73cd5ffca74a6395c15a6f648561a93763862136c0a",
+      "rank": 3,
+      "selected": false
+    },
+    {
+      "alternative_id": "Energy package",
+      "execution_id": "mx-mt0b6m3k-2",
+      "record_hash": "24707a1fab6f7a0730b12f3869d4351b1cc28577454225afa3dd96917de04e87",
+      "rank": 5,
+      "selected": false
+    },
+    {
+      "alternative_id": "Deep green",
+      "execution_id": "mx-mt0b6m3l-3",
+      "record_hash": "af56e4b48e5a31eb843b31c9589ef0eb759f7106691b3b3bdee157066ec8a8d0",
+      "rank": 2,
+      "selected": false
+    },
+    {
+      "alternative_id": "Balanced",
+      "execution_id": "mx-mt0b6m3l-4",
+      "record_hash": "72c173a696741432f5f533285ab64e767a375e56f78f04e1e2002a449c3950de",
+      "rank": 1,
+      "selected": true
+    },
+    {
+      "alternative_id": "Quick wins",
+      "execution_id": "mx-mt0b6m3m-5",
+      "record_hash": "388babee4e76e68b37de20134acf83555198bc07c9879bc82cde95a93cd8b797",
+      "rank": 6,
+      "selected": false
+    },
+    {
+      "alternative_id": "Transformative",
+      "execution_id": "mx-mt0b6m3m-6",
+      "record_hash": "9afe4a44084b69acceb25a2fc514c53f1864af75b90e0c3a1ab375c5e84a2239",
+      "rank": 4,
+      "selected": false
+    }
+  ]
+}

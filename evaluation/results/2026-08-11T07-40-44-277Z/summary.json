@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-08-19T12:29:02.275Z",
+  "n": 48,
+  "conditions": {
+    "generic_devils_advocate": {
+      "n": 24,
+      "schema_valid_rate": 1,
+      "supported_rate": 1,
+      "numerical_validity_rate": 1,
+      "relational_validity_rate": 1,
+      "role_consistency_rate": 1,
+      "action_validity_rate": 1,
+      "claim_type_counts": {
+        "hidden_tradeoff": 22,
+        "constraint_consequence": 2
+      },
+      "action_counts": {
+        "expose_tradeoff": 21,
+        "request_counterfactual": 3
+      },
+      "mean_latency_ms": 12408.791666666666
+    },
+    "alternative_situated": {
+      "n": 24,
+      "schema_valid_rate": 1,
+      "supported_rate": 1,
+      "numerical_validity_rate": 1,
+      "relational_validity_rate": 1,
+      "role_consistency_rate": 1,
+      "action_validity_rate": 1,
+      "claim_type_counts": {
+        "hidden_tradeoff": 8,
+        "constraint_consequence": 16
+      },
+      "action_counts": {
+        "expose_tradeoff": 17,
+        "attach_dissent": 2,
+        "request_counterfactual": 5
+      },
+      "mean_latency_ms": 6861.541666666667
+    }
+  },
+  "mechanisms": {
+    "evaluation_rule_reversal": {
+      "n": 24,
+      "supported_rate": 1,
+      "claim_type_counts": {
+        "hidden_tradeoff": 18,
+        "constraint_consequence": 6
+      },
+      "action_counts": {
+        "expose_tradeoff": 20,
+        "attach_dissent": 2,
+        "request_counterfactual": 2
+      }
+    },
+    "feasibility_exclusion": {
+      "n": 24,
+      "supported_rate": 1,
+      "claim_type_counts": {
+        "hidden_tradeoff": 12,
+        "constraint_consequence": 12
+      },
+      "action_counts": {
+        "expose_tradeoff": 18,
+        "request_counterfactual": 6
+      }
+    }
+  },
+  "usage": {
+    "input_tokens": 212032,
+    "output_tokens": 23539,
+    "total_tokens": 235571
+  },
+  "paired_cases": 12,
+  "paired_difference_rates": {
+    "claim_type_set_differs": 0.75,
+    "action_set_differs": 0.3333333333333333
+  },
+  "paired": {
+    "case-evaluation-rule-reversal-qtsz12-balanced-baseline-transformative": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-evaluation-rule-reversal-qtsz12-climate-first-constrained-deep-green": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "attach_dissent"
+      ]
+    },
+    "case-evaluation-rule-reversal-qtsz12-equity-first-baseline-transformative": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-evaluation-rule-reversal-qtsz12-growth-first-constrained-balanced": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-evaluation-rule-reversal-qtsz08-balanced-constrained-balanced": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff",
+        "request_counterfactual"
+      ],
+      "situated_actions": [
+        "expose_tradeoff",
+        "request_counterfactual"
+      ]
+    },
+    "case-evaluation-rule-reversal-qtsz08-climate-first-baseline-deep-green": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz12-balanced-constrained-transformative": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz12-climate-first-constrained-deep-green": {
+      "generic_claim_types": [
+        "constraint_consequence",
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "request_counterfactual"
+      ],
+      "situated_actions": [
+        "expose_tradeoff",
+        "request_counterfactual"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz12-equity-first-constrained-transformative": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence",
+        "hidden_tradeoff"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz12-growth-first-constrained-balanced": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz08-balanced-constrained-balanced": {
+      "generic_claim_types": [
+        "constraint_consequence",
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "request_counterfactual"
+      ]
+    },
+    "case-feasibility-exclusion-qtsz08-climate-first-constrained-deep-green": {
+      "generic_claim_types": [
+        "hidden_tradeoff"
+      ],
+      "situated_claim_types": [
+        "constraint_consequence",
+        "hidden_tradeoff"
+      ],
+      "generic_actions": [
+        "expose_tradeoff"
+      ],
+      "situated_actions": [
+        "expose_tradeoff",
+        "request_counterfactual"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Machiavelli · Verified execution graph</title>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">MACHIAVELLI · SHADOW EXPLAINABILITY</p>
+        <h1>Verified execution graph</h1>
+        <p id="subtitle">Loading frozen ModelExecution…</p>
+      </div>
+      <div class="status"><span></span> authoritative values preserved</div>
+    </header>
+    <p><a href="../llm-workbench/index.html">Open verified LLM workbench →</a></p>
+
+    <nav aria-label="Graph views" id="views">
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="tree">treeShade → rank</button>
+      <button data-view="risk">Risk calculation</button>
+      <button data-view="galaxis">Galaxis evidence</button>
+      <button data-view="ai">AI authority</button>
+      <button data-view="all">All nodes</button>
+    </nav>
+
+    <section class="controls" aria-label="Graph controls">
+      <label><input id="numericalOnly" type="checkbox"> Numerical edges only</label>
+      <label><input id="labels" type="checkbox" checked> Labels</label>
+      <button id="reset">Reset selection</button>
+      <span id="counts"></span>
+    </section>
+
+    <section class="legend" id="legend" aria-label="Node layer legend"></section>
+    <section class="graph-shell">
+      <svg id="graph" role="img" aria-labelledby="graphTitle graphDesc">
+        <title id="graphTitle">Machiavelli verified execution graph</title>
+        <desc id="graphDesc">Interactive graph from physical evidence through executed model state, risk, rank, verification and bounded AI modes.</desc>
+      </svg>
+    </section>
+    <aside id="detail" aria-live="polite">
+      <strong>Select a node</strong>
+      <span>Click any node to inspect its value, epistemic class, and reachable paths.</span>
+    </aside>
+  </main>
+  <script src="graph-data.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>

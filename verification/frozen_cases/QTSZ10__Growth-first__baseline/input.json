@@ -1,0 +1,673 @@
+{
+  "case_id": "QTSZ10__Growth-first__baseline",
+  "subzone_id": "QTSZ10",
+  "scenario_id": "baseline",
+  "priority_profile_id": "Growth-first",
+  "alternatives": {
+    "Climate package": [
+      "Shading + trees",
+      "Cool roof",
+      "Green corridors"
+    ],
+    "Energy package": [
+      "HVAC upgrade",
+      "Smart controls",
+      "Envelope retrofit"
+    ],
+    "Deep green": [
+      "Shading + trees",
+      "Green corridors",
+      "Cool roof",
+      "District cooling"
+    ],
+    "Balanced": [
+      "Smart controls",
+      "Shading + trees",
+      "HVAC upgrade",
+      "Mixed-use zoning"
+    ],
+    "Quick wins": [
+      "Smart controls",
+      "Cool roof"
+    ],
+    "Transformative": [
+      "District cooling",
+      "HVAC upgrade",
+      "Green corridors",
+      "Envelope retrofit"
+    ]
+  },
+  "criterion_values": {
+    "eui": 74,
+    "carbon": 36.2,
+    "heat": 28.2,
+    "green": 7.8,
+    "access": 0.555,
+    "density": 0,
+    "equity": 0.531,
+    "economy": 0.244
+  },
+  "declared_parameters": {
+    "priority_weights": {
+      "eui": 5,
+      "carbon": 5,
+      "heat": 5,
+      "green": 5,
+      "access": 15,
+      "density": 20,
+      "equity": 5,
+      "economy": 40
+    },
+    "scenario": {
+      "label": "Baseline 2024",
+      "source_short": "Current open-data baseline",
+      "note": "Current BCA-linked subzone baseline without additional policy stress or source-driven KPI emphasis."
+    },
+    "interventions": {
+      "HVAC upgrade": {
+        "eui_pct": [
+          -25,
+          -17.5,
+          -12
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": true,
+        "source": "BCA Republic Plaza 17.5%; range 12–25%"
+      },
+      "Smart controls": {
+        "eui_pct": [
+          -25,
+          -20,
+          -12
+        ],
+        "heat_delta": [
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "Mughal 2020 thermostat shift"
+      },
+      "Shading + trees": {
+        "eui_pct": [
+          -8,
+          -5,
+          -2
+        ],
+        "heat_delta": [
+          -2.8,
+          -2.2,
+          -1.5
+        ],
+        "green_delta": [
+          4,
+          3,
+          1.5
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "CFD SG: -2.2°C measured, NParks"
+      },
+      "Cool roof": {
+        "eui_pct": [
+          -5,
+          -3,
+          -1
+        ],
+        "heat_delta": [
+          -2.5,
+          -1.3,
+          -0.8
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "Mughal 2020: -1.3°C air temp"
+      },
+      "District cooling": {
+        "eui_pct": [
+          -40,
+          -30,
+          -20
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "vhigh",
+        "lock": true,
+        "source": "BCA: up to 40% savings"
+      },
+      "Green corridors": {
+        "eui_pct": [
+          -4,
+          -2,
+          -0.5
+        ],
+        "heat_delta": [
+          -2.2,
+          -1.8,
+          -1
+        ],
+        "green_delta": [
+          3,
+          2,
+          1
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "SMU 2024: park cool island 300m"
+      },
+      "Envelope retrofit": {
+        "eui_pct": [
+          -20,
+          -15,
+          -8
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": false,
+        "source": "BCA: double-glazing + insulation"
+      },
+      "Mixed-use zoning": {
+        "eui_pct": [
+          0,
+          0,
+          0
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "URA density/access",
+        "access_bonus": 0.15,
+        "equity_bonus": 0.12
+      }
+    },
+    "city_stats": {
+      "n": 988,
+      "median": 173.9,
+      "mean": 221.5,
+      "p10": 69.7,
+      "p25": 111.6,
+      "p75": 262.9,
+      "p90": 436.8,
+      "p95": 546.4
+    },
+    "density_to_heat_coefficient": 0.25
+  },
+  "context": {
+    "eui_n": 32,
+    "summary": {
+      "code": "QTSZ10",
+      "subzone": "DOVER",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1380336,
+      "building_count": 32,
+      "median_eui": 74,
+      "median_carbon": 36.2,
+      "median_gpr": 0,
+      "total_gfa": 274666,
+      "dominant_typology": "Mixed Development",
+      "dominant_zoning": "EDUCATIONAL INSTITUTION",
+      "typology_counts": {
+        "Mixed Development": 17,
+        "Residential": 7,
+        "School": 2,
+        "Autonomous University": 1,
+        "Service": 1,
+        "Apartments": 1
+      },
+      "zoning_counts": {
+        "EDUCATIONAL INSTITUTION": 21,
+        "ROAD": 5,
+        "RESIDENTIAL": 3,
+        "WHITE": 2,
+        "RESERVE SITE": 1
+      },
+      "district_counts": {
+        "One North": 30,
+        "PDD": 1,
+        "City-wide": 1
+      },
+      "hdb_building_count": 28,
+      "hdb_postcode_count": 28,
+      "hdb_blocks_per_sqkm": 20.28,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 303.1,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 54.5,
+      "ses_residential_carbon_kg_year_proxy": 1462.2,
+      "residential_energy_exposure_score": 0.186,
+      "green_mark_count": 18,
+      "green_mark_bca_matched_count": 1,
+      "green_mark_bca_share": 0.031,
+      "green_mark_per_100_bca": 56.3,
+      "green_mark_awards": {
+        "Platinum": 12,
+        "GoldPlus": 4,
+        "Platinum Super Low E": 1,
+        "Gold": 1
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2016.5,
+      "green_mark_high_award_count": 17,
+      "green_mark_high_award_share": 0.944,
+      "green_mark_readiness_score": 0.651,
+      "green_mark_sample_names": [
+        "Graduate Residence",
+        "Yale-NUS College",
+        "Campus for Research Excellence and Technological Enterprise (CREATE)",
+        "EduSports Building",
+        "Yale-NUS College",
+        "United World College of South East Asia - Dover Campus",
+        "United World College of South East Asia",
+        "Cinnamon & Tembusu Residential College"
+      ],
+      "tree_count": 2512,
+      "trees_per_ha": 18.2,
+      "trees_per_sqkm": 1819.8,
+      "tree_mean_height_m": 8.5,
+      "tree_median_height_m": 6,
+      "tree_median_age_yr": 5,
+      "large_tree_count": 264,
+      "xs_tree_count": 1551,
+      "large_tree_share": 0.105,
+      "xs_tree_share": 0.617,
+      "tall_tree_share": 0.242,
+      "tree_species_count": 83,
+      "dominant_tree_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut",
+      "dominant_tree_species": [
+        {
+          "species_id": "1795",
+          "count": 430,
+          "name": "Planchonella obovata",
+          "common_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut"
+        },
+        {
+          "species_id": "1969",
+          "count": 290,
+          "name": "Neolitsea cassia",
+          "common_name": "Tejur"
+        },
+        {
+          "species_id": "1666",
+          "count": 265,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1863",
+          "count": 168,
+          "name": "Syzygium myrtifolium",
+          "common_name": "Red Lip"
+        },
+        {
+          "species_id": "1436",
+          "count": 139,
+          "name": "Arfeuillea arborescens",
+          "common_name": "Hop Tree"
+        }
+      ],
+      "tree_maturity_score": 0.507,
+      "tree_shade_proxy_score": 0.509,
+      "urban_type": "employment / mixed-use"
+    },
+    "spatial": {
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "subzone_code": "QTSZ10",
+      "subzone": "DOVER",
+      "dominant_zoning": "EDUCATIONAL INSTITUTION",
+      "dominant_typology": "Mixed Development",
+      "hdb_building_count": 28,
+      "total_gfa": 274666,
+      "access": 0.5545,
+      "green": 7.8,
+      "dist_mrt_median": 867,
+      "health_score_mean": 0.68,
+      "household_electricity_kwh_month": 303.1,
+      "residential_energy_exposure_score": 0.186,
+      "tree_count": 2512,
+      "trees_per_ha": 18.2,
+      "tree_maturity_score": 0.507,
+      "tree_shade_proxy_score": 0.509,
+      "dominant_tree_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut",
+      "green_mark_count": 18,
+      "green_mark_bca_share": 0.031,
+      "green_mark_high_award_share": 0.944,
+      "green_mark_readiness_score": 0.651,
+      "external": {
+        "lst_mean_c": null,
+        "lst_p90_c": null,
+        "ndvi_mean": 0,
+        "hdb_old_stock_share": 0,
+        "hdb_mean_max_floor": null,
+        "resale_market_pressure": 0,
+        "resale_psm_recent": null,
+        "bca_disclosure_buildings": 0,
+        "bca_disclosure_coverage_share": 0,
+        "bca_aircon_share_mean": 0,
+        "bca_occupancy_mean": 0,
+        "bca_chiller_age_norm": 0,
+        "bca_watercooled_share": 0,
+        "bca_led_share": 0,
+        "bca_solar_pv_share": 0,
+        "bca_disclosure_gfa_sum": 0
+      },
+      "heat_components": {
+        "built_form": 0.056,
+        "anthropogenic": 0.12,
+        "mitigation": 0.354,
+        "vulnerability": 0.088,
+        "open_cooling": 0.031,
+        "lst_anchor": 0,
+        "risk": 0
+      },
+      "explainability": {
+        "green_before_tree_blend": 0,
+        "tree_green": 17.294,
+        "green_tree_blend_raw": 7.7823,
+        "green_after_tree_blend": 7.8,
+        "green_ndvi_blend_raw": 5.616,
+        "green_final": 7.8,
+        "heat_risk_base": 0,
+        "heat_risk_final": 0,
+        "heat_final": 28.2,
+        "fallbacks": {
+          "eui": {
+            "used": false,
+            "value": 74
+          },
+          "access": {
+            "used": false,
+            "value": 0.5545
+          },
+          "green": {
+            "used": false,
+            "value": 7.8
+          },
+          "health": {
+            "used": true,
+            "value": 0.68
+          }
+        }
+      }
+    }
+  },
+  "raw_observations": {
+    "summary": {
+      "code": "QTSZ10",
+      "subzone": "DOVER",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 1380336,
+      "building_count": 32,
+      "median_eui": 74,
+      "median_carbon": 36.2,
+      "median_gpr": 0,
+      "total_gfa": 274666,
+      "dominant_typology": "Mixed Development",
+      "dominant_zoning": "EDUCATIONAL INSTITUTION",
+      "typology_counts": {
+        "Mixed Development": 17,
+        "Residential": 7,
+        "School": 2,
+        "Autonomous University": 1,
+        "Service": 1,
+        "Apartments": 1
+      },
+      "zoning_counts": {
+        "EDUCATIONAL INSTITUTION": 21,
+        "ROAD": 5,
+        "RESIDENTIAL": 3,
+        "WHITE": 2,
+        "RESERVE SITE": 1
+      },
+      "district_counts": {
+        "One North": 30,
+        "PDD": 1,
+        "City-wide": 1
+      },
+      "hdb_building_count": 28,
+      "hdb_postcode_count": 28,
+      "hdb_blocks_per_sqkm": 20.28,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 303.1,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 54.5,
+      "ses_residential_carbon_kg_year_proxy": 1462.2,
+      "residential_energy_exposure_score": 0.186,
+      "green_mark_count": 18,
+      "green_mark_bca_matched_count": 1,
+      "green_mark_bca_share": 0.031,
+      "green_mark_per_100_bca": 56.3,
+      "green_mark_awards": {
+        "Platinum": 12,
+        "GoldPlus": 4,
+        "Platinum Super Low E": 1,
+        "Gold": 1
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2016.5,
+      "green_mark_high_award_count": 17,
+      "green_mark_high_award_share": 0.944,
+      "green_mark_readiness_score": 0.651,
+      "green_mark_sample_names": [
+        "Graduate Residence",
+        "Yale-NUS College",
+        "Campus for Research Excellence and Technological Enterprise (CREATE)",
+        "EduSports Building",
+        "Yale-NUS College",
+        "United World College of South East Asia - Dover Campus",
+        "United World College of South East Asia",
+        "Cinnamon & Tembusu Residential College"
+      ],
+      "tree_count": 2512,
+      "trees_per_ha": 18.2,
+      "trees_per_sqkm": 1819.8,
+      "tree_mean_height_m": 8.5,
+      "tree_median_height_m": 6,
+      "tree_median_age_yr": 5,
+      "large_tree_count": 264,
+      "xs_tree_count": 1551,
+      "large_tree_share": 0.105,
+      "xs_tree_share": 0.617,
+      "tall_tree_share": 0.242,
+      "tree_species_count": 83,
+      "dominant_tree_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut",
+      "dominant_tree_species": [
+        {
+          "species_id": "1795",
+          "count": 430,
+          "name": "Planchonella obovata",
+          "common_name": "Sea Gutta, Menasi, Northern Yellow Boxwood, Yellow Teak, Black Ash, Pulau Dammar, Misi, Nyatoh Laut"
+        },
+        {
+          "species_id": "1969",
+          "count": 290,
+          "name": "Neolitsea cassia",
+          "common_name": "Tejur"
+        },
+        {
+          "species_id": "1666",
+          "count": 265,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1863",
+          "count": 168,
+          "name": "Syzygium myrtifolium",
+          "common_name": "Red Lip"
+        },
+        {
+          "species_id": "1436",
+          "count": 139,
+          "name": "Arfeuillea arborescens",
+          "common_name": "Hop Tree"
+        }
+      ],
+      "tree_maturity_score": 0.507,
+      "tree_shade_proxy_score": 0.509,
+      "urban_type": "employment / mixed-use"
+    },
+    "buildings": [
+      {
+        "eui": 181.9,
+        "access_score": 0.56,
+        "green_score": 0
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 69.7
+      },
+      {
+        "eui": 76
+      },
+      {
+        "eui": 82.6
+      },
+      {
+        "eui": 69.7
+      },
+      {
+        "eui": 74
+      },
+      {
+        "eui": 82.6
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 77
+      },
+      {
+        "eui": 77.1
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 164
+      },
+      {
+        "eui": 72.3
+      },
+      {
+        "eui": 195.9
+      },
+      {
+        "eui": 69.5
+      },
+      {
+        "eui": 73.3
+      },
+      {
+        "eui": 164.1
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 74
+      },
+      {
+        "eui": 70.8
+      },
+      {
+        "eui": 74.2
+      },
+      {
+        "eui": 71.3
+      },
+      {
+        "eui": 68.8
+      },
+      {
+        "eui": 71.7
+      },
+      {
+        "eui": 71.2
+      },
+      {
+        "eui": 70.2
+      },
+      {
+        "eui": 74.7
+      },
+      {
+        "eui": 75.9
+      },
+      {
+        "eui": 195.1
+      },
+      {
+        "eui": 68.3,
+        "access_score": 0.549,
+        "green_score": 0
+      }
+    ],
+    "external": {}
+  },
+  "constraints": {
+    "budget": false
+  },
+  "metadata": {
+    "engine_version": "machiavelli-v26-modular",
+    "source_hash": "07c32ae5b857cc52ade743d7d199bad1dece315fd1f35fdc39894d6796e53310",
+    "input_boundary": "raw-observation/dynamic-decision"
+  }
+}

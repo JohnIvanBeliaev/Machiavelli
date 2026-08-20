@@ -1,0 +1,121 @@
+{
+  "case_id": "QTSZ12__Climate-first__constrained",
+  "alternatives": [
+    {
+      "alternative_id": "Climate package",
+      "core_score": 29.370767979187494,
+      "aux_score": 15.198025111545173,
+      "aux_shift": -2.125911430146349,
+      "mean_score": 27.244856549041145,
+      "downside_proxy": 22.014087318271915,
+      "lower_tail_proxy": 20.54947193365653,
+      "lock_in": 0,
+      "regret": 0,
+      "final_score": 25.675625779810375,
+      "feasible": true,
+      "rank": 1,
+      "display": {
+        "mean": 27.2,
+        "risk": 25.7
+      }
+    },
+    {
+      "alternative_id": "Quick wins",
+      "core_score": 22.3404911132288,
+      "aux_score": 0,
+      "aux_shift": -3.3510736669843197,
+      "mean_score": 18.98941744624448,
+      "downside_proxy": 13.758648215475251,
+      "lower_tail_proxy": 12.294032830859866,
+      "lock_in": 0,
+      "regret": 8.255439102796664,
+      "final_score": 17.42018667701371,
+      "feasible": true,
+      "rank": 2,
+      "display": {
+        "mean": 19,
+        "risk": 17.4
+      }
+    },
+    {
+      "alternative_id": "Deep green",
+      "core_score": 44.67202883681592,
+      "aux_score": 18.399232440236602,
+      "aux_shift": -3.9409194594868993,
+      "mean_score": 40.73110937732902,
+      "downside_proxy": 35.500340146559786,
+      "lower_tail_proxy": 34.0357247619444,
+      "lock_in": 9.7,
+      "regret": null,
+      "final_score": 29.46187860809825,
+      "feasible": false,
+      "rank": null,
+      "display": {
+        "mean": 40.7,
+        "risk": 29.5
+      }
+    },
+    {
+      "alternative_id": "Balanced",
+      "core_score": 38.16949604111208,
+      "aux_score": 21.101868846516382,
+      "aux_shift": -2.5601440791893566,
+      "mean_score": 35.60935196192273,
+      "downside_proxy": 30.378582731153497,
+      "lower_tail_proxy": 28.91396734653811,
+      "lock_in": 9.7,
+      "regret": null,
+      "final_score": 24.34012119269196,
+      "feasible": false,
+      "rank": null,
+      "display": {
+        "mean": 35.6,
+        "risk": 24.3
+      }
+    },
+    {
+      "alternative_id": "Transformative",
+      "core_score": 42.95938705676185,
+      "aux_score": 9.284612903258681,
+      "aux_shift": -5.051216123025476,
+      "mean_score": 37.90817093373637,
+      "downside_proxy": 30.177401702967142,
+      "lower_tail_proxy": 28.012786318351758,
+      "lock_in": 17.7,
+      "regret": null,
+      "final_score": 17.888940164505605,
+      "feasible": false,
+      "rank": null,
+      "display": {
+        "mean": 37.9,
+        "risk": 17.9
+      }
+    },
+    {
+      "alternative_id": "Energy package",
+      "core_score": 32.45406992759329,
+      "aux_score": 0,
+      "aux_shift": -4.868110489138996,
+      "mean_score": 27.585959438454292,
+      "downside_proxy": 22.355190207685062,
+      "lower_tail_proxy": 20.890574823069677,
+      "lock_in": 9.7,
+      "regret": null,
+      "final_score": 16.316728669223522,
+      "feasible": false,
+      "rank": null,
+      "display": {
+        "mean": 27.6,
+        "risk": 16.3
+      }
+    }
+  ],
+  "preferred_set": [
+    "Climate package"
+  ],
+  "metadata": {
+    "scenario_id": "constrained",
+    "priority_profile_id": "Climate-first",
+    "engine_version": "machiavelli-v26-modular"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "operation": "downside",
+  "mean": 50,
+  "uncertainty": 10,
+  "lock": 0
+}

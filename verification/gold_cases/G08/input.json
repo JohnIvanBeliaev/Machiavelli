@@ -1,0 +1,9 @@
+{
+  "operation": "feasibility",
+  "interventions": [
+    {
+      "name": "D",
+      "capex": "vhigh"
+    }
+  ]
+}

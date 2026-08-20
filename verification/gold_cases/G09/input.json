@@ -1,0 +1,9 @@
+{
+  "operation": "feasibility_penalty",
+  "interventions": [
+    {
+      "name": "H",
+      "capex": "high"
+    }
+  ]
+}

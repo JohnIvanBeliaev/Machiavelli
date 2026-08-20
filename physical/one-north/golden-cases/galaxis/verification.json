@@ -1,0 +1,54 @@
+{
+  "schema": "machiavelli.physical-building-verification.v1",
+  "building_id": "physical-building-galaxis-138522",
+  "overall_status": "PASS_WITH_UNRESOLVED_EXTENT",
+  "checks": [
+    {
+      "id": "reported-gfa-cross-source",
+      "status": "PASS",
+      "observed": 68839.0,
+      "expected": 68839
+    },
+    {
+      "id": "engine-point-in-machine-footprint",
+      "status": "PASS",
+      "observed": true,
+      "expected": true
+    },
+    {
+      "id": "machine-area-recalculation",
+      "status": "PASS",
+      "relative_error_pct": 0.22386264051688806,
+      "tolerance_pct": 1
+    },
+    {
+      "id": "footprint-semantic-extent-reconciliation",
+      "status": "UNRESOLVED",
+      "machine_polygon_sqm": 2362.3753,
+      "candidate_table_sqm": 8419.540721,
+      "rule": "No silent substitution or aggregation across entity extents"
+    },
+    {
+      "id": "calculated-gfa-dimensional-validity",
+      "status": "PASS_REJECTION_ENFORCED",
+      "rejected_value": 522011.5247
+    },
+    {
+      "id": "coarse-height-raster-admission",
+      "status": "PASS_REJECTION_ENFORCED",
+      "rule": "100 m scenario grid is not a building-height observation"
+    },
+    {
+      "id": "map-only-numerical-edge-guard",
+      "status": "PASS",
+      "observed": false,
+      "expected": false
+    },
+    {
+      "id": "execution-binding",
+      "status": "PASS",
+      "execution_id": "mx-mt0b6m3l-4",
+      "binding": "SHADOW_ONLY"
+    }
+  ]
+}

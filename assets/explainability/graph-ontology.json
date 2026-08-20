@@ -1,0 +1,47 @@
+{
+  "schema": "machiavelli.explainability-ontology.v1",
+  "principle": "Canonical ModelExecution is representation-independent; physical evidence and AI outputs may reference but cannot rewrite authoritative execution truth.",
+  "node_classes": {
+    "SourceRecordSet": {"layer": "evidence", "numerical_role": "evidence_only"},
+    "SourceRecord": {"layer": "evidence", "numerical_role": "evidence_only"},
+    "DerivedPhysicalAggregate": {"layer": "physical", "numerical_role": "requires_declared_transformation"},
+    "PhysicalEntity": {"layer": "physical", "numerical_role": "context_only"},
+    "SpatialGeometry": {"layer": "physical", "numerical_role": "map_only"},
+    "UnresolvedExtent": {"layer": "physical", "numerical_role": "blocked"},
+    "ModelProxy": {"layer": "proxy", "numerical_role": "may_bind_executed_input"},
+    "ModelExecution": {"layer": "execution", "numerical_role": "authoritative_container"},
+    "ExecutedInput": {"layer": "execution", "numerical_role": "executed"},
+    "ExecutedIntermediate": {"layer": "execution", "numerical_role": "executed"},
+    "ExecutedIntervention": {"layer": "intervention", "numerical_role": "executed"},
+    "ExecutedContribution": {"layer": "aggregation", "numerical_role": "executed"},
+    "ExecutedConstraint": {"layer": "evaluation", "numerical_role": "executed"},
+    "ExecutedEvaluation": {"layer": "evaluation", "numerical_role": "executed"},
+    "FormalDecision": {"layer": "evaluation", "numerical_role": "executed"},
+    "VerificationResult": {"layer": "verification", "numerical_role": "verification_only"},
+    "AIMode": {"layer": "ai", "numerical_role": "read_or_propose_only"}
+  },
+  "edge_classes": {
+    "derivedFrom": {"semantic": "provenance", "numerical": false},
+    "aggregates": {"semantic": "physical derivation", "numerical": false},
+    "declaredTransformation": {"semantic": "physical-to-model transformation", "numerical": false},
+    "bindsExecutedValue": {"semantic": "verified value binding", "numerical": true, "allowed_source_classes": ["ModelProxy"], "allowed_target_classes": ["ExecutedInput"]},
+    "contextMemberOf": {"semantic": "context membership", "numerical": false},
+    "spatiallyMatches": {"semantic": "spatial evidence", "numerical": false},
+    "documentsConflict": {"semantic": "unresolved evidence conflict", "numerical": false},
+    "containsExecutionNode": {"semantic": "execution containment", "numerical": false},
+    "executedDependency": {"semantic": "executed dependency", "numerical": true},
+    "numericalContribution": {"semantic": "executed numerical contribution", "numerical": true},
+    "rankingOperation": {"semantic": "formal ranking", "numerical": true},
+    "constraintCheck": {"semantic": "executed constraint", "numerical": true},
+    "verifies": {"semantic": "independent verification", "numerical": false},
+    "mayRead": {"semantic": "bounded AI read authority", "numerical": false},
+    "mayProposeRevision": {"semantic": "bounded proposal authority", "numerical": false}
+  },
+  "forbidden_rules": [
+    "SpatialGeometry cannot source numerical edges",
+    "UnresolvedExtent cannot source numerical edges",
+    "AIMode cannot source executed numerical edges",
+    "PhysicalEntity cannot connect directly to risk or rank",
+    "ModelExecution values cannot be overwritten by evidence or AI nodes"
+  ]
+}

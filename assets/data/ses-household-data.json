@@ -1,0 +1,1034 @@
+{
+  "source": "C:\\Users\\aiina\\Downloads\\SES_tabular.xlsx.coredownload.xlsx",
+  "electricity_table": "T3.5 Average Monthly Household Electricity Consumption by Planning Area & Dwelling Type",
+  "town_gas_table": "T3.9 Average Monthly Household Town Gas Consumption by Planning Area & Dwelling Type",
+  "latest_full_year": 2024,
+  "unit": {
+    "electricity": "kWh per household per month",
+    "town_gas": "kWh per household per month"
+  },
+  "planning_areas": {
+    "ANG MO KIO": {
+      "electricity_kwh_month": {
+        "All dwellings": 372.1,
+        "Public Housing": 310.6,
+        "1-room / 2-room": 187.3,
+        "3-room": 272.2,
+        "4-room": 357.9,
+        "5-room and Executive": 437.1,
+        "Private Housing": 676.2,
+        "Landed Properties": 892.8,
+        "Private Apartments and Condominiums": 505.1
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 63.1,
+        "Public Housing": 59.2,
+        "1-room / 2-room": 40.5,
+        "3-room": 52.2,
+        "4-room": 66.2,
+        "5-room and Executive": 70.9,
+        "Private Housing": 93.4,
+        "Landed Properties": 120.1,
+        "Private Apartments and Condominiums": 90.9
+      }
+    },
+    "BEDOK": {
+      "electricity_kwh_month": {
+        "All dwellings": 468.2,
+        "Public Housing": 336.5,
+        "1-room / 2-room": 173.2,
+        "3-room": 272.3,
+        "4-room": 372.5,
+        "5-room and Executive": 450.0,
+        "Private Housing": 657.3,
+        "Landed Properties": 1061.9,
+        "Private Apartments and Condominiums": 500.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 70.7,
+        "Public Housing": 63.2,
+        "1-room / 2-room": 37.8,
+        "3-room": 55.0,
+        "4-room": 67.0,
+        "5-room and Executive": 72.1,
+        "Private Housing": 92.5,
+        "Landed Properties": 121.6,
+        "Private Apartments and Condominiums": 90.3
+      }
+    },
+    "BISHAN": {
+      "electricity_kwh_month": {
+        "All dwellings": 461.2,
+        "Public Housing": 384.7,
+        "1-room / 2-room": 168.1,
+        "3-room": 257.4,
+        "4-room": 371.0,
+        "5-room and Executive": 457.2,
+        "Private Housing": 590.4,
+        "Landed Properties": 877.8,
+        "Private Apartments and Condominiums": 485.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 69.7,
+        "Public Housing": 62.8,
+        "1-room / 2-room": 45.9,
+        "3-room": 45.1,
+        "4-room": 58.3,
+        "5-room and Executive": 70.1,
+        "Private Housing": 88.7,
+        "Landed Properties": 95.9,
+        "Private Apartments and Condominiums": 88.3
+      }
+    },
+    "BUKIT BATOK": {
+      "electricity_kwh_month": {
+        "All dwellings": 383.7,
+        "Public Housing": 345.2,
+        "1-room / 2-room": 174.8,
+        "3-room": 275.5,
+        "4-room": 375.4,
+        "5-room and Executive": 451.8,
+        "Private Housing": 507.9,
+        "Landed Properties": 952.9,
+        "Private Apartments and Condominiums": 454.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 64.9,
+        "Public Housing": 57.3,
+        "1-room / 2-room": 28.5,
+        "3-room": 49.1,
+        "4-room": 57.5,
+        "5-room and Executive": 69.3,
+        "Private Housing": 79.2,
+        "Landed Properties": 89.8,
+        "Private Apartments and Condominiums": 78.4
+      }
+    },
+    "BUKIT MERAH": {
+      "electricity_kwh_month": {
+        "All dwellings": 362.1,
+        "Public Housing": 311.9,
+        "1-room / 2-room": 171.6,
+        "3-room": 268.0,
+        "4-room": 364.5,
+        "5-room and Executive": 428.1,
+        "Private Housing": 547.9,
+        "Landed Properties": 1276.5,
+        "Private Apartments and Condominiums": 535.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 58.4,
+        "Public Housing": 56.7,
+        "1-room / 2-room": 41.0,
+        "3-room": 50.7,
+        "4-room": 60.3,
+        "5-room and Executive": 65.4,
+        "Private Housing": 66.0,
+        "Landed Properties": 41.9,
+        "Private Apartments and Condominiums": 66.0
+      }
+    },
+    "BUKIT PANJANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 405.9,
+        "Public Housing": 372.9,
+        "1-room / 2-room": 171.1,
+        "3-room": 273.0,
+        "4-room": 366.2,
+        "5-room and Executive": 435.4,
+        "Private Housing": 538.2,
+        "Landed Properties": 1164.5,
+        "Private Apartments and Condominiums": 465.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 65.2,
+        "Public Housing": 62.5,
+        "1-room / 2-room": 39.8,
+        "3-room": 50.3,
+        "4-room": 63.2,
+        "5-room and Executive": 66.4,
+        "Private Housing": 80.5,
+        "Private Apartments and Condominiums": 80.5
+      }
+    },
+    "BUKIT TIMAH": {
+      "electricity_kwh_month": {
+        "All dwellings": 869.2,
+        "Public Housing": 359.7,
+        "1-room / 2-room": 167.0,
+        "3-room": 242.3,
+        "4-room": 352.0,
+        "5-room and Executive": 441.2,
+        "Private Housing": 904.1,
+        "Landed Properties": 1590.3,
+        "Private Apartments and Condominiums": 576.3
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 82.0,
+        "Public Housing": 63.3,
+        "1-room / 2-room": 36.6,
+        "3-room": 44.2,
+        "4-room": 66.4,
+        "5-room and Executive": 69.9,
+        "Private Housing": 84.5,
+        "Landed Properties": 146.4,
+        "Private Apartments and Condominiums": 77.3
+      }
+    },
+    "CENTRAL REGION": {
+      "electricity_kwh_month": {
+        "All dwellings": 502.2,
+        "Public Housing": 321.7,
+        "1-room / 2-room": 171.0,
+        "3-room": 271.5,
+        "4-room": 368.0,
+        "5-room and Executive": 443.9,
+        "Private Housing": 709.6,
+        "Landed Properties": 1487.9,
+        "Private Apartments and Condominiums": 588.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 64.1,
+        "Public Housing": 58.1,
+        "1-room / 2-room": 39.5,
+        "3-room": 50.5,
+        "4-room": 61.1,
+        "5-room and Executive": 70.3,
+        "Private Housing": 74.7,
+        "Landed Properties": 146.7,
+        "Private Apartments and Condominiums": 71.3
+      }
+    },
+    "CHANGI": {
+      "electricity_kwh_month": {
+        "All dwellings": 439.7,
+        "Public Housing": 310.9,
+        "3-room": 308.9,
+        "Private Housing": 623.6,
+        "Landed Properties": 805.0,
+        "Private Apartments and Condominiums": 279.6
+      },
+      "town_gas_kwh_month": {}
+    },
+    "CHOA CHU KANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 418.9,
+        "Public Housing": 403.8,
+        "1-room / 2-room": 193.3,
+        "3-room": 287.8,
+        "4-room": 384.5,
+        "5-room and Executive": 466.2,
+        "Private Housing": 504.8,
+        "Landed Properties": 935.8,
+        "Private Apartments and Condominiums": 473.7
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 68.8,
+        "Public Housing": 65.4,
+        "1-room / 2-room": 41.5,
+        "3-room": 52.1,
+        "4-room": 64.5,
+        "5-room and Executive": 68.7,
+        "Private Housing": 91.7,
+        "Private Apartments and Condominiums": 91.7
+      }
+    },
+    "CLEMENTI": {
+      "electricity_kwh_month": {
+        "All dwellings": 392.6,
+        "Public Housing": 316.4,
+        "1-room / 2-room": 169.6,
+        "3-room": 255.9,
+        "4-room": 348.2,
+        "5-room and Executive": 431.5,
+        "Private Housing": 539.6,
+        "Landed Properties": 1200.0,
+        "Private Apartments and Condominiums": 453.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 66.2,
+        "Public Housing": 58.3,
+        "1-room / 2-room": 35.6,
+        "3-room": 49.3,
+        "4-room": 61.3,
+        "5-room and Executive": 72.0,
+        "Private Housing": 85.9,
+        "Landed Properties": 127.7,
+        "Private Apartments and Condominiums": 83.9
+      }
+    },
+    "DOWNTOWN CORE": {
+      "electricity_kwh_month": {
+        "All dwellings": 488.1,
+        "Public Housing": 338.7,
+        "4-room": 338.7,
+        "Private Housing": 491.6,
+        "Landed Properties": 516.6,
+        "Private Apartments and Condominiums": 491.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 48.3,
+        "Public Housing": 63.3,
+        "4-room": 63.3,
+        "Private Housing": 46.2,
+        "Private Apartments and Condominiums": 46.5
+      }
+    },
+    "EAST REGION": {
+      "electricity_kwh_month": {
+        "All dwellings": 450.5,
+        "Public Housing": 386.0,
+        "1-room / 2-room": 183.1,
+        "3-room": 278.8,
+        "4-room": 391.5,
+        "5-room and Executive": 484.2,
+        "Private Housing": 591.0,
+        "Landed Properties": 1060.9,
+        "Private Apartments and Condominiums": 478.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 72.7,
+        "Public Housing": 63.3,
+        "1-room / 2-room": 39.9,
+        "3-room": 53.5,
+        "4-room": 62.7,
+        "5-room and Executive": 69.0,
+        "Private Housing": 100.9,
+        "Landed Properties": 121.5,
+        "Private Apartments and Condominiums": 100.3
+      }
+    },
+    "GEYLANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 425.7,
+        "Public Housing": 329.8,
+        "1-room / 2-room": 178.5,
+        "3-room": 278.7,
+        "4-room": 382.9,
+        "5-room and Executive": 461.5,
+        "Private Housing": 576.8,
+        "Landed Properties": 1059.3,
+        "Private Apartments and Condominiums": 512.3
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 59.6,
+        "Public Housing": 57.4,
+        "1-room / 2-room": 38.8,
+        "3-room": 52.5,
+        "4-room": 61.5,
+        "5-room and Executive": 67.9,
+        "Private Housing": 67.6,
+        "Landed Properties": 117.0,
+        "Private Apartments and Condominiums": 66.8
+      }
+    },
+    "HOUGANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 434.8,
+        "Public Housing": 377.6,
+        "1-room / 2-room": 189.2,
+        "3-room": 276.8,
+        "4-room": 385.1,
+        "5-room and Executive": 477.0,
+        "Private Housing": 572.3,
+        "Landed Properties": 975.3,
+        "Private Apartments and Condominiums": 432.4
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 69.7,
+        "Public Housing": 61.7,
+        "1-room / 2-room": 33.6,
+        "3-room": 52.0,
+        "4-room": 62.1,
+        "5-room and Executive": 68.8,
+        "Private Housing": 92.7,
+        "Landed Properties": 156.3,
+        "Private Apartments and Condominiums": 91.9
+      }
+    },
+    "JURONG EAST": {
+      "electricity_kwh_month": {
+        "All dwellings": 376.2,
+        "Public Housing": 356.8,
+        "1-room / 2-room": 182.6,
+        "3-room": 277.6,
+        "4-room": 367.8,
+        "5-room and Executive": 438.6,
+        "Private Housing": 517.6,
+        "Private Apartments and Condominiums": 517.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 64.7,
+        "Public Housing": 65.2,
+        "1-room / 2-room": 38.7,
+        "3-room": 56.6,
+        "4-room": 68.8,
+        "5-room and Executive": 67.9,
+        "Private Housing": 53.8,
+        "Private Apartments and Condominiums": 53.8
+      }
+    },
+    "JURONG WEST": {
+      "electricity_kwh_month": {
+        "All dwellings": 409.5,
+        "Public Housing": 390.7,
+        "1-room / 2-room": 187.3,
+        "3-room": 286.2,
+        "4-room": 384.2,
+        "5-room and Executive": 470.0,
+        "Private Housing": 567.4,
+        "Landed Properties": 1029.4,
+        "Private Apartments and Condominiums": 503.0
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 70.9,
+        "Public Housing": 68.8,
+        "1-room / 2-room": 39.2,
+        "3-room": 58.1,
+        "4-room": 70.7,
+        "5-room and Executive": 71.2,
+        "Private Housing": 86.7,
+        "Landed Properties": 94.6,
+        "Private Apartments and Condominiums": 86.6
+      }
+    },
+    "KALLANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 392.1,
+        "Public Housing": 309.3,
+        "1-room / 2-room": 158.0,
+        "3-room": 278.0,
+        "4-room": 370.5,
+        "5-room and Executive": 440.8,
+        "Private Housing": 567.5,
+        "Landed Properties": 869.9,
+        "Private Apartments and Condominiums": 549.1
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 68.4,
+        "Public Housing": 62.2,
+        "1-room / 2-room": 36.7,
+        "3-room": 56.1,
+        "4-room": 66.5,
+        "5-room and Executive": 78.7,
+        "Private Housing": 87.5,
+        "Landed Properties": 76.1,
+        "Private Apartments and Condominiums": 87.6
+      }
+    },
+    "MANDAI": {
+      "electricity_kwh_month": {
+        "All dwellings": 670.2,
+        "Private Housing": 670.6,
+        "Landed Properties": 971.6,
+        "Private Apartments and Condominiums": 541.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 81.1,
+        "Private Housing": 81.1,
+        "Private Apartments and Condominiums": 81.1
+      }
+    },
+    "MARINE PARADE": {
+      "electricity_kwh_month": {
+        "All dwellings": 576.9,
+        "Public Housing": 304.0,
+        "1-room / 2-room": 209.1,
+        "3-room": 268.9,
+        "4-room": 322.0,
+        "5-room and Executive": 409.1,
+        "Private Housing": 721.5,
+        "Landed Properties": 1367.6,
+        "Private Apartments and Condominiums": 564.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 76.6,
+        "Public Housing": 55.9,
+        "1-room / 2-room": 49.0,
+        "3-room": 46.2,
+        "4-room": 57.5,
+        "5-room and Executive": 69.4,
+        "Private Housing": 91.6,
+        "Landed Properties": 147.1,
+        "Private Apartments and Condominiums": 88.8
+      }
+    },
+    "MUSEUM": {
+      "electricity_kwh_month": {
+        "All dwellings": 496.8,
+        "Private Housing": 496.9,
+        "Private Apartments and Condominiums": 496.8
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 29.6,
+        "Private Housing": 29.6,
+        "Private Apartments and Condominiums": 29.6
+      }
+    },
+    "NEWTON": {
+      "electricity_kwh_month": {
+        "All dwellings": 962.9,
+        "Private Housing": 963.7,
+        "Landed Properties": 1521.3,
+        "Private Apartments and Condominiums": 938.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 64.8,
+        "Private Housing": 64.8,
+        "Landed Properties": 85.2,
+        "Private Apartments and Condominiums": 64.5
+      }
+    },
+    "NORTH EAST REGION": {
+      "electricity_kwh_month": {
+        "All dwellings": 419.9,
+        "Public Housing": 367.7,
+        "1-room / 2-room": 177.1,
+        "3-room": 277.5,
+        "4-room": 384.5,
+        "5-room and Executive": 461.1,
+        "Private Housing": 591.7,
+        "Landed Properties": 1003.6,
+        "Private Apartments and Condominiums": 436.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 68.1,
+        "Public Housing": 60.9,
+        "1-room / 2-room": 33.1,
+        "3-room": 50.4,
+        "4-room": 61.1,
+        "5-room and Executive": 69.6,
+        "Private Housing": 100.8,
+        "Landed Properties": 139.0,
+        "Private Apartments and Condominiums": 99.9
+      }
+    },
+    "NORTH REGION": {
+      "electricity_kwh_month": {
+        "All dwellings": 408.0,
+        "Public Housing": 385.5,
+        "1-room / 2-room": 185.1,
+        "3-room": 291.3,
+        "4-room": 392.6,
+        "5-room and Executive": 483.2,
+        "Private Housing": 552.3,
+        "Landed Properties": 1122.8,
+        "Private Apartments and Condominiums": 450.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 70.9,
+        "Public Housing": 64.7,
+        "1-room / 2-room": 34.6,
+        "3-room": 50.0,
+        "4-room": 64.2,
+        "5-room and Executive": 71.8,
+        "Private Housing": 106.2,
+        "Landed Properties": 98.9,
+        "Private Apartments and Condominiums": 106.4
+      }
+    },
+    "NOVENA": {
+      "electricity_kwh_month": {
+        "All dwellings": 610.3,
+        "Public Housing": 342.5,
+        "1-room / 2-room": 180.6,
+        "3-room": 295.1,
+        "4-room": 371.1,
+        "5-room and Executive": 464.6,
+        "Private Housing": 732.0,
+        "Landed Properties": 1709.0,
+        "Private Apartments and Condominiums": 553.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 71.3,
+        "Public Housing": 59.8,
+        "1-room / 2-room": 35.7,
+        "3-room": 57.6,
+        "4-room": 60.0,
+        "5-room and Executive": 69.7,
+        "Private Housing": 79.5,
+        "Landed Properties": 152.6,
+        "Private Apartments and Condominiums": 73.8
+      }
+    },
+    "ORCHARD": {
+      "electricity_kwh_month": {
+        "All dwellings": 822.7,
+        "Private Housing": 822.7,
+        "Private Apartments and Condominiums": 822.7
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 64.5,
+        "Private Housing": 64.5,
+        "Private Apartments and Condominiums": 64.5
+      }
+    },
+    "OUTRAM": {
+      "electricity_kwh_month": {
+        "All dwellings": 315.0,
+        "Public Housing": 279.2,
+        "1-room / 2-room": 153.8,
+        "3-room": 264.6,
+        "4-room": 397.3,
+        "5-room and Executive": 471.4,
+        "Private Housing": 541.9,
+        "Private Apartments and Condominiums": 540.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 52.3,
+        "Public Housing": 53.2,
+        "1-room / 2-room": 42.4,
+        "3-room": 46.8,
+        "4-room": 57.2,
+        "5-room and Executive": 73.5,
+        "Private Housing": 39.2,
+        "Private Apartments and Condominiums": 39.2
+      }
+    },
+    "OVERALL": {
+      "electricity_kwh_month": {
+        "All dwellings": 442.1,
+        "Public Housing": 363.0,
+        "1-room / 2-room": 175.7,
+        "3-room": 276.1,
+        "4-room": 380.7,
+        "5-room and Executive": 464.0,
+        "Private Housing": 635.8,
+        "Landed Properties": 1208.2,
+        "Private Apartments and Condominiums": 522.0
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 67.9,
+        "Public Housing": 61.8,
+        "1-room / 2-room": 36.4,
+        "3-room": 51.1,
+        "4-room": 62.6,
+        "5-room and Executive": 69.8,
+        "Private Housing": 87.6,
+        "Landed Properties": 133.5,
+        "Private Apartments and Condominiums": 85.9
+      }
+    },
+    "PASIR RIS": {
+      "electricity_kwh_month": {
+        "All dwellings": 493.2,
+        "Public Housing": 467.4,
+        "1-room / 2-room": 204.6,
+        "3-room": 326.7,
+        "4-room": 415.8,
+        "5-room and Executive": 515.7,
+        "Private Housing": 532.6,
+        "Landed Properties": 1098.0,
+        "Private Apartments and Condominiums": 472.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 76.5,
+        "Public Housing": 64.9,
+        "1-room / 2-room": 45.3,
+        "3-room": 50.8,
+        "4-room": 62.0,
+        "5-room and Executive": 67.5,
+        "Private Housing": 99.3,
+        "Private Apartments and Condominiums": 99.3
+      }
+    },
+    "PAYA LEBAR": {
+      "electricity_kwh_month": {
+        "All dwellings": 1518.8,
+        "Private Housing": 1518.8,
+        "Private Apartments and Condominiums": 1219.8
+      },
+      "town_gas_kwh_month": {}
+    },
+    "PIONEER": {
+      "electricity_kwh_month": {
+        "All dwellings": 2.9,
+        "Private Housing": 2.9,
+        "Private Apartments and Condominiums": 2.9
+      },
+      "town_gas_kwh_month": {}
+    },
+    "PUNGGOL": {
+      "electricity_kwh_month": {
+        "All dwellings": 390.3,
+        "Public Housing": 380.4,
+        "1-room / 2-room": 172.4,
+        "3-room": 304.8,
+        "4-room": 399.1,
+        "5-room and Executive": 464.2,
+        "Private Housing": 456.6,
+        "Landed Properties": 1396.8,
+        "Private Apartments and Condominiums": 443.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 68.6,
+        "Public Housing": 59.1,
+        "1-room / 2-room": 29.5,
+        "3-room": 46.8,
+        "4-room": 58.3,
+        "5-room and Executive": 69.1,
+        "Private Housing": 123.2,
+        "Private Apartments and Condominiums": 123.2
+      }
+    },
+    "QUEENSTOWN": {
+      "electricity_kwh_month": {
+        "All dwellings": 362.9,
+        "Public Housing": 303.1,
+        "1-room / 2-room": 172.9,
+        "3-room": 252.3,
+        "4-room": 353.9,
+        "5-room and Executive": 442.0,
+        "Private Housing": 495.6,
+        "Landed Properties": 1060.1,
+        "Private Apartments and Condominiums": 446.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 55.8,
+        "Public Housing": 54.5,
+        "1-room / 2-room": 38.3,
+        "3-room": 45.3,
+        "4-room": 60.0,
+        "5-room and Executive": 70.7,
+        "Private Housing": 63.4,
+        "Landed Properties": 96.3,
+        "Private Apartments and Condominiums": 63.0
+      }
+    },
+    "RIVER VALLEY": {
+      "electricity_kwh_month": {
+        "All dwellings": 789.6,
+        "Private Housing": 789.5,
+        "Landed Properties": 1471.1,
+        "Private Apartments and Condominiums": 768.8
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 67.1,
+        "Private Housing": 67.1,
+        "Landed Properties": 99.9,
+        "Private Apartments and Condominiums": 66.7
+      }
+    },
+    "ROCHOR": {
+      "electricity_kwh_month": {
+        "All dwellings": 441.1,
+        "Public Housing": 329.6,
+        "1-room / 2-room": 223.1,
+        "3-room": 292.8,
+        "4-room": 373.9,
+        "5-room and Executive": 485.0,
+        "Private Housing": 540.9,
+        "Landed Properties": 1017.0,
+        "Private Apartments and Condominiums": 521.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 58.0,
+        "Public Housing": 64.4,
+        "1-room / 2-room": 44.6,
+        "3-room": 60.2,
+        "4-room": 69.5,
+        "5-room and Executive": 69.9,
+        "Private Housing": 47.5,
+        "Private Apartments and Condominiums": 47.1
+      }
+    },
+    "SELETAR": {
+      "electricity_kwh_month": {
+        "All dwellings": 884.9,
+        "Private Housing": 882.0,
+        "Landed Properties": 881.0,
+        "Private Apartments and Condominiums": 897.3
+      },
+      "town_gas_kwh_month": {}
+    },
+    "SEMBAWANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 422.5,
+        "Public Housing": 380.0,
+        "1-room / 2-room": 187.9,
+        "3-room": 319.3,
+        "4-room": 382.3,
+        "5-room and Executive": 453.7,
+        "Private Housing": 568.3,
+        "Landed Properties": 1130.4,
+        "Private Apartments and Condominiums": 423.0
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 69.7,
+        "Public Housing": 61.9,
+        "1-room / 2-room": 24.8,
+        "3-room": 48.1,
+        "4-room": 60.7,
+        "5-room and Executive": 69.7,
+        "Private Housing": 113.9,
+        "Landed Properties": 102.2,
+        "Private Apartments and Condominiums": 114.0
+      }
+    },
+    "SENGKANG": {
+      "electricity_kwh_month": {
+        "All dwellings": 393.2,
+        "Public Housing": 388.3,
+        "1-room / 2-room": 168.4,
+        "3-room": 291.9,
+        "4-room": 389.6,
+        "5-room and Executive": 454.0,
+        "Private Housing": 416.5,
+        "Landed Properties": 862.5,
+        "Private Apartments and Condominiums": 402.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 69.4,
+        "Public Housing": 62.5,
+        "1-room / 2-room": 31.8,
+        "3-room": 47.7,
+        "4-room": 61.0,
+        "5-room and Executive": 69.9,
+        "Private Housing": 104.0,
+        "Landed Properties": 188.4,
+        "Private Apartments and Condominiums": 103.8
+      }
+    },
+    "SERANGOON": {
+      "electricity_kwh_month": {
+        "All dwellings": 561.4,
+        "Public Housing": 368.2,
+        "1-room / 2-room": 191.9,
+        "3-room": 255.9,
+        "4-room": 366.9,
+        "5-room and Executive": 472.0,
+        "Private Housing": 751.9,
+        "Landed Properties": 1069.7,
+        "Private Apartments and Condominiums": 448.0
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 68.1,
+        "Public Housing": 64.8,
+        "1-room / 2-room": 32.3,
+        "3-room": 49.6,
+        "4-room": 63.3,
+        "5-room and Executive": 69.7,
+        "Private Housing": 73.0,
+        "Landed Properties": 150.0,
+        "Private Apartments and Condominiums": 66.8
+      }
+    },
+    "SINGAPORE RIVER": {
+      "electricity_kwh_month": {
+        "All dwellings": 665.8,
+        "Private Housing": 664.6,
+        "Private Apartments and Condominiums": 664.6
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 43.9,
+        "Private Housing": 43.9,
+        "Private Apartments and Condominiums": 43.9
+      }
+    },
+    "SOUTHERN ISLANDS": {
+      "electricity_kwh_month": {
+        "All dwellings": 1808.1,
+        "Private Housing": 1808.1,
+        "Landed Properties": 4186.7,
+        "Private Apartments and Condominiums": 1296.2
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 55.3,
+        "Private Housing": 55.3,
+        "Landed Properties": 109.8,
+        "Private Apartments and Condominiums": 44.9
+      }
+    },
+    "SUNGEI KADUT": {
+      "electricity_kwh_month": {
+        "All dwellings": 1049.1,
+        "Private Housing": 1049.1,
+        "Landed Properties": 1049.1
+      },
+      "town_gas_kwh_month": {}
+    },
+    "TAMPINES": {
+      "electricity_kwh_month": {
+        "All dwellings": 410.0,
+        "Public Housing": 395.3,
+        "1-room / 2-room": 192.7,
+        "3-room": 287.5,
+        "4-room": 395.3,
+        "5-room and Executive": 481.8,
+        "Private Housing": 482.3,
+        "Landed Properties": 1020.0,
+        "Private Apartments and Condominiums": 439.3
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 72.0,
+        "Public Housing": 62.3,
+        "1-room / 2-room": 42.0,
+        "3-room": 46.1,
+        "4-room": 59.4,
+        "5-room and Executive": 68.5,
+        "Private Housing": 116.3,
+        "Private Apartments and Condominiums": 116.3
+      }
+    },
+    "TANGLIN": {
+      "electricity_kwh_month": {
+        "All dwellings": 1021.7,
+        "Public Housing": 387.9,
+        "3-room": 324.7,
+        "4-room": 346.3,
+        "5-room and Executive": 440.9,
+        "Private Housing": 1027.1,
+        "Landed Properties": 3508.7,
+        "Private Apartments and Condominiums": 764.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 78.0,
+        "Public Housing": 66.1,
+        "3-room": 85.1,
+        "4-room": 51.1,
+        "5-room and Executive": 73.6,
+        "Private Housing": 78.2,
+        "Landed Properties": 244.5,
+        "Private Apartments and Condominiums": 65.3
+      }
+    },
+    "TENGAH": {
+      "electricity_kwh_month": {
+        "All dwellings": 120.2,
+        "Public Housing": 120.2,
+        "1-room / 2-room": 73.6,
+        "3-room": 125.4,
+        "4-room": 136.5,
+        "5-room and Executive": 163.5
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 32.7,
+        "Public Housing": 32.7,
+        "1-room / 2-room": 19.4,
+        "3-room": 35.6,
+        "4-room": 34.0,
+        "5-room and Executive": 40.5
+      }
+    },
+    "TOA PAYOH": {
+      "electricity_kwh_month": {
+        "All dwellings": 367.1,
+        "Public Housing": 325.3,
+        "1-room / 2-room": 174.2,
+        "3-room": 278.5,
+        "4-room": 368.6,
+        "5-room and Executive": 444.3,
+        "Private Housing": 514.5,
+        "Landed Properties": 807.9,
+        "Private Apartments and Condominiums": 465.8
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 61.8,
+        "Public Housing": 58.0,
+        "1-room / 2-room": 37.7,
+        "3-room": 48.8,
+        "4-room": 60.5,
+        "5-room and Executive": 73.4,
+        "Private Housing": 78.5,
+        "Landed Properties": 91.2,
+        "Private Apartments and Condominiums": 77.9
+      }
+    },
+    "WEST REGION": {
+      "electricity_kwh_month": {
+        "All dwellings": 396.0,
+        "Public Housing": 366.3,
+        "1-room / 2-room": 169.3,
+        "3-room": 272.9,
+        "4-room": 371.6,
+        "5-room and Executive": 451.8,
+        "Private Housing": 528.9,
+        "Landed Properties": 1071.2,
+        "Private Apartments and Condominiums": 469.1
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 67.3,
+        "Public Housing": 63.7,
+        "1-room / 2-room": 34.9,
+        "3-room": 52.0,
+        "4-room": 64.7,
+        "5-room and Executive": 69.1,
+        "Private Housing": 84.1,
+        "Landed Properties": 103.8,
+        "Private Apartments and Condominiums": 83.5
+      }
+    },
+    "WOODLANDS": {
+      "electricity_kwh_month": {
+        "All dwellings": 413.9,
+        "Public Housing": 402.4,
+        "1-room / 2-room": 182.8,
+        "3-room": 290.7,
+        "4-room": 392.2,
+        "5-room and Executive": 494.0,
+        "Private Housing": 534.8,
+        "Landed Properties": 1449.9,
+        "Private Apartments and Condominiums": 484.3
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 70.3,
+        "Public Housing": 65.7,
+        "1-room / 2-room": 39.5,
+        "3-room": 48.1,
+        "4-room": 64.6,
+        "5-room and Executive": 70.5,
+        "Private Housing": 109.1,
+        "Landed Properties": 265.9,
+        "Private Apartments and Condominiums": 107.9
+      }
+    },
+    "YISHUN": {
+      "electricity_kwh_month": {
+        "All dwellings": 391.4,
+        "Public Housing": 370.4,
+        "1-room / 2-room": 185.5,
+        "3-room": 288.6,
+        "4-room": 396.9,
+        "5-room and Executive": 487.3,
+        "Private Housing": 535.5,
+        "Landed Properties": 1074.2,
+        "Private Apartments and Condominiums": 435.9
+      },
+      "town_gas_kwh_month": {
+        "All dwellings": 72.6,
+        "Public Housing": 65.4,
+        "1-room / 2-room": 36.5,
+        "3-room": 51.7,
+        "4-room": 66.5,
+        "5-room and Executive": 78.1,
+        "Private Housing": 100.8,
+        "Landed Properties": 77.8,
+        "Private Apartments and Condominiums": 102.0
+      }
+    }
+  },
+  "diagnostics": {
+    "electricity_sections": {
+      "All dwellings": 49,
+      "Public Housing": 38,
+      "1-room / 2-room": 35,
+      "3-room": 37,
+      "4-room": 37,
+      "5-room and Executive": 36,
+      "Private Housing": 48,
+      "Landed Properties": 41,
+      "Private Apartments and Condominiums": 47
+    },
+    "town_gas_sections": {
+      "All dwellings": 44,
+      "Public Housing": 37,
+      "1-room / 2-room": 35,
+      "3-room": 36,
+      "4-room": 37,
+      "5-room and Executive": 36,
+      "Private Housing": 43,
+      "Landed Properties": 30,
+      "Private Apartments and Condominiums": 43
+    }
+  }
+}

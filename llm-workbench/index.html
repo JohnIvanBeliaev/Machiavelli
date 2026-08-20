@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Machiavelli · Verified LLM workbench</title><link rel="stylesheet" href="workbench.css"></head>
+<body><main>
+  <header><div><p class="eyebrow">MACHIAVELLI · VERIFIED AGENT</p><h1>Evidence-bounded LLM workbench</h1><p id="packageLine"></p></div><div class="guard">LLM cannot write score, rank or execution truth</div></header>
+  <nav id="modes"><button data-mode="explain" class="active">Explain / RAG</button><button data-mode="contest">Contest</button><button data-mode="co_design">Co-design</button><a href="../explainability-viewer/index.html">Execution graph ↗</a></nav>
+  <section class="pilot" aria-label="Empirical pilot"><div><strong>48</strong><span>GPT-5.6 outputs</span></div><div><strong>12</strong><span>paired cases</span></div><div><strong>100%</strong><span>checker-supported</span></div><div><strong>75%</strong><span>claim-type set differed</span></div></section>
+  <section class="workspace">
+    <article><h2>1 · Mode contract</h2><p id="purpose"></p><dl><dt>Output authority</dt><dd id="authority"></dd><dt>Allowed actions</dt><dd id="actions"></dd><dt>Global prohibition</dt><dd>Set score/rank · override constraints · edit execution/oracle · invent evidence</dd></dl></article>
+    <article><h2>2 · Compiled evidence</h2><label for="focus">Focus node</label><select id="focus"></select><dl><dt>Execution</dt><dd id="execution"></dd><dt>Graph</dt><dd id="graphStats"></dd><dt>Verification</dt><dd id="verification"></dd></dl><pre id="request"></pre></article>
+    <article><h2>3 · Output release gate</h2><div class="buttons"><button id="valid">Check supported output</button><button id="corrupt">Inject unsupported number</button></div><div id="result"><strong>Awaiting output</strong><span>The same checker runs after an injected LLM adapter returns structured JSON.</span></div><ul id="checks"></ul></article>
+  </section>
+  <section class="boundary"><strong>Agent partition</strong><span>LLM: interpret · contest · propose</span><span>Model: score · feasibility · rank</span><span>Verifier: integrity · provenance · replay</span><span>Human: priorities · approval</span></section>
+</main>
+<script src="agent-data.js"></script><script src="../assets/agent/general-claim-checker.js"></script><script src="../assets/agent/verified-agent-runtime.js"></script><script src="workbench.js"></script></body></html>

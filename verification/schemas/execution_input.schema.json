@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:machiavelli:execution-input:v0.1",
+  "type": "object",
+  "required": ["case_id", "subzone_id", "scenario_id", "priority_profile_id", "alternatives", "criterion_values", "declared_parameters", "context", "raw_observations", "metadata"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "subzone_id": {"type": "string"},
+    "scenario_id": {"type": "string"},
+    "priority_profile_id": {"type": "string"},
+    "alternatives": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "string"}}},
+    "criterion_values": {"type": "object", "required": ["eui", "carbon", "heat", "green", "access", "density", "equity", "economy"]},
+    "declared_parameters": {
+      "type": "object",
+      "required": ["priority_weights", "scenario", "interventions", "city_stats", "density_to_heat_coefficient"]
+    },
+    "context": {"type": "object", "required": ["eui_n", "summary", "spatial"]},
+    "raw_observations": {"type": "object", "required": ["summary", "buildings", "external"]},
+    "constraints": {"type": "object"},
+    "metadata": {"type": "object", "required": ["engine_version", "source_hash"]}
+  },
+  "additionalProperties": false
+}

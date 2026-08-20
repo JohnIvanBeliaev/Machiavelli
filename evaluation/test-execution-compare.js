@@ -1,0 +1,32 @@
+'use strict';
+const assert=require('assert');
+const path=require('path');
+const {loadEngine}=require('./lib/engine-loader');
+
+const engine=loadEngine(path.resolve(__dirname,'..'));
+function executionsFor(scenario){engine.MachiavelliTrace.clear();engine.buildDynamicScenarioData('QTSZ12','Balanced',scenario,true);return engine.MachiavelliTrace.all();}
+const baseline=executionsFor('baseline');
+const hot=executionsFor('hot_year');
+const before=baseline.find(item=>item.meta.alternativeId==='Balanced');
+const after=hot.find(item=>item.meta.alternativeId==='Balanced');
+const diff=engine.MachiavelliExecutionCompare.compare(before,after);
+assert.strictEqual(diff.alternativeId,'Balanced');
+assert(diff.changedParameters.some(item=>item.id==='scenarioMultiplier'),'scenario multiplier change missing');
+assert(diff.changedNodes.some(item=>item.id==='risk.score'),'risk change missing');
+assert(diff.decisionConsequential.length>0,'decision-consequential changes missing');
+assert.throws(()=>engine.MachiavelliExecutionCompare.compare(baseline[0],hot[1]),/alternative binding mismatch/);
+engine.MachiavelliTrace.clear();const baselineData=engine.buildDynamicScenarioData('QTSZ12','Balanced','baseline',true),baselineRunExecutions=engine.MachiavelliTrace.all();
+engine.MachiavelliTrace.clear();const climateData=engine.buildDynamicScenarioData('QTSZ12','Climate-first','hot_year',true),climateRunExecutions=engine.MachiavelliTrace.all();
+const runA=engine.MachiavelliExecutionCompare.createDecisionRun({scenarioId:'baseline',priorityProfileId:'Balanced'},baselineData,baselineRunExecutions);
+const runB=engine.MachiavelliExecutionCompare.createDecisionRun({scenarioId:'hot_year',priorityProfileId:'Climate-first'},climateData,climateRunExecutions);
+const runDiff=engine.MachiavelliExecutionCompare.compareDecisionRuns(runA,runB);
+assert.strictEqual(Object.keys(runDiff.alternativeDiffs).length,6,'six alternative diffs required');
+assert(runDiff.changedRanks.length>0,'full decision run should expose changed scores or ranks');
+assert(runDiff.previousWinnerRisk&&runDiff.newWinnerRisk,'winner comparison missing');
+engine.MachiavelliTrace.clear();const constrainedRaw=engine.buildDynamicScenarioData('QTSZ12','Balanced','constrained',true),constrainedExecutions=engine.MachiavelliTrace.all(),constrainedData=engine.applyBudgetFeasibility(constrainedRaw);
+const constrainedRun=engine.MachiavelliExecutionCompare.createDecisionRun({scenarioId:'constrained',priorityProfileId:'Balanced'},constrainedData,constrainedExecutions);
+const constrainedDiff=engine.MachiavelliExecutionCompare.compareDecisionRuns(runA,constrainedRun);
+const revision=engine.MachiavelliRevisionAnalysis.analyseInterventions(runA,constrainedRun,constrainedDiff,engine.E.portfolios);
+assert(revision.items.some(item=>item.feasibilityStatus==='INFEASIBLE'),'infeasible intervention states missing');
+assert(revision.items.every(item=>item.consequenceStatus!=='DECISION_CRITICAL'),'critical status must wait for removal counterfactual');
+console.log(JSON.stringify({status:'ok',changedNodes:diff.changedNodes.length,decisionConsequential:diff.decisionConsequential.length,nonConsequential:diff.changedButNonConsequential.length,runWinnerBefore:runDiff.previousWinnerRisk,runWinnerAfter:runDiff.newWinnerRisk,changedAlternatives:runDiff.changedRanks.length,infeasibleInterventionStates:revision.items.filter(item=>item.feasibilityStatus==='INFEASIBLE').length}));

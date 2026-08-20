@@ -1,0 +1,18 @@
+{
+  "baseline_id": "tree-baseline-QTSZ08-v1",
+  "subzone_id": "QTSZ08",
+  "subzone_name": "ONE NORTH",
+  "area_sqm": {"value": 2003448, "status": "REPORTED", "confidence": "HIGH"},
+  "tree_count": {"value": 6134, "status": "DERIVED", "confidence": "HIGH", "method": "point-in-polygon count"},
+  "trees_per_ha": {"value": 30.62, "status": "DERIVED", "confidence": "HIGH"},
+  "mean_height_m": {"value": 7.3, "status": "DERIVED", "confidence": "MEDIUM"},
+  "median_age_years": {"value": 4, "status": "DERIVED", "confidence": "MEDIUM"},
+  "large_share": {"value": 0.081, "status": "DERIVED", "confidence": "MEDIUM"},
+  "tall_share": {"value": 0.16, "status": "DERIVED", "confidence": "MEDIUM"},
+  "maturity_score": {"value": 0.369, "status": "MODEL_PROXY", "confidence": "MODEL_DEFINED"},
+  "tree_shade_proxy_score": {"value": 0.6, "status": "MODEL_PROXY", "confidence": "MODEL_DEFINED"},
+  "canopy_area_m2": {"value": null, "status": "NOT_AVAILABLE", "confidence": "NONE"},
+  "shade_area_m2": {"value": null, "status": "NOT_AVAILABLE", "confidence": "NONE"},
+  "transformation_contract": "../contracts/tree-transformation-contract.json",
+  "execution_link": "execution-link.json"
+}

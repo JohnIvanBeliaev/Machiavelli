@@ -1,0 +1,19 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix mx: <urn:machiavelli:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+mx:ExecutionShape a sh:NodeShape ; sh:targetClass mx:ModelExecution ;
+  sh:property [ sh:path mx:configurationHash ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+mx:NodeShape a sh:NodeShape ; sh:targetSubjectsOf mx:nodeId ;
+  sh:property [ sh:path mx:execution ; sh:minCount 1 ; sh:maxCount 1 ; sh:class mx:ModelExecution ] ;
+  sh:property [ sh:path mx:nodeId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mx:value ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+mx:EdgeShape a sh:NodeShape ; sh:targetSubjectsOf mx:source ;
+  sh:property [ sh:path mx:execution ; sh:minCount 1 ; sh:maxCount 1 ; sh:class mx:ModelExecution ] ;
+  sh:property [ sh:path mx:source ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path mx:target ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# The companion verifier additionally enforces unique node IDs, same-execution
+# edge endpoints and the prohibition on numericalContribution from mapOnly nodes.

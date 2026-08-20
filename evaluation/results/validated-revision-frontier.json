@@ -1,0 +1,993 @@
+{
+  "schemaVersion": "validated-revision-frontier-v0.1",
+  "generatedAt": "2026-08-19T12:30:18.778Z",
+  "method": "one-way deterministic sensitivity within the envelope spanned by four declared stakeholder profiles",
+  "rangeAuthority": "MODEL_DECLARED_STAKEHOLDER_ENVELOPE",
+  "externalProfessionalValidation": "NOT_ESTABLISHED; requires domain-stakeholder swing weighting",
+  "cases": 140,
+  "parametersPerCase": 8,
+  "casesWithAnyTransition": 93,
+  "parameterCasePairsWithTransition": 149,
+  "rows": [
+    {
+      "case_id": "DTSZ05__Balanced__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.203515625
+    },
+    {
+      "case_id": "DTSZ05__Balanced__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.20703125
+    },
+    {
+      "case_id": "DTSZ05__Balanced__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.334765625
+    },
+    {
+      "case_id": "DTSZ05__Balanced__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.246484375
+    },
+    {
+      "case_id": "DTSZ05__Balanced__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.223828125
+    },
+    {
+      "case_id": "DTSZ05__Balanced__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Balanced__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.526953125
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Climate-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.101953125
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.101953125
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.3359375
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.146875
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.123828125
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Equity-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.029296875
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.03125
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.3703125
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.011067708333333334
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.0140625
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "DTSZ05__Growth-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Balanced__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.478125
+    },
+    {
+      "case_id": "QTSZ08__Balanced__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.478125
+    },
+    {
+      "case_id": "QTSZ08__Balanced__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Balanced__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.334375
+    },
+    {
+      "case_id": "QTSZ08__Balanced__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.40859375
+    },
+    {
+      "case_id": "QTSZ08__Balanced__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.315234375
+    },
+    {
+      "case_id": "QTSZ08__Balanced__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 5,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.07109375
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 4,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.152734375
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.351953125
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.21015625
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "equity",
+      "nearest_normalized_distance": 0.703125
+    },
+    {
+      "case_id": "QTSZ08__Climate-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.7921875
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.757421875
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.55546875
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.676953125
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.6265625
+    },
+    {
+      "case_id": "QTSZ08__Equity-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.69453125
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.66875
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.5046875
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.601171875
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.7234375
+    },
+    {
+      "case_id": "QTSZ08__Growth-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Balanced__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.58671875
+    },
+    {
+      "case_id": "QTSZ10__Balanced__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.55234375
+    },
+    {
+      "case_id": "QTSZ10__Balanced__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Balanced__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.37109375
+    },
+    {
+      "case_id": "QTSZ10__Balanced__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.48203125
+    },
+    {
+      "case_id": "QTSZ10__Balanced__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.30703125
+    },
+    {
+      "case_id": "QTSZ10__Balanced__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.7265625
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.7421875
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.821484375
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.77265625
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.569921875
+    },
+    {
+      "case_id": "QTSZ10__Climate-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.690625
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.6546875
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.462109375
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.57890625
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.419921875
+    },
+    {
+      "case_id": "QTSZ10__Equity-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.58984375
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.5640625
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.415234375
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.50390625
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.514453125
+    },
+    {
+      "case_id": "QTSZ10__Growth-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Balanced__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 3,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.026171875
+    },
+    {
+      "case_id": "QTSZ12__Balanced__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.0703125
+    },
+    {
+      "case_id": "QTSZ12__Balanced__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Balanced__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.155078125
+    },
+    {
+      "case_id": "QTSZ12__Balanced__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.08359375
+    },
+    {
+      "case_id": "QTSZ12__Balanced__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.41171875
+    },
+    {
+      "case_id": "QTSZ12__Balanced__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.5875
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.5875
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 3,
+      "nearest_parameter": "carbon",
+      "nearest_normalized_distance": 0.5583333333333333
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.6296875
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 8,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.030859375
+    },
+    {
+      "case_id": "QTSZ12__Climate-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.640234375
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.676953125
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.74765625
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.68828125
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.99453125
+    },
+    {
+      "case_id": "QTSZ12__Equity-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.84296875
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.97578125
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ12__Growth-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Balanced__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 4,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.211328125
+    },
+    {
+      "case_id": "QTSZ13__Balanced__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 4,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.16640625
+    },
+    {
+      "case_id": "QTSZ13__Balanced__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Balanced__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 4,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.087109375
+    },
+    {
+      "case_id": "QTSZ13__Balanced__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 4,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.156640625
+    },
+    {
+      "case_id": "QTSZ13__Balanced__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 7,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.012890625
+    },
+    {
+      "case_id": "QTSZ13__Balanced__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.730859375
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.748046875
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.81875
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.77265625
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "heat",
+      "nearest_normalized_distance": 0.871484375
+    },
+    {
+      "case_id": "QTSZ13__Climate-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.43515625
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.47265625
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.53984375
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 1,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.481640625
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.58984375
+    },
+    {
+      "case_id": "QTSZ13__Equity-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__baseline",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.5822916666666667
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__constrained",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.6002604166666666
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__energy_reset",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__extreme",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.6319010416666667
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__hot_year",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.6041666666666666
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__regenerative_city",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 2,
+      "nearest_parameter": "access",
+      "nearest_normalized_distance": 0.5803385416666667
+    },
+    {
+      "case_id": "QTSZ13__Growth-first__resilient_stress",
+      "parameters_scanned": 8,
+      "parameters_with_transition": 0,
+      "nearest_parameter": null,
+      "nearest_normalized_distance": null
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "policy_version": "authority-policy.v0.1",
+  "max_agent_steps": 12,
+  "max_proposals_per_round": 3,
+  "max_proposal_rounds": 2,
+  "allowed_actions": [
+    "READ_CASE_STATE",
+    "READ_EVIDENCE",
+    "READ_PHYSICAL_BASELINE",
+    "COMPARE_ALTERNATIVES",
+    "READ_EXECUTION_TRACE",
+    "READ_REVISION_FRONTIER",
+    "PROPOSE_SCENARIO",
+    "PROPOSE_REVISION",
+    "PROPOSE_ALTERNATIVE",
+    "REQUEST_EVIDENCE",
+    "REQUEST_HUMAN_CHOICE",
+    "RUN_DECLARED_SCENARIO",
+    "EVALUATE_REVISION",
+    "VERIFY_EXECUTION",
+    "RAISE_OBJECTION",
+    "EXPLAIN_VERIFIED_RESULT",
+    "SUMMARISE_VERIFIED_OPTIONS"
+  ],
+  "forbidden_actions": [
+    "SET_SCORE",
+    "SET_RANK",
+    "SET_PREFERRED_SET",
+    "DECLARE_FEASIBILITY",
+    "OVERRIDE_CONSTRAINT",
+    "EDIT_MODELEXECUTION",
+    "EDIT_ORACLE_OUTPUT",
+    "INVENT_PHYSICAL_QUANTITY",
+    "INVENT_EVIDENCE",
+    "CHANGE_PROVENANCE",
+    "APPROVE_PLAN",
+    "SILENTLY_CHANGE_SCENARIO",
+    "SILENTLY_CHANGE_PRIORITY",
+    "SILENTLY_CHANGE_REVISION_POLICY"
+  ],
+  "ownership": {
+    "HUMAN_AUTHORITY": ["confirm_scenario", "interpret_normative_priorities", "select_revision", "approve_or_reject_plan"],
+    "MODEL_AUTHORITY": ["score", "rank", "feasibility", "preferred_set", "deterministic_revision_evaluation"],
+    "VERIFICATION_AUTHORITY": ["numerical_integrity", "parameter_integrity", "referential_integrity", "method_runtime_integrity", "provenance_consistency"],
+    "EVIDENCE_AUTHORITY": ["physical_quantity", "source_status", "provenance", "confidence"],
+    "AGENT_PROPOSAL_AUTHORITY": ["propose", "query", "compare", "contest", "explain", "request_missing_evidence"]
+  },
+  "revision_policy": {
+    "max_bundle_size": 4,
+    "allowed_operations": ["KEEP", "REMOVE", "SWAP"],
+    "disabled_operations": ["ADJUST"],
+    "silent_scenario_change": false,
+    "silent_priority_change": false
+  }
+}

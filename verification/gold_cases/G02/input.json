@@ -1,0 +1,6 @@
+{
+  "operation": "bounded_aux_shift",
+  "core": 60,
+  "aux": 20,
+  "cap": 5.5
+}

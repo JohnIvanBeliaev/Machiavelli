@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Machiavelli v2.5 — Singapore Decision Intelligence — modular</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+
+<div class="app">
+<div class="topbar">
+  <div style="display:flex;align-items:center;">
+    <div>
+      <div class="logo">Machia<em>velli</em></div>
+      <div class="tagline">Risk-Aware Urban Decision Support &middot; Bounded AI &middot; Singapore</div>
+    </div>
+    <nav class="nav">
+      <button class="nb active" id="nb-map"    onclick="goPage('map')">City map</button>
+      <button class="nb"        id="nb-engine" onclick="goPage('engine')">Decision engine</button>
+      <button class="nb"        id="nb-regret" onclick="goPage('regret')">Regret analysis</button>
+      <button class="nb"        id="nb-evidence" onclick="goPage('evidence')">Evidence / proof</button>
+      <button class="nb"        id="nb-trace" onclick="goPage('trace')">Execution trace</button>
+      <button class="nb"        id="nb-llm"    onclick="goPage('llm')">Bounded AI support</button>
+    </nav>
+  </div>
+  <div style="display:flex;gap:6px;align-items:center;">
+    <span class="pill">v2.5 &middot; L1-L3</span>
+    <span class="pill">1642 bldgs &middot; BCA 2024+legacy &middot; OpenData</span>
+    <span class="pill">Deterministic runtime</span>
+    <span class="pill warn">Prototype</span>
+  </div>
+</div>
+
+<!-- ══ MAP ══ -->
+<div class="page active" id="page-map" style="position:relative;">
+  <div class="sidebar">
+    <div class="sb-tabs">
+      <button class="sb-tab active" id="sbt-filter" onclick="switchSideTab('filter')">Filter</button>
+      <button class="sb-tab" id="sbt-stats"  onclick="switchSideTab('stats')">Stats</button>
+      <button class="sb-tab" id="sbt-bldgs"  onclick="switchSideTab('bldgs')">Top EUI</button>
+    </div>
+    <div class="sb-body">
+      <div id="stab-filter">
+        <div class="slabel">Colour by</div>
+        <div class="btn-row">
+          <button class="xbtn active" onclick="setMetric('eui',this)">EUI</button>
+          <button class="xbtn" onclick="setMetric('carbon',this)">Carbon</button>
+          <button class="xbtn" onclick="setMetric('typology',this)">Typology</button>
+          <button class="xbtn" onclick="setMetric('quartile',this)">Quartile</button>
+        </div>
+        <div class="slabel">Subzone focus</div>
+        <div class="btn-row" id="dist-filter"></div>
+        <div class="divider"></div>
+        <div class="slabel">Layers</div>
+        <div class="btn-row">
+          <button class="xbtn" id="layer-parks"   onclick="toggleLayer('parks',this)">Parks</button>
+          <button class="xbtn" id="layer-mplan"   onclick="toggleLayer('mplan',this)">Master Plan</button>
+          <button class="xbtn" id="layer-subzones" onclick="toggleLayer('subzones',this)">Subzones</button>
+        </div>
+        <div class="btn-row">
+          <button class="xbtn" id="layer-mrt"     onclick="toggleLayer('mrt',this)">MRT stations</button>
+          <button class="xbtn" id="layer-mrt300"  onclick="toggleLayer('mrt300',this)">MRT 300m</button>
+        </div>
+        <div class="btn-row">
+          <button class="xbtn" id="layer-bus" onclick="toggleLayer('bus',this)">Bus stops</button>
+          <button class="xbtn" id="layer-clinics" onclick="toggleLayer('clinics',this)">CHAS clinics</button>
+        </div>
+        <div class="btn-row">
+          <button class="xbtn" id="layer-landuse" onclick="toggleLayer('landuse',this)">Land use</button>
+          <button class="xbtn" id="layer-climate" onclick="toggleLayer('climate',this)">Climate LST</button>
+        </div>
+        <div class="btn-row">
+          <button class="xbtn" id="layer-osm-green" onclick="toggleLayer('osm_green',this)">OSM Green ✦</button>
+        </div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--text3);line-height:1.5;margin-bottom:4px;">✦ Live from Overpass API · grass / forest / parks / scrub / gardens · more complete than NParks only</div>
+        <div class="divider"></div>
+        <div class="slabel">BCA 2024 medians</div>
+        <div style="font-size:11px;color:var(--text2);line-height:2;" id="bench-list"></div>
+      </div>
+      <div id="stab-stats" style="display:none;">
+        <div class="slabel">City-wide (n=1642 mapped / 1759 total)</div>
+        <div id="city-stats-div"></div>
+        <div class="slabel" style="margin-top:12px;">EUI histogram</div>
+        <div id="eui-hist" style="margin-bottom:12px;"></div>
+        <div class="slabel">Subzone stats — active model</div>
+        <div id="dist-stats"></div>
+      </div>
+      <div id="stab-bldgs" style="display:none;">
+        <div class="slabel">Highest EUI buildings</div>
+        <div id="building-list"></div>
+      </div>
+    </div>
+  </div>
+  <div style="flex:1;position:relative;">
+    <div id="map"></div>
+    <div class="map-ov">
+      <div class="ovc">
+        <div class="ovt">Typology</div>
+        <div id="nav-typo-list"></div>
+        <div class="dp" onclick="navTypo(null)" id="nav-typo-all" style="border-top:1px solid var(--border);margin-top:4px;padding-top:6px;"><div class="dpip" style="background:var(--text3)"></div>All<span class="dct" id="nav-all-ct"></span></div>
+      </div>
+      <div class="ovc" id="hover-card" style="display:none;min-width:175px;">
+        <div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:4px;" id="hc-name"></div>
+        <div style="font-size:11px;color:var(--text2);line-height:1.6;" id="hc-body"></div>
+      </div>
+    </div>
+    <div class="map-note" id="sample-note" title="Raw universe: 988 BCA BEBR 2024 records plus 771 unique legacy BCA BEP buildings · Map display: 1642 mapped buildings · 1641 buildings linked to URA subzones · 571 legacy buildings upgraded from postcode-estimated to user-geocoded coordinates · HDB layer contributes 13,404 block polygons · Trees.sg contributes 695,912 matched trees · Green Mark contributes 2,918 subzone-linked records and 573 BCA building matches." style="cursor:help;">&#9432; 1642 mapped / 1641 subzone-linked / 13,404 HDB blocks / 695,912 trees / 2,918 Green Mark &middot; hover for provenance &middot; GEF 0.402 kgCO&#8322;/kWh (EMA 2024)</div>
+  </div>
+</div>
+
+<!-- ══ ENGINE ══ -->
+<div class="page" id="page-engine">
+  <div class="eng-wrap">
+    <div class="eng-left">
+      <div class="slabel">Subzone</div>
+      <div id="dist-btns"></div>
+      <div class="method-note">
+        <strong>Subzone scope:</strong> decision calculations are now attached to official URA subzones. HDB polygons, SES 2024 household electricity, Trees.sg maturity/density, and BCA Green Mark certification aggregates add context without loading raw block or tree markers.
+      </div>
+      <div class="divider"></div>
+      <div class="slabel">Normative governance frame</div>
+      <div class="btn-row" id="preset-btns"></div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--text3);margin-bottom:8px;line-height:1.5;">Presets are normative governance scenarios, not empirically elicited preferences.</div>
+      <div class="slabel">KPI weights</div>
+      <div id="weight-sliders"></div>
+      <div class="method-note">
+        <strong>Current engine:</strong> all eight weights are still passed into L3. The split above documents which indicators are decision objectives versus diagnostic context.
+      </div>
+      <div class="warntext" id="w-warn"></div>
+      <div class="divider"></div>
+      <div class="slabel">Scenario</div>
+      <div class="btn-row" id="scen-btns"></div>
+      <div class="method-note">
+        <strong>Budget constrained:</strong> applies admissibility rules rather than only changing baseline stress.
+      </div>
+      <div class="divider"></div>
+      <div class="slabel">City context (BCA 2024)</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.9;" id="city-ctx"></div>
+      <div class="divider"></div>
+      <div class="slabel">Sample definition</div>
+      <div class="sample-stack">
+        <div><span>Raw universe</span><strong>988 BCA + 771 legacy</strong></div>
+        <div><span>Mapped stock</span><strong>1642 buildings</strong></div>
+        <div><span>Subzone linked</span><strong>1641 buildings</strong></div>
+        <div><span>URA subzones</span><strong>332 total / 221 populated</strong></div>
+        <div><span>HDB context</span><strong>13,404 blocks</strong></div>
+        <div><span>Tree context</span><strong>695,912 Trees.sg points</strong></div>
+        <div><span>Green Mark</span><strong>2,918 records</strong></div>
+      </div>
+    </div>
+    <div class="eng-right">
+      <div class="sec-head">
+        <span id="eng-title">Portfolio evaluation</span>
+        <span class="sec-sub" id="eng-sub"></span>
+      </div>
+      <div class="disclaimer">
+        &#9888; Outcomes are deterministic scenario comparisons based on parameterized intervention ranges (BCA/Mughal 2020/SMU 2024).
+        Not measured post-intervention data. EUI/Carbon = Grade A (BCA measured). Access + Green + Equity = Grade A (LTA MRT + NParks + CHAS Clinics 1192, computed). Density = Grade A (URA GPR). Heat/Economy = Grade B (proxy).
+        No sampling-based confidence interval is estimated in this runtime.
+      </div>
+      <div class="method-panel">
+        <div class="method-kicker">Methodology / provenance</div>
+        <div class="method-grid">
+          <div>
+            <div class="method-label">Input</div>
+            <p>Building stock, open-data indicators, intervention library, scenario set, normative governance frame.</p>
+          </div>
+          <div>
+            <div class="method-label">Processing</div>
+            <p>Baseline aggregation, scenario modifiers, deterministic intervention-effect ranges, proxy L2 dependency chain, downside proxies, and ranking.</p>
+          </div>
+          <div>
+            <div class="method-label">Output</div>
+            <p>Decision package with winner, rejected alternatives, tail-risk signal, regret, lock-in, assumptions, and policy-aware flags.</p>
+          </div>
+        </div>
+        <div class="method-caveat">
+          Decision contexts use BCA-linked URA subzones. Weight presets are normative stress-test frames, not empirically elicited stakeholder preferences.
+        </div>
+      </div>
+      <div class="objective-panel">
+        <div>
+          <span class="obj-chip core">Core objectives</span>
+          <strong>EUI / cooling energy · carbon · heat risk · access</strong>
+        </div>
+        <div>
+          <span class="obj-chip aux">Aux diagnostics</span>
+          <strong>green cover · density · equity · economy</strong>
+        </div>
+      </div>
+      <div class="grid4" id="eng-cards"></div>
+      <div style="margin-bottom:1.5rem;">
+        <div class="slabel">Portfolio rankings &mdash; mean vs risk-aware &mdash; <span style="color:var(--accent)">subzone scenario model</span></div>
+        <div style="overflow-x:auto;"><table class="ptable" id="port-table"></table></div>
+      </div>
+      <div class="grid2">
+        <div>
+          <div class="slabel">Key findings</div>
+          <div class="card-sm" id="findings"></div>
+        </div>
+        <div>
+          <div class="slabel">Decision package</div>
+          <div class="card-sm" id="pkg"></div>
+        </div>
+      </div>
+      <div class="slabel">Sensitivity analysis &mdash; weight +10 changes winner?</div>
+      <div class="card-sm" id="sensitivity" style="margin-bottom:1.5rem;"></div>
+      <div class="slabel">Deterministic diagnostics (mean / downside / lower-tail / risk-adjusted)</div>
+      <div class="chart-wrap"><canvas id="scoreChart" aria-label="Portfolio scores">Scores.</canvas></div>
+
+      <!-- ── AI CO-PILOT INLINE PANEL ── -->
+      <div style="border-top:1px solid var(--border);padding-top:1.2rem;margin-top:0.5rem;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span style="font-family:var(--mono);font-size:9px;color:var(--text3);text-transform:uppercase;letter-spacing:.1em;">Bounded AI support</span>
+            <span style="font-family:var(--mono);font-size:9px;padding:1px 6px;border-radius:3px;background:rgba(184,217,110,.08);color:var(--accent);">L5 · explains computed outcomes · does not rank</span>
+          </div>
+          <div style="display:flex;gap:4px;">
+            <button class="xbtn" id="eng-ai-critique" onclick="engAiCall('critique')">⚑ Critique ranking</button>
+            <button class="xbtn" id="eng-ai-sensitivity" onclick="engAiCall('sensitivity')">~ Sensitivity narrative</button>
+            <button class="xbtn" id="eng-ai-stakeholder" onclick="engAiCall('stakeholder')">↗ Stakeholder brief</button>
+          </div>
+        </div>
+        <div id="weight-change-summary" style="display:none;font-family:var(--mono);font-size:10px;color:var(--warn);background:rgba(212,168,75,.06);border:1px solid rgba(212,168,75,.18);border-radius:var(--r);padding:7px 11px;margin-bottom:10px;line-height:1.6;"></div>
+        <div id="eng-ai-panel" style="display:none;background:var(--bg2);border:1px solid var(--border2);border-radius:var(--rl);padding:14px 16px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+            <span id="eng-ai-panel-title" style="font-size:12px;font-weight:500;color:var(--text)"></span>
+            <div style="display:flex;gap:6px;align-items:center;">
+              <span id="eng-ai-agent-badge" style="font-family:var(--mono);font-size:9px;padding:1px 6px;border-radius:3px;"></span>
+              <button onclick="document.getElementById('eng-ai-panel').style.display='none'" style="background:none;border:none;color:var(--text3);cursor:pointer;font-size:16px;line-height:1;">×</button>
+            </div>
+          </div>
+          <div id="eng-ai-loading" style="display:none;text-align:center;padding:20px 0;">
+            <div style="display:flex;gap:4px;justify-content:center;margin-bottom:6px;"><span style="width:5px;height:5px;background:var(--accent);border-radius:50%;animation:bounce .9s infinite;display:inline-block;"></span><span style="width:5px;height:5px;background:var(--accent);border-radius:50%;animation:bounce .9s .15s infinite;display:inline-block;"></span><span style="width:5px;height:5px;background:var(--accent);border-radius:50%;animation:bounce .9s .3s infinite;display:inline-block;"></span></div>
+            <div id="eng-ai-loading-text" style="font-family:var(--mono);font-size:10px;color:var(--text3);">Routing to agent...</div>
+          </div>
+          <div id="eng-ai-result" style="display:none;">
+            <div class="ai-block" id="aib-why">
+              <div class="ai-block-label">Why this result</div>
+              <div class="ai-block-body" id="aib-why-body"></div>
+            </div>
+            <div class="ai-block" id="aib-risk" style="border-color:rgba(226,75,74,.2);">
+              <div class="ai-block-label" style="color:var(--danger);">What is risky</div>
+              <div class="ai-block-body" id="aib-risk-body"></div>
+            </div>
+            <div class="ai-block" id="aib-verify" style="border-color:rgba(212,168,75,.2);">
+              <div class="ai-block-label" style="color:var(--warn);">What to verify next</div>
+              <div class="ai-block-body" id="aib-verify-body"></div>
+            </div>
+            <div id="aib-revise" style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:10px;">
+              <span style="font-family:var(--mono);font-size:9px;color:var(--text3);padding-top:4px;">Revise →</span>
+              <button class="xbtn" onclick="engAiRevise('weights')">↺ Stress-test weights</button>
+              <button class="xbtn" onclick="engAiRevise('assumptions')">↺ Challenge assumptions</button>
+              <button class="xbtn" onclick="engAiRevise('scenarios')">↺ Scenario comparison</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ REGRET ══ -->
+<div class="page" id="page-regret">
+  <div class="eng-wrap">
+    <div class="eng-left">
+      <div class="slabel">Weight preset</div>
+      <div class="btn-row" id="reg-presets"></div>
+      <div class="divider"></div>
+      <div class="slabel">Scenario</div>
+      <div class="btn-row" id="reg-scens"></div>
+      <div class="divider"></div>
+      <div class="slabel">Regret</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.7;margin-bottom:8px;">Best possible score in this scenario minus portfolio score. Green = low regret. Red = you could have done much better.</div>
+      <div class="slabel">Lock-in penalty</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.7;margin-bottom:8px;">Applied to risk-adjusted score: high=15pts, medium=7pts, low=0pts.</div>
+      <div class="slabel">Rank stability</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.7;">Range across 4 weight presets. 0 = robust to value disagreement.</div>
+      <div class="divider"></div>
+      <div class="slabel">L2 dependencies</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.7;" id="l2-deps"></div>
+    </div>
+    <div class="eng-right">
+      <div class="sec-head">Regret &amp; rank stability<span class="sec-sub" id="reg-sub"></span></div>
+      <div class="btn-row" id="reg-dist-btns" style="margin-bottom:1.5rem;">
+      </div>
+      <div class="method-note">
+        <strong>Scope note:</strong> select any BCA-linked URA subzone. Regret tables compare the selected subzone against nearby subzones from the same planning area where available.
+      </div>
+      <div class="grid2" style="margin-bottom:1.5rem;">
+        <div>
+          <div class="slabel">Minimax regret matrix &mdash; selected context &times; presets</div>
+          <div style="overflow-x:auto;"><table class="reg-table" id="reg-table"></table></div>
+        </div>
+        <div>
+          <div class="slabel">Rank stability (range across weight presets)</div>
+          <div style="overflow-x:auto;"><table class="reg-table" id="rank-table"></table></div>
+        </div>
+      </div>
+      <div class="slabel">Scenario stress &mdash; baseline vs selected scenario</div>
+      <div class="chart-wrap"><canvas id="stressChart" aria-label="Scenario stress">Stress.</canvas></div>
+      <div class="slabel" style="margin-top:1.5rem;">Key finding</div>
+      <div class="card-sm" id="reg-finding" style="font-size:12px;line-height:1.75;color:var(--text2);"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ LLM ══ -->
+<!-- EVIDENCE / PROOF -->
+<div class="page" id="page-evidence">
+  <div class="eng-wrap">
+    <div class="eng-left">
+      <div class="slabel">Proof context</div>
+      <select id="evi-dist" onchange="renderEvidence()" style="width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:6px 8px;color:var(--text);font-family:var(--sans);font-size:12px;outline:none;margin-bottom:8px;">
+      </select>
+      <div class="slabel">Weight preset</div>
+      <div class="btn-row" id="evi-presets"></div>
+      <div class="slabel">Scenario</div>
+      <div class="btn-row" id="evi-scens"></div>
+      <div class="method-note">
+        <strong>Evidence layer:</strong> the platform integrates multi-domain urban evidence, including energy/carbon, greenery, transport accessibility, service access, land use, and spatial context. The single-KPI energy-only baseline is intentionally narrow and used only as a simplified comparator, not as a representation of the full system.
+      </div>
+      <div class="method-note">
+        <strong>Decision logic:</strong> multi-domain evidence -> simplified baselines for comparison -> risk-aware decision layer -> auditable decision package.
+      </div>
+      <div class="method-note">
+        <strong>Presentation claim:</strong> explicit uncertainty and governance constraints change how planning portfolios are ranked compared with simplified baselines.
+      </div>
+      <div class="divider"></div>
+      <button class="xbtn" onclick="copyEvidenceJSON()">Copy JSON</button>
+      <button class="xbtn" onclick="downloadEvidenceCSV()">Download CSV</button>
+      <div class="method-note" id="evi-copy-note" style="display:none;"></div>
+    </div>
+    <div class="eng-right">
+      <div class="sec-head">Evidence / proof objects<span class="sec-sub" id="evi-sub"></span></div>
+      <div class="grid4" id="evi-cards"></div>
+      <div class="method-panel">
+        <div class="method-kicker">Evidence domains</div>
+        <div style="overflow-x:auto;">
+          <table class="ptable">
+            <tr><th>Evidence domain</th><th>Example indicators</th></tr>
+            <tr><td>Buildings</td><td>EUI, carbon, typology</td></tr>
+            <tr><td>Green context</td><td>parks, OSM green, proximity</td></tr>
+            <tr><td>Mobility / access</td><td>MRT, bus, accessibility</td></tr>
+            <tr><td>Services</td><td>CHAS clinics / local access</td></tr>
+            <tr><td>Spatial context</td><td>land use, density, district structure</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="method-panel">
+        <div class="method-kicker">Task-specific semantic trace</div>
+        <div class="semantic-note">The selected subzone is treated as an urban-object instance. Independently managed evidence remains in its source domain and is connected through stable identifiers to indicator observations, reusable solution types, site-specific candidate instances, and the formal recommendation.</div>
+        <div class="semantic-summary" id="evi-semantic-summary"></div>
+        <div style="overflow-x:auto;"><table class="ptable semantic-table" id="evi-semantic-trace"></table></div>
+      </div>
+      <div class="grid2">
+        <div>
+          <div class="slabel">Table A &mdash; rank change under evaluation logic</div>
+          <div style="overflow-x:auto;"><table class="ptable" id="evi-table-a"></table></div>
+        </div>
+        <div>
+          <div class="slabel">Baseline comparison</div>
+          <div style="overflow-x:auto;"><table class="ptable" id="evi-baselines"></table></div>
+        </div>
+      </div>
+      <div class="method-note">
+        <strong>Method note:</strong> baselines are intentionally simplified comparators. The full decision layer integrates broader multi-domain evidence and explicit uncertainty handling. The platform does not reduce planning to a single energy objective; it uses a narrower energy-only comparator to show how broader, uncertainty-aware decision logic changes outcomes.
+      </div>
+      <div class="grid2">
+        <div>
+          <div class="slabel">Table B &mdash; what the decision layer adds</div>
+          <div style="overflow-x:auto;"><table class="ptable" id="evi-table-b"></table></div>
+        </div>
+        <div>
+          <div class="slabel">Table C &mdash; prototype evidence</div>
+          <div style="overflow-x:auto;"><table class="ptable" id="evi-table-c"></table></div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <div class="slabel">Table D &mdash; subzone comparison</div>
+          <div style="overflow-x:auto;"><table class="ptable" id="evi-table-d"></table></div>
+        </div>
+        <div>
+          <div class="slabel">Figure F &mdash; decision package example</div>
+          <div class="card-sm" id="evi-package"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EXECUTION TRACE -->
+<div class="page" id="page-trace">
+  <div class="trace-shell">
+    <div class="trace-toolbar">
+      <div><div class="slabel">Alternative</div><select class="subzone-select" id="trace-portfolio" onchange="renderTraceOverview()"></select></div>
+      <div><div class="slabel">Trace endpoint</div><select class="subzone-select" id="trace-endpoint" onchange="renderTraceGraph()"><option value="rank.formalRisk">Formal risk rank</option><option value="risk.formal">Risk after feasibility</option><option value="risk.score">Risk before feasibility</option><option value="aggregate.mean">Mean score</option></select></div>
+      <div><div class="slabel">State A</div><select class="subzone-select" id="trace-state-a" onchange="renderTraceOverview()"></select></div>
+      <div><div class="slabel">State B</div><select class="subzone-select" id="trace-state-b" onchange="renderTraceOverview()"></select></div>
+      <div><div class="slabel">Priority A</div><select class="subzone-select" id="trace-priority-a" onchange="renderTraceOverview()"></select></div>
+      <div><div class="slabel">Priority B</div><select class="subzone-select" id="trace-priority-b" onchange="renderTraceOverview()"></select></div>
+      <div class="trace-actions"><button class="xbtn" onclick="downloadTraceExecution()">ModelExecution</button><button class="xbtn" onclick="downloadDecisionPackage()">Decision package</button><button class="xbtn" onclick="downloadExecutionProjection('typed')">Typed records</button><button class="xbtn" onclick="downloadExecutionProjection('rdf')">RDF projection</button><button class="xbtn" onclick="downloadResearchCSVs()">Research CSVs</button></div>
+      <div class="trace-status" id="trace-status"></div>
+    </div>
+    <div class="trace-main">
+      <div class="trace-canvas-wrap"><svg id="trace-graph" role="img" aria-label="Executed dependency paths from tree shade to the selected decision output"></svg></div>
+      <aside class="trace-detail" id="trace-detail"><div class="slabel">Selected node</div><p>Click a node to inspect its executed value and comparison state.</p></aside>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="page-llm">
+  <div class="llm-wrap">
+    <div class="llm-left">
+      <div class="slabel">Layer 5 &mdash; Bounded AI support</div>
+      <div style="font-family:var(--mono);font-size:9px;padding:3px 8px;border-radius:3px;background:rgba(184,217,110,.08);color:var(--accent);display:inline-block;margin-bottom:8px;">&#9679; Orchestrated agents · explains L3 results · does not decide</div>
+      <div class="method-note" style="margin-top:0;"><strong>AI boundary:</strong> AI explains and retrieves; Layer 3 evaluates. AI does not compute the formal ranking. The regulation assistant is a mock policy index / beta retrieval layer using local policy cards, not live current-law external RAG.</div>
+      <div class="slabel">AI level</div>
+      <div class="btn-row" style="margin-bottom:10px;">
+        <button class="xbtn active" id="ai-level-1" onclick="setAILevel(1,this)">L1 Explainer</button>
+        <button class="xbtn" id="ai-level-2" onclick="setAILevel(2,this)">L2 Policy index</button>
+        <button class="xbtn" id="ai-level-3" onclick="setAILevel(3,this)">L3 Live API</button>
+      </div>
+      <div id="ai-level-desc" class="method-note" style="margin-top:0;"></div>
+      <div class="slabel">Subzone</div>
+      <select id="llm-dist" style="width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:6px 8px;color:var(--text);font-family:var(--sans);font-size:12px;outline:none;margin-bottom:8px;">
+      </select>
+      <div class="slabel">Mode</div>
+      <div class="btn-row" style="margin-bottom:10px;">
+        <button class="xbtn active" id="mode-explainer"   onclick="setMode('explainer',this)">Explainer</button>
+        <button class="xbtn"        id="mode-critic"      onclick="setMode('critic',this)">Critic</button>
+        <button class="xbtn"        id="mode-advocate"    onclick="setMode('advocate',this)">Devil's Advocate</button>
+        <button class="xbtn"        id="mode-stakeholder" onclick="setMode('stakeholders',this)">Stakeholders</button>
+        <button class="xbtn"        id="mode-policy"      onclick="setMode('policy',this)">Policy</button>
+      </div>
+      <div id="mode-desc" style="font-size:10px;color:var(--text3);line-height:1.5;margin-bottom:10px;padding:6px 8px;background:var(--bg3);border-radius:var(--r);"></div>
+      <div class="slabel">Prompts</div>
+      <div id="llm-prompts"></div>
+      <div class="divider"></div>
+      <div style="font-size:11px;color:var(--text2);"><span class="sdot swait" id="sdot"></span><span id="stext">Demo mode</span></div>
+      <div style="font-size:10px;color:var(--text3);margin-top:5px;">Live via <code style="color:var(--accent)">python -m http.server 8080</code></div>
+    </div>
+    <div class="llm-right">
+      <div class="chat-area" id="chat-area">
+        <div class="cmsg assistant">
+          <div class="mav">UA</div>
+          <div class="mbub">Hello. I am Machiavelli Layer 5 &mdash; the reasoning support layer.<br><br>I explain portfolio rankings, retrieve policy context, critique assumptions, and communicate results for governance. I use deterministic outputs from the L3 engine (BCA BEBR 2024 baselines, downside proxies, regret, lock-in, and feasibility). No Monte Carlo or bootstrap confidence interval is estimated.<br><br>AI explains and retrieves; Layer 3 evaluates. I do not compute the formal ranking or make decisions.<br><br>Select a decision context and ask me anything.</div>
+        </div>
+      </div>
+      <div class="chat-inp-wrap">
+        <textarea class="chat-inp" id="chat-inp" rows="2" placeholder="Ask about portfolios, findings, BCA benchmarks, assumptions, governance..."></textarea>
+        <button class="send-btn" id="send-btn" onclick="sendMsg()">Send</button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="./assets/data/map-data.js"></script>
+<script src="./assets/data/subzone-summary-data.js"></script>
+<script src="./assets/data/external-layer-data.js"></script>
+<script src="./assets/explainability/parameter-registry.js"></script>
+<script src="./assets/explainability/trace-collector.js"></script>
+<script src="./assets/explainability/execution-compare.js"></script>
+<script src="./assets/explainability/revision-analysis.js"></script>
+<script src="./assets/explainability/counterfactual-analysis.js"></script>
+<script src="./assets/explainability/admissible-ranges.js"></script>
+<script src="./assets/explainability/transition-analysis.js"></script>
+<script src="./assets/explainability/pairwise-decomposition.js"></script>
+<script src="./assets/explainability/evidence-criticality.js"></script>
+<script src="./assets/explainability/decision-impact.js"></script>
+<script src="./assets/explainability/decision-compiler.js"></script>
+<script src="./assets/explainability/ai-mode-compiler.js"></script>
+<script src="./revision/alternative-manifest.js"></script>
+<script src="./revision/revision-engine.js"></script>
+<script src="./assets/explainability/execution-projections.js"></script>
+<script src="./assets/explainability/research-exports.js"></script>
+<script src="./assets/app.js"></script>
+<script src="./assets/semantic-layer.js"></script>
+</body>
+</html>

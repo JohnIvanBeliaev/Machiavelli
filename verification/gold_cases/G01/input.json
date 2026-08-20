@@ -1,0 +1,12 @@
+{
+  "operation": "basic_weighted_score",
+  "values": [
+    20,
+    10
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "scale": 4
+}

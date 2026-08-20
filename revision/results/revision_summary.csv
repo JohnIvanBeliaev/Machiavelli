@@ -1,0 +1,5 @@
+case_id,state_from,state_to,original_alternative,new_fixed_bundle_winner,engine_version,candidate_id,execution_id,outcome,acceptance_rule,minimum_distance
+"RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE","Climate-first/baseline","Balanced/baseline","Deep green","Balanced","machiavelli-v26-modular","deep_green__R07","mx-mt0av07k-3","REVISION_SET_FOUND","PREFERRED_RECOVERY","1"
+"RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE","Climate-first/baseline","Balanced/baseline","Deep green","Balanced","machiavelli-v26-modular","deep_green__R10","mx-mt0av07y-3","REVISION_SET_FOUND","PREFERRED_RECOVERY","1"
+"RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE","Climate-first/baseline","Balanced/baseline","Deep green","Balanced","machiavelli-v26-modular","deep_green__R11","mx-mt0av083-3","REVISION_SET_FOUND","PREFERRED_RECOVERY","1"
+"RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE","Climate-first/baseline","Balanced/baseline","Deep green","Balanced","machiavelli-v26-modular","deep_green__R13","mx-mt0av08c-3","REVISION_SET_FOUND","PREFERRED_RECOVERY","1"

@@ -1,0 +1,6 @@
+{
+  "operation": "downside_floor",
+  "mean": 4,
+  "uncertainty": 10,
+  "lock": 0
+}

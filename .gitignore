@@ -1,0 +1,25 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Large source extracts and local backups
+assets/data/landuse-data.full-masterplan.js
+assets/data/*.before-*.js
+index.before-*.html
+
+# Generated diagnostics and raw hosted-model responses
+verification/reports/latest_comparison.json
+evaluation/*.png
+evaluation/results/**/runs*.ndjson
+

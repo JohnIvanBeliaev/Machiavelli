@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "machiavelli.agent-action.v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "action_id", "action_type", "case_id", "arguments", "evidence_scope", "authority_class"],
+  "properties": {
+    "schema_version": {"const": "agent-action.v0.1"},
+    "action_id": {"type": "string", "minLength": 1},
+    "action_type": {"type": "string"},
+    "case_id": {"type": "string", "minLength": 1},
+    "execution_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "arguments": {"type": "object"},
+    "evidence_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evidence_ids", "allow_external_retrieval"],
+      "properties": {
+        "evidence_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "allow_external_retrieval": {"type": "boolean"}
+      }
+    },
+    "authority_class": {"const": "AGENT_PROPOSAL_AUTHORITY"},
+    "requires_human_confirmation": {"type": "boolean"}
+  }
+}

@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('fs'),os=require('os'),path=require('path'),assert=require('assert');
+const {ExecutionStore,sha256}=require('../execution-store');
+const {verifyExecution}=require('../verify-execution');
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'machiavelli-store-')),store=new ExecutionStore(dir);
+const input_snapshot={x:1},parameter_snapshot={w:2};
+const record={execution_id:'exec:test',case_id:'case:test',engine_hash:'engine',configuration_hash:sha256({input_snapshot,parameter_snapshot}),input_snapshot,parameter_snapshot,nodes:[],edges:[],outputs:{rank:1},verification_status:{trace:'PASS',oracle:'PASS'}};
+store.put(record);assert.throws(()=>store.put(record),/exist/i);assert(verifyExecution(store,'exec:test',{case_id:'case:test',engine_hash:'engine'}).valid);
+const file=store.file('exec:test'),tampered=JSON.parse(fs.readFileSync(file));tampered.outputs.rank=2;fs.writeFileSync(file,JSON.stringify(tampered));assert(!verifyExecution(store,'exec:test').valid);
+tampered.record_hash=sha256(Object.fromEntries(Object.entries(tampered).filter(([k])=>k!=='record_hash')));tampered.configuration_hash='fake';fs.writeFileSync(file,JSON.stringify(tampered));assert(!verifyExecution(store,'exec:test').valid);
+console.log('execution store tests: PASS');

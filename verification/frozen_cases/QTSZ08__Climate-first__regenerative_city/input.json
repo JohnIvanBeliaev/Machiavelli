@@ -1,0 +1,1455 @@
+{
+  "case_id": "QTSZ08__Climate-first__regenerative_city",
+  "subzone_id": "QTSZ08",
+  "scenario_id": "regenerative_city",
+  "priority_profile_id": "Climate-first",
+  "alternatives": {
+    "Climate package": [
+      "Shading + trees",
+      "Cool roof",
+      "Green corridors"
+    ],
+    "Energy package": [
+      "HVAC upgrade",
+      "Smart controls",
+      "Envelope retrofit"
+    ],
+    "Deep green": [
+      "Shading + trees",
+      "Green corridors",
+      "Cool roof",
+      "District cooling"
+    ],
+    "Balanced": [
+      "Smart controls",
+      "Shading + trees",
+      "HVAC upgrade",
+      "Mixed-use zoning"
+    ],
+    "Quick wins": [
+      "Smart controls",
+      "Cool roof"
+    ],
+    "Transformative": [
+      "District cooling",
+      "HVAC upgrade",
+      "Green corridors",
+      "Envelope retrofit"
+    ]
+  },
+  "criterion_values": {
+    "eui": 73.7,
+    "carbon": 36,
+    "heat": 28.4,
+    "green": 8.6,
+    "access": 0.812,
+    "density": 0,
+    "equity": 0.602,
+    "economy": 0.336
+  },
+  "declared_parameters": {
+    "priority_weights": {
+      "eui": 5,
+      "carbon": 10,
+      "heat": 30,
+      "green": 25,
+      "access": 5,
+      "density": 5,
+      "equity": 10,
+      "economy": 10
+    },
+    "scenario": {
+      "label": "Regenerative City",
+      "source_short": "CLC-Ramboll Urban Lab 2024",
+      "note": "CLC-Ramboll regenerative city frame: nature-positive, low-carbon, resilient, and more reversible by design than infrastructure-heavy lock-in pathways.",
+      "weight_override": {
+        "green": 22,
+        "carbon": 18,
+        "heat": 15,
+        "equity": 15,
+        "access": 12,
+        "eui": 8,
+        "density": 6,
+        "economy": 4
+      },
+      "kpi_boost": {
+        "green": 1.18,
+        "carbon": 1.12,
+        "heat": 1.08,
+        "equity": 1.1,
+        "access": 1.04,
+        "eui": 0.96,
+        "density": 0.9,
+        "economy": 0.9
+      },
+      "green_gap_bonus": 0.12,
+      "lock_penalty_multiplier": 1.35
+    },
+    "interventions": {
+      "HVAC upgrade": {
+        "eui_pct": [
+          -25,
+          -17.5,
+          -12
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": true,
+        "source": "BCA Republic Plaza 17.5%; range 12–25%"
+      },
+      "Smart controls": {
+        "eui_pct": [
+          -25,
+          -20,
+          -12
+        ],
+        "heat_delta": [
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "Mughal 2020 thermostat shift"
+      },
+      "Shading + trees": {
+        "eui_pct": [
+          -8,
+          -5,
+          -2
+        ],
+        "heat_delta": [
+          -2.8,
+          -2.2,
+          -1.5
+        ],
+        "green_delta": [
+          4,
+          3,
+          1.5
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "CFD SG: -2.2°C measured, NParks"
+      },
+      "Cool roof": {
+        "eui_pct": [
+          -5,
+          -3,
+          -1
+        ],
+        "heat_delta": [
+          -2.5,
+          -1.3,
+          -0.8
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "Mughal 2020: -1.3°C air temp"
+      },
+      "District cooling": {
+        "eui_pct": [
+          -40,
+          -30,
+          -20
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "vhigh",
+        "lock": true,
+        "source": "BCA: up to 40% savings"
+      },
+      "Green corridors": {
+        "eui_pct": [
+          -4,
+          -2,
+          -0.5
+        ],
+        "heat_delta": [
+          -2.2,
+          -1.8,
+          -1
+        ],
+        "green_delta": [
+          3,
+          2,
+          1
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "SMU 2024: park cool island 300m"
+      },
+      "Envelope retrofit": {
+        "eui_pct": [
+          -20,
+          -15,
+          -8
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": false,
+        "source": "BCA: double-glazing + insulation"
+      },
+      "Mixed-use zoning": {
+        "eui_pct": [
+          0,
+          0,
+          0
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "URA density/access",
+        "access_bonus": 0.15,
+        "equity_bonus": 0.12
+      }
+    },
+    "city_stats": {
+      "n": 988,
+      "median": 173.9,
+      "mean": 221.5,
+      "p10": 69.7,
+      "p25": 111.6,
+      "p75": 262.9,
+      "p90": 436.8,
+      "p95": 546.4
+    },
+    "density_to_heat_coefficient": 0.25
+  },
+  "context": {
+    "eui_n": 270,
+    "summary": {
+      "code": "QTSZ08",
+      "subzone": "ONE NORTH",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 2003448,
+      "building_count": 270,
+      "median_eui": 73.7,
+      "median_carbon": 36,
+      "median_gpr": 0,
+      "total_gfa": 3838256,
+      "dominant_typology": "Mixed Development",
+      "dominant_zoning": "ROAD",
+      "typology_counts": {
+        "Mixed Development": 102,
+        "Office": 46,
+        "Residential": 44,
+        "Commercial": 17,
+        "Industrial": 16,
+        "Construction": 16
+      },
+      "zoning_counts": {
+        "ROAD": 54,
+        "BUSINESS PARK": 52,
+        "BUSINESS PARK - WHITE": 51,
+        "WHITE": 41,
+        "RESIDENTIAL": 24,
+        "EDUCATIONAL INSTITUTION": 22
+      },
+      "district_counts": {
+        "One North": 257,
+        "City-wide": 11,
+        "Science Park": 2
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 80,
+      "green_mark_bca_matched_count": 31,
+      "green_mark_bca_share": 0.115,
+      "green_mark_per_100_bca": 29.6,
+      "green_mark_awards": {
+        "Gold": 35,
+        "Platinum": 27,
+        "GoldPlus": 15,
+        "Certified": 3
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 42,
+      "green_mark_high_award_share": 0.525,
+      "green_mark_readiness_score": 0.384,
+      "green_mark_sample_names": [
+        "Four Acres Singapore",
+        "The Star",
+        "Nucleos",
+        "Institute of Microelectronics (IME)",
+        "Autodesk Asia Pte Ltd",
+        "WILMAR HEADQUARTERS",
+        "Levi Strauss Asia Pacific Division Pte Ltd",
+        "Pharmaceutical Research Associates Singapore Pte Ltd"
+      ],
+      "tree_count": 6134,
+      "trees_per_ha": 30.62,
+      "trees_per_sqkm": 3061.7,
+      "tree_mean_height_m": 7.3,
+      "tree_median_height_m": 6,
+      "tree_median_age_yr": 4,
+      "large_tree_count": 497,
+      "xs_tree_count": 4587,
+      "large_tree_share": 0.081,
+      "xs_tree_share": 0.748,
+      "tall_tree_share": 0.16,
+      "tree_species_count": 152,
+      "dominant_tree_name": "Merawan Siput Jantan",
+      "dominant_tree_species": [
+        {
+          "species_id": "1666",
+          "count": 402,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1863",
+          "count": 396,
+          "name": "Syzygium myrtifolium",
+          "common_name": "Red Lip"
+        },
+        {
+          "species_id": "1627",
+          "count": 357,
+          "name": "Flacourtia inermis",
+          "common_name": "Batoko Plum"
+        },
+        {
+          "species_id": "29062",
+          "count": 273,
+          "name": "Pteleocarpa lamponga",
+          "common_name": "Tembusu Tikus"
+        },
+        {
+          "species_id": "1813",
+          "count": 201,
+          "name": "Samanea saman",
+          "common_name": "Monkey-pod"
+        }
+      ],
+      "tree_maturity_score": 0.369,
+      "tree_shade_proxy_score": 0.6,
+      "urban_type": "employment / mixed-use"
+    },
+    "spatial": {
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "subzone_code": "QTSZ08",
+      "subzone": "ONE NORTH",
+      "dominant_zoning": "ROAD",
+      "dominant_typology": "Mixed Development",
+      "hdb_building_count": 0,
+      "total_gfa": 3838256,
+      "access": 0.8115,
+      "green": 8.6,
+      "dist_mrt_median": 395.5,
+      "health_score_mean": 0.68,
+      "household_electricity_kwh_month": 362.9,
+      "residential_energy_exposure_score": 0,
+      "tree_count": 6134,
+      "trees_per_ha": 30.62,
+      "tree_maturity_score": 0.369,
+      "tree_shade_proxy_score": 0.6,
+      "dominant_tree_name": "Merawan Siput Jantan",
+      "green_mark_count": 80,
+      "green_mark_bca_share": 0.115,
+      "green_mark_high_award_share": 0.525,
+      "green_mark_readiness_score": 0.384,
+      "external": {
+        "lst_mean_c": null,
+        "lst_p90_c": null,
+        "ndvi_mean": 0,
+        "hdb_old_stock_share": 0,
+        "hdb_mean_max_floor": null,
+        "resale_market_pressure": 0,
+        "resale_psm_recent": null,
+        "bca_disclosure_buildings": 0,
+        "bca_disclosure_coverage_share": 0,
+        "bca_aircon_share_mean": 0,
+        "bca_occupancy_mean": 0,
+        "bca_chiller_age_norm": 0,
+        "bca_watercooled_share": 0,
+        "bca_led_share": 0,
+        "bca_solar_pv_share": 0,
+        "bca_disclosure_gfa_sum": 0
+      },
+      "heat_components": {
+        "built_form": 0.213,
+        "anthropogenic": 0.219,
+        "mitigation": 0.364,
+        "vulnerability": 0.032,
+        "open_cooling": 0.422,
+        "lst_anchor": 0,
+        "risk": 0.044
+      },
+      "explainability": {
+        "green_before_tree_blend": 0,
+        "tree_green": 19.014,
+        "green_tree_blend_raw": 8.5563,
+        "green_after_tree_blend": 8.6,
+        "green_ndvi_blend_raw": 6.191999999999999,
+        "green_final": 8.6,
+        "heat_risk_base": 0.04371627478608903,
+        "heat_risk_final": 0.04371627478608903,
+        "heat_final": 28.4,
+        "fallbacks": {
+          "eui": {
+            "used": false,
+            "value": 73.7
+          },
+          "access": {
+            "used": false,
+            "value": 0.8115
+          },
+          "green": {
+            "used": false,
+            "value": 8.6
+          },
+          "health": {
+            "used": true,
+            "value": 0.68
+          }
+        }
+      }
+    }
+  },
+  "raw_observations": {
+    "summary": {
+      "code": "QTSZ08",
+      "subzone": "ONE NORTH",
+      "planning_area": "QUEENSTOWN",
+      "region": "CENTRAL REGION",
+      "area_sqm": 2003448,
+      "building_count": 270,
+      "median_eui": 73.7,
+      "median_carbon": 36,
+      "median_gpr": 0,
+      "total_gfa": 3838256,
+      "dominant_typology": "Mixed Development",
+      "dominant_zoning": "ROAD",
+      "typology_counts": {
+        "Mixed Development": 102,
+        "Office": 46,
+        "Residential": 44,
+        "Commercial": 17,
+        "Industrial": 16,
+        "Construction": 16
+      },
+      "zoning_counts": {
+        "ROAD": 54,
+        "BUSINESS PARK": 52,
+        "BUSINESS PARK - WHITE": 51,
+        "WHITE": 41,
+        "RESIDENTIAL": 24,
+        "EDUCATIONAL INSTITUTION": 22
+      },
+      "district_counts": {
+        "One North": 257,
+        "City-wide": 11,
+        "Science Park": 2
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 362.9,
+      "ses_public_housing_kwh_month": 303.1,
+      "ses_all_dwellings_kwh_month": 362.9,
+      "ses_town_gas_kwh_month": 55.8,
+      "ses_residential_carbon_kg_year_proxy": 1750.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 80,
+      "green_mark_bca_matched_count": 31,
+      "green_mark_bca_share": 0.115,
+      "green_mark_per_100_bca": 29.6,
+      "green_mark_awards": {
+        "Gold": 35,
+        "Platinum": 27,
+        "GoldPlus": 15,
+        "Certified": 3
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 42,
+      "green_mark_high_award_share": 0.525,
+      "green_mark_readiness_score": 0.384,
+      "green_mark_sample_names": [
+        "Four Acres Singapore",
+        "The Star",
+        "Nucleos",
+        "Institute of Microelectronics (IME)",
+        "Autodesk Asia Pte Ltd",
+        "WILMAR HEADQUARTERS",
+        "Levi Strauss Asia Pacific Division Pte Ltd",
+        "Pharmaceutical Research Associates Singapore Pte Ltd"
+      ],
+      "tree_count": 6134,
+      "trees_per_ha": 30.62,
+      "trees_per_sqkm": 3061.7,
+      "tree_mean_height_m": 7.3,
+      "tree_median_height_m": 6,
+      "tree_median_age_yr": 4,
+      "large_tree_count": 497,
+      "xs_tree_count": 4587,
+      "large_tree_share": 0.081,
+      "xs_tree_share": 0.748,
+      "tall_tree_share": 0.16,
+      "tree_species_count": 152,
+      "dominant_tree_name": "Merawan Siput Jantan",
+      "dominant_tree_species": [
+        {
+          "species_id": "1666",
+          "count": 402,
+          "name": "Hopea odorata",
+          "common_name": "Merawan Siput Jantan"
+        },
+        {
+          "species_id": "1863",
+          "count": 396,
+          "name": "Syzygium myrtifolium",
+          "common_name": "Red Lip"
+        },
+        {
+          "species_id": "1627",
+          "count": 357,
+          "name": "Flacourtia inermis",
+          "common_name": "Batoko Plum"
+        },
+        {
+          "species_id": "29062",
+          "count": 273,
+          "name": "Pteleocarpa lamponga",
+          "common_name": "Tembusu Tikus"
+        },
+        {
+          "species_id": "1813",
+          "count": 201,
+          "name": "Samanea saman",
+          "common_name": "Monkey-pod"
+        }
+      ],
+      "tree_maturity_score": 0.369,
+      "tree_shade_proxy_score": 0.6,
+      "urban_type": "employment / mixed-use"
+    },
+    "buildings": [
+      {
+        "eui": 128.3,
+        "access_score": 1,
+        "green_score": 0.0035
+      },
+      {
+        "eui": 186.9,
+        "access_score": 1,
+        "green_score": 0
+      },
+      {
+        "eui": 294.6,
+        "access_score": 0.422,
+        "green_score": 0
+      },
+      {
+        "eui": 159.1,
+        "access_score": 0.888,
+        "green_score": 0.0217
+      },
+      {
+        "eui": 243.2,
+        "access_score": 0.74,
+        "green_score": 0.0011
+      },
+      {
+        "eui": 205.8,
+        "access_score": 0.783,
+        "green_score": 0.0116
+      },
+      {
+        "eui": 465.1,
+        "access_score": 1,
+        "green_score": 0.0151
+      },
+      {
+        "eui": 353,
+        "access_score": 0.68,
+        "green_score": 0.0042
+      },
+      {
+        "eui": 165,
+        "access_score": 1,
+        "green_score": 0.0058
+      },
+      {
+        "eui": 259.2,
+        "access_score": 1,
+        "green_score": 0.0068
+      },
+      {
+        "eui": 414.5,
+        "access_score": 0.764,
+        "green_score": 0.004
+      },
+      {
+        "eui": 899.1,
+        "access_score": 0.803,
+        "green_score": 0.0086
+      },
+      {
+        "eui": 1214.5,
+        "access_score": 1,
+        "green_score": 0.012
+      },
+      {
+        "eui": 108.2,
+        "access_score": 1,
+        "green_score": 0.0092
+      },
+      {
+        "eui": 74.1,
+        "access_score": 0.881,
+        "green_score": 0.0034
+      },
+      {
+        "eui": 124.4,
+        "access_score": 0.772,
+        "green_score": 0
+      },
+      {
+        "eui": 132.1,
+        "access_score": 0.772,
+        "green_score": 0
+      },
+      {
+        "eui": 213.4
+      },
+      {
+        "eui": 213.2
+      },
+      {
+        "eui": 81.4
+      },
+      {
+        "eui": 233.5
+      },
+      {
+        "eui": 77.4
+      },
+      {
+        "eui": 211
+      },
+      {
+        "eui": 206
+      },
+      {
+        "eui": 212.8
+      },
+      {
+        "eui": 213.9
+      },
+      {
+        "eui": 185.5
+      },
+      {
+        "eui": 67.8
+      },
+      {
+        "eui": 79.4
+      },
+      {
+        "eui": 207.9
+      },
+      {
+        "eui": 77.9
+      },
+      {
+        "eui": 79.3
+      },
+      {
+        "eui": 71.3
+      },
+      {
+        "eui": 70.1
+      },
+      {
+        "eui": 73.4
+      },
+      {
+        "eui": 69.3
+      },
+      {
+        "eui": 78.5
+      },
+      {
+        "eui": 69.3
+      },
+      {
+        "eui": 211.9
+      },
+      {
+        "eui": 213.1
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 131.6
+      },
+      {
+        "eui": 75.2
+      },
+      {
+        "eui": 79.2
+      },
+      {
+        "eui": 138.6
+      },
+      {
+        "eui": 130.8
+      },
+      {
+        "eui": 86.1
+      },
+      {
+        "eui": 72.3
+      },
+      {
+        "eui": 75.6
+      },
+      {
+        "eui": 132.3
+      },
+      {
+        "eui": 131.7
+      },
+      {
+        "eui": 132
+      },
+      {
+        "eui": 130.7
+      },
+      {
+        "eui": 131
+      },
+      {
+        "eui": 131.5
+      },
+      {
+        "eui": 133.7
+      },
+      {
+        "eui": 82.2
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 70.1
+      },
+      {
+        "eui": 59.7
+      },
+      {
+        "eui": 89.7
+      },
+      {
+        "eui": 163.8
+      },
+      {
+        "eui": 65.8
+      },
+      {
+        "eui": 92.3
+      },
+      {
+        "eui": 69.4
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 68.2
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 75
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 70.1
+      },
+      {
+        "eui": 72.7
+      },
+      {
+        "eui": 179.4
+      },
+      {
+        "eui": 71.9
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 72
+      },
+      {
+        "eui": 114.3
+      },
+      {
+        "eui": 76.5
+      },
+      {
+        "eui": 120.9
+      },
+      {
+        "eui": 79
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 71
+      },
+      {
+        "eui": 70.6
+      },
+      {
+        "eui": 76.3
+      },
+      {
+        "eui": 195.9
+      },
+      {
+        "eui": 67.4
+      },
+      {
+        "eui": 77
+      },
+      {
+        "eui": 132.5
+      },
+      {
+        "eui": 112.4
+      },
+      {
+        "eui": 122.6
+      },
+      {
+        "eui": 124.7
+      },
+      {
+        "eui": 125.1
+      },
+      {
+        "eui": 130.8
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 73.5
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 72.1
+      },
+      {
+        "eui": 74.1
+      },
+      {
+        "eui": 73.6
+      },
+      {
+        "eui": 67.2
+      },
+      {
+        "eui": 70.4
+      },
+      {
+        "eui": 70.6
+      },
+      {
+        "eui": 73.1
+      },
+      {
+        "eui": 72.9
+      },
+      {
+        "eui": 71.6
+      },
+      {
+        "eui": 73.3
+      },
+      {
+        "eui": 73.1
+      },
+      {
+        "eui": 72.7
+      },
+      {
+        "eui": 73.9
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 73.5
+      },
+      {
+        "eui": 76.7
+      },
+      {
+        "eui": 70
+      },
+      {
+        "eui": 78.4
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 120
+      },
+      {
+        "eui": 189.3
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 67.3
+      },
+      {
+        "eui": 115.8
+      },
+      {
+        "eui": 72.4
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 73.3
+      },
+      {
+        "eui": 72.8
+      },
+      {
+        "eui": 72.7
+      },
+      {
+        "eui": 71.6
+      },
+      {
+        "eui": 73
+      },
+      {
+        "eui": 73.6
+      },
+      {
+        "eui": 73.3
+      },
+      {
+        "eui": 73.9
+      },
+      {
+        "eui": 73.5
+      },
+      {
+        "eui": 72.7
+      },
+      {
+        "eui": 143.2
+      },
+      {
+        "eui": 202.5
+      },
+      {
+        "eui": 186.5
+      },
+      {
+        "eui": 124.5
+      },
+      {
+        "eui": 124.6
+      },
+      {
+        "eui": 125.7
+      },
+      {
+        "eui": 123.8
+      },
+      {
+        "eui": 125.6
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 74.8
+      },
+      {
+        "eui": 71.8
+      },
+      {
+        "eui": 71.8
+      },
+      {
+        "eui": 71.9
+      },
+      {
+        "eui": 163.8
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 73.4
+      },
+      {
+        "eui": 71
+      },
+      {
+        "eui": 71.7
+      },
+      {
+        "eui": 70.4
+      },
+      {
+        "eui": 71
+      },
+      {
+        "eui": 71.7
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 74.1
+      },
+      {
+        "eui": 71.1
+      },
+      {
+        "eui": 70.8
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 69.4
+      },
+      {
+        "eui": 71.8
+      },
+      {
+        "eui": 71.8
+      },
+      {
+        "eui": 70.1
+      },
+      {
+        "eui": 70.6
+      },
+      {
+        "eui": 71.6
+      },
+      {
+        "eui": 72.8
+      },
+      {
+        "eui": 69.5
+      },
+      {
+        "eui": 76.1
+      },
+      {
+        "eui": 67.2
+      },
+      {
+        "eui": 73.1
+      },
+      {
+        "eui": 74.3
+      },
+      {
+        "eui": 71.3
+      },
+      {
+        "eui": 69.5
+      },
+      {
+        "eui": 77.5
+      },
+      {
+        "eui": 69.2
+      },
+      {
+        "eui": 69
+      },
+      {
+        "eui": 201
+      },
+      {
+        "eui": 201.1
+      },
+      {
+        "eui": 201
+      },
+      {
+        "eui": 68.5
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 73.1
+      },
+      {
+        "eui": 118
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 71.6
+      },
+      {
+        "eui": 68.7
+      },
+      {
+        "eui": 120.4
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 82.7
+      },
+      {
+        "eui": 75.7
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 68.7
+      },
+      {
+        "eui": 68.1
+      },
+      {
+        "eui": 112.6
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 71.2
+      },
+      {
+        "eui": 69.9
+      },
+      {
+        "eui": 71.9
+      },
+      {
+        "eui": 72.7
+      },
+      {
+        "eui": 74.7
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 76.4
+      },
+      {
+        "eui": 73.9
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 74.7
+      },
+      {
+        "eui": 75.5
+      },
+      {
+        "eui": 73.7
+      },
+      {
+        "eui": 186
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 68.3
+      },
+      {
+        "eui": 69.6
+      },
+      {
+        "eui": 74.8
+      },
+      {
+        "eui": 72.5
+      },
+      {
+        "eui": 77.7
+      },
+      {
+        "eui": 74.1
+      },
+      {
+        "eui": 71.9
+      },
+      {
+        "eui": 73.2
+      },
+      {
+        "eui": 74.6
+      },
+      {
+        "eui": 74.1
+      },
+      {
+        "eui": 73.9
+      },
+      {
+        "eui": 73.7
+      },
+      {
+        "eui": 70.5
+      },
+      {
+        "eui": 69.4
+      },
+      {
+        "eui": 75.7
+      },
+      {
+        "eui": 72.6
+      },
+      {
+        "eui": 65.6
+      },
+      {
+        "eui": 76.2
+      },
+      {
+        "eui": 112.9
+      },
+      {
+        "eui": 70
+      },
+      {
+        "eui": 30.4
+      },
+      {
+        "eui": 75.6
+      },
+      {
+        "eui": 71.4
+      },
+      {
+        "eui": 48
+      },
+      {
+        "eui": 66.9
+      },
+      {
+        "eui": 66
+      },
+      {
+        "eui": 78
+      },
+      {
+        "eui": 63
+      },
+      {
+        "eui": 103
+      },
+      {
+        "eui": 0
+      },
+      {
+        "eui": 67.9
+      },
+      {
+        "eui": 68
+      },
+      {
+        "eui": 67.2
+      },
+      {
+        "eui": 45.9
+      },
+      {
+        "eui": 52.3
+      },
+      {
+        "eui": 53
+      },
+      {
+        "eui": 52.6
+      },
+      {
+        "eui": 70.2
+      },
+      {
+        "eui": 70.8
+      },
+      {
+        "eui": 48.9
+      },
+      {
+        "eui": 116
+      },
+      {
+        "eui": 71.5
+      },
+      {
+        "eui": 48.6
+      },
+      {
+        "eui": 119.9
+      },
+      {
+        "eui": 120.3
+      },
+      {
+        "eui": 67.7
+      },
+      {
+        "eui": 113.5
+      },
+      {
+        "eui": 104.9,
+        "access_score": 0.799,
+        "green_score": 0
+      },
+      {
+        "eui": 503.4,
+        "access_score": 0.882,
+        "green_score": 0
+      },
+      {
+        "eui": 290.5,
+        "access_score": 0.896,
+        "green_score": 0
+      },
+      {
+        "eui": 182.5,
+        "access_score": 0.773,
+        "green_score": 0
+      },
+      {
+        "eui": 160.8,
+        "access_score": 0.761,
+        "green_score": 0
+      },
+      {
+        "eui": 105.1,
+        "access_score": 0.816,
+        "green_score": 0
+      },
+      {
+        "eui": 135.8,
+        "access_score": 0.807,
+        "green_score": 0
+      }
+    ],
+    "external": {}
+  },
+  "constraints": {
+    "budget": false
+  },
+  "metadata": {
+    "engine_version": "machiavelli-v26-modular",
+    "source_hash": "07c32ae5b857cc52ade743d7d199bad1dece315fd1f35fdc39894d6796e53310",
+    "input_boundary": "raw-observation/dynamic-decision"
+  }
+}

@@ -1,0 +1,792 @@
+{
+  "case_id": "DTSZ05__Balanced__resilient_stress",
+  "subzone_id": "DTSZ05",
+  "scenario_id": "resilient_stress",
+  "priority_profile_id": "Balanced",
+  "alternatives": {
+    "Climate package": [
+      "Shading + trees",
+      "Cool roof",
+      "Green corridors"
+    ],
+    "Energy package": [
+      "HVAC upgrade",
+      "Smart controls",
+      "Envelope retrofit"
+    ],
+    "Deep green": [
+      "Shading + trees",
+      "Green corridors",
+      "Cool roof",
+      "District cooling"
+    ],
+    "Balanced": [
+      "Smart controls",
+      "Shading + trees",
+      "HVAC upgrade",
+      "Mixed-use zoning"
+    ],
+    "Quick wins": [
+      "Smart controls",
+      "Cool roof"
+    ],
+    "Transformative": [
+      "District cooling",
+      "HVAC upgrade",
+      "Green corridors",
+      "Envelope retrofit"
+    ]
+  },
+  "criterion_values": {
+    "eui": 175.5,
+    "carbon": 70.5,
+    "heat": 30,
+    "green": 11,
+    "access": 0.967,
+    "density": 0.82,
+    "equity": 0.666,
+    "economy": 0.76
+  },
+  "declared_parameters": {
+    "priority_weights": {
+      "eui": 12.5,
+      "carbon": 12.5,
+      "heat": 12.5,
+      "green": 12.5,
+      "access": 12.5,
+      "density": 12.5,
+      "equity": 12.5,
+      "economy": 12.5
+    },
+    "scenario": {
+      "label": "Resilient Stress Test",
+      "source_short": "SG Green Plan Resilient Future",
+      "note": "Heat and resilience stress frame informed by Resilient Future: higher thermal stress, stronger weight on cooling, equity, and reversibility under uncertainty.",
+      "weight_override": {
+        "heat": 25,
+        "green": 20,
+        "equity": 18,
+        "carbon": 12,
+        "access": 10,
+        "eui": 8,
+        "density": 4,
+        "economy": 3
+      },
+      "kpi_boost": {
+        "heat": 1.28,
+        "green": 1.14,
+        "equity": 1.18,
+        "carbon": 1.04,
+        "access": 1.05,
+        "eui": 1.06,
+        "density": 0.82,
+        "economy": 0.82
+      },
+      "heat_add": 1.4,
+      "score_multiplier": 0.94,
+      "uncertainty_add": 1.4,
+      "lock_penalty_multiplier": 1.45
+    },
+    "interventions": {
+      "HVAC upgrade": {
+        "eui_pct": [
+          -25,
+          -17.5,
+          -12
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": true,
+        "source": "BCA Republic Plaza 17.5%; range 12–25%"
+      },
+      "Smart controls": {
+        "eui_pct": [
+          -25,
+          -20,
+          -12
+        ],
+        "heat_delta": [
+          -0.5,
+          -0.3,
+          -0.1
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "Mughal 2020 thermostat shift"
+      },
+      "Shading + trees": {
+        "eui_pct": [
+          -8,
+          -5,
+          -2
+        ],
+        "heat_delta": [
+          -2.8,
+          -2.2,
+          -1.5
+        ],
+        "green_delta": [
+          4,
+          3,
+          1.5
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "CFD SG: -2.2°C measured, NParks"
+      },
+      "Cool roof": {
+        "eui_pct": [
+          -5,
+          -3,
+          -1
+        ],
+        "heat_delta": [
+          -2.5,
+          -1.3,
+          -0.8
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "Mughal 2020: -1.3°C air temp"
+      },
+      "District cooling": {
+        "eui_pct": [
+          -40,
+          -30,
+          -20
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "vhigh",
+        "lock": true,
+        "source": "BCA: up to 40% savings"
+      },
+      "Green corridors": {
+        "eui_pct": [
+          -4,
+          -2,
+          -0.5
+        ],
+        "heat_delta": [
+          -2.2,
+          -1.8,
+          -1
+        ],
+        "green_delta": [
+          3,
+          2,
+          1
+        ],
+        "capex": "med",
+        "lock": false,
+        "source": "SMU 2024: park cool island 300m"
+      },
+      "Envelope retrofit": {
+        "eui_pct": [
+          -20,
+          -15,
+          -8
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "high",
+        "lock": false,
+        "source": "BCA: double-glazing + insulation"
+      },
+      "Mixed-use zoning": {
+        "eui_pct": [
+          0,
+          0,
+          0
+        ],
+        "heat_delta": [
+          0,
+          0,
+          0
+        ],
+        "green_delta": [
+          0,
+          0,
+          0
+        ],
+        "capex": "low",
+        "lock": false,
+        "source": "URA density/access",
+        "access_bonus": 0.15,
+        "equity_bonus": 0.12
+      }
+    },
+    "city_stats": {
+      "n": 988,
+      "median": 173.9,
+      "mean": 221.5,
+      "p10": 69.7,
+      "p25": 111.6,
+      "p75": 262.9,
+      "p90": 436.8,
+      "p95": 546.4
+    },
+    "density_to_heat_coefficient": 0.25
+  },
+  "context": {
+    "eui_n": 41,
+    "summary": {
+      "code": "DTSZ05",
+      "subzone": "RAFFLES PLACE",
+      "planning_area": "DOWNTOWN CORE",
+      "region": "CENTRAL REGION",
+      "area_sqm": 188767,
+      "building_count": 41,
+      "median_eui": 175.5,
+      "median_carbon": 70.5,
+      "median_gpr": 14,
+      "total_gfa": 1330306,
+      "dominant_typology": "Office",
+      "dominant_zoning": "COMMERCIAL",
+      "typology_counts": {
+        "Office": 32,
+        "Mixed Development": 7,
+        "Hotel": 1,
+        "Retail": 1
+      },
+      "zoning_counts": {
+        "COMMERCIAL": 30,
+        "ROAD": 9,
+        "WHITE": 1,
+        "PARK": 1
+      },
+      "district_counts": {
+        "City-wide": 41
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 488.1,
+      "ses_public_housing_kwh_month": 338.7,
+      "ses_all_dwellings_kwh_month": 488.1,
+      "ses_town_gas_kwh_month": 48.3,
+      "ses_residential_carbon_kg_year_proxy": 2354.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 108,
+      "green_mark_bca_matched_count": 25,
+      "green_mark_bca_share": 0.61,
+      "green_mark_per_100_bca": 263.4,
+      "green_mark_awards": {
+        "Certified": 31,
+        "GoldPlus": 27,
+        "Gold": 26,
+        "Platinum": 24
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 51,
+      "green_mark_high_award_share": 0.472,
+      "green_mark_readiness_score": 1,
+      "green_mark_sample_names": [
+        "Maybank Tower",
+        "Straits Trading Building",
+        "Republic Plaza (2nd recertification)",
+        "BNP Paribas Singapore Branch",
+        "McDonald's Clifford Centre (CLIF)",
+        "55 Market Street",
+        "DBS Treasures Raffles Place Branch",
+        "Tenant Service Centre @ Six Battery Road"
+      ],
+      "tree_count": 334,
+      "trees_per_ha": 17.69,
+      "trees_per_sqkm": 1769.4,
+      "tree_mean_height_m": 9.7,
+      "tree_median_height_m": 9,
+      "tree_median_age_yr": 7,
+      "large_tree_count": 72,
+      "xs_tree_count": 125,
+      "large_tree_share": 0.216,
+      "xs_tree_share": 0.374,
+      "tall_tree_share": 0.368,
+      "tree_species_count": 31,
+      "dominant_tree_name": "Golden Myrtle",
+      "dominant_tree_species": [
+        {
+          "species_id": "1907",
+          "count": 37,
+          "name": "Xanthostemon chrysanthus",
+          "common_name": "Golden Myrtle"
+        },
+        {
+          "species_id": "1763",
+          "count": 36,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1406",
+          "count": 30,
+          "name": "Agathis borneensis",
+          "common_name": "Malayan Kauri"
+        },
+        {
+          "species_id": "1388",
+          "count": 26,
+          "name": "Roystonea oleracea",
+          "common_name": "Palmiste"
+        },
+        {
+          "species_id": "1848",
+          "count": 26,
+          "name": "Sterculia parviflora",
+          "common_name": "Kelumpang Burong"
+        }
+      ],
+      "tree_maturity_score": 0.887,
+      "tree_shade_proxy_score": 0.681,
+      "urban_type": "employment / mixed-use"
+    },
+    "spatial": {
+      "planning_area": "DOWNTOWN CORE",
+      "region": "CENTRAL REGION",
+      "subzone_code": "DTSZ05",
+      "subzone": "RAFFLES PLACE",
+      "dominant_zoning": "COMMERCIAL",
+      "dominant_typology": "Office",
+      "hdb_building_count": 0,
+      "total_gfa": 1330306,
+      "access": 0.967,
+      "green": 11,
+      "dist_mrt_median": 128,
+      "health_score_mean": 0.68,
+      "household_electricity_kwh_month": 488.1,
+      "residential_energy_exposure_score": 0,
+      "tree_count": 334,
+      "trees_per_ha": 17.69,
+      "tree_maturity_score": 0.887,
+      "tree_shade_proxy_score": 0.681,
+      "dominant_tree_name": "Golden Myrtle",
+      "green_mark_count": 108,
+      "green_mark_bca_share": 0.61,
+      "green_mark_high_award_share": 0.472,
+      "green_mark_readiness_score": 1,
+      "external": {
+        "lst_mean_c": null,
+        "lst_p90_c": null,
+        "ndvi_mean": 0,
+        "hdb_old_stock_share": 0,
+        "hdb_mean_max_floor": null,
+        "resale_market_pressure": 0,
+        "resale_psm_recent": null,
+        "bca_disclosure_buildings": 0,
+        "bca_disclosure_coverage_share": 0,
+        "bca_aircon_share_mean": 0,
+        "bca_occupancy_mean": 0,
+        "bca_chiller_age_norm": 0,
+        "bca_watercooled_share": 0,
+        "bca_led_share": 0,
+        "bca_solar_pv_share": 0,
+        "bca_disclosure_gfa_sum": 0
+      },
+      "heat_components": {
+        "built_form": 0.911,
+        "anthropogenic": 0.429,
+        "mitigation": 0.533,
+        "vulnerability": 0.126,
+        "open_cooling": 0.024,
+        "lst_anchor": 0,
+        "risk": 0.385
+      },
+      "explainability": {
+        "green_before_tree_blend": 0,
+        "tree_green": 24.39,
+        "green_tree_blend_raw": 10.9755,
+        "green_after_tree_blend": 11,
+        "green_ndvi_blend_raw": 7.92,
+        "green_final": 11,
+        "heat_risk_base": 0.38468135267623943,
+        "heat_risk_final": 0.38468135267623943,
+        "heat_final": 30,
+        "fallbacks": {
+          "eui": {
+            "used": false,
+            "value": 175.5
+          },
+          "access": {
+            "used": false,
+            "value": 0.967
+          },
+          "green": {
+            "used": false,
+            "value": 11
+          },
+          "health": {
+            "used": true,
+            "value": 0.68
+          }
+        }
+      }
+    }
+  },
+  "raw_observations": {
+    "summary": {
+      "code": "DTSZ05",
+      "subzone": "RAFFLES PLACE",
+      "planning_area": "DOWNTOWN CORE",
+      "region": "CENTRAL REGION",
+      "area_sqm": 188767,
+      "building_count": 41,
+      "median_eui": 175.5,
+      "median_carbon": 70.5,
+      "median_gpr": 14,
+      "total_gfa": 1330306,
+      "dominant_typology": "Office",
+      "dominant_zoning": "COMMERCIAL",
+      "typology_counts": {
+        "Office": 32,
+        "Mixed Development": 7,
+        "Hotel": 1,
+        "Retail": 1
+      },
+      "zoning_counts": {
+        "COMMERCIAL": 30,
+        "ROAD": 9,
+        "WHITE": 1,
+        "PARK": 1
+      },
+      "district_counts": {
+        "City-wide": 41
+      },
+      "hdb_building_count": 0,
+      "hdb_postcode_count": 0,
+      "hdb_blocks_per_sqkm": 0,
+      "ses_household_year": 2024,
+      "ses_electricity_kwh_month": 488.1,
+      "ses_public_housing_kwh_month": 338.7,
+      "ses_all_dwellings_kwh_month": 488.1,
+      "ses_town_gas_kwh_month": 48.3,
+      "ses_residential_carbon_kg_year_proxy": 2354.6,
+      "residential_energy_exposure_score": 0,
+      "green_mark_count": 108,
+      "green_mark_bca_matched_count": 25,
+      "green_mark_bca_share": 0.61,
+      "green_mark_per_100_bca": 263.4,
+      "green_mark_awards": {
+        "Certified": 31,
+        "GoldPlus": 27,
+        "Gold": 26,
+        "Platinum": 24
+      },
+      "green_mark_latest_year": 2021,
+      "green_mark_median_year": 2017,
+      "green_mark_high_award_count": 51,
+      "green_mark_high_award_share": 0.472,
+      "green_mark_readiness_score": 1,
+      "green_mark_sample_names": [
+        "Maybank Tower",
+        "Straits Trading Building",
+        "Republic Plaza (2nd recertification)",
+        "BNP Paribas Singapore Branch",
+        "McDonald's Clifford Centre (CLIF)",
+        "55 Market Street",
+        "DBS Treasures Raffles Place Branch",
+        "Tenant Service Centre @ Six Battery Road"
+      ],
+      "tree_count": 334,
+      "trees_per_ha": 17.69,
+      "trees_per_sqkm": 1769.4,
+      "tree_mean_height_m": 9.7,
+      "tree_median_height_m": 9,
+      "tree_median_age_yr": 7,
+      "large_tree_count": 72,
+      "xs_tree_count": 125,
+      "large_tree_share": 0.216,
+      "xs_tree_share": 0.374,
+      "tall_tree_share": 0.368,
+      "tree_species_count": 31,
+      "dominant_tree_name": "Golden Myrtle",
+      "dominant_tree_species": [
+        {
+          "species_id": "1907",
+          "count": 37,
+          "name": "Xanthostemon chrysanthus",
+          "common_name": "Golden Myrtle"
+        },
+        {
+          "species_id": "1763",
+          "count": 36,
+          "name": "Peltophorum pterocarpum",
+          "common_name": "Jemerlang Laut"
+        },
+        {
+          "species_id": "1406",
+          "count": 30,
+          "name": "Agathis borneensis",
+          "common_name": "Malayan Kauri"
+        },
+        {
+          "species_id": "1388",
+          "count": 26,
+          "name": "Roystonea oleracea",
+          "common_name": "Palmiste"
+        },
+        {
+          "species_id": "1848",
+          "count": 26,
+          "name": "Sterculia parviflora",
+          "common_name": "Kelumpang Burong"
+        }
+      ],
+      "tree_maturity_score": 0.887,
+      "tree_shade_proxy_score": 0.681,
+      "urban_type": "employment / mixed-use"
+    },
+    "buildings": [
+      {
+        "eui": 182.4,
+        "access_score": 1,
+        "green_score": 0.0049
+      },
+      {
+        "eui": 215,
+        "access_score": 1,
+        "green_score": 0.0012
+      },
+      {
+        "eui": 141.3,
+        "access_score": 1,
+        "green_score": 0.0014
+      },
+      {
+        "eui": 155.1,
+        "access_score": 1,
+        "green_score": 0.0008
+      },
+      {
+        "eui": 160,
+        "access_score": 1,
+        "green_score": 0.0007
+      },
+      {
+        "eui": 118.6,
+        "access_score": 1,
+        "green_score": 0.0019
+      },
+      {
+        "eui": 141.2,
+        "access_score": 1,
+        "green_score": 0.0011
+      },
+      {
+        "eui": 175.5,
+        "access_score": 1,
+        "green_score": 0.0011
+      },
+      {
+        "eui": 109.6,
+        "access_score": 1,
+        "green_score": 0.001
+      },
+      {
+        "eui": 211.5,
+        "access_score": 1,
+        "green_score": 0.002
+      },
+      {
+        "eui": 186.8,
+        "access_score": 1,
+        "green_score": 0.0006
+      },
+      {
+        "eui": 168.5,
+        "access_score": 1,
+        "green_score": 0.0013
+      },
+      {
+        "eui": 165.8,
+        "access_score": 1,
+        "green_score": 0.0007
+      },
+      {
+        "eui": 25.6,
+        "access_score": 1,
+        "green_score": 0.0005
+      },
+      {
+        "eui": 201.9,
+        "access_score": 1,
+        "green_score": 0.0003
+      },
+      {
+        "eui": 125.7,
+        "access_score": 1,
+        "green_score": 0.0003
+      },
+      {
+        "eui": 150.4,
+        "access_score": 1,
+        "green_score": 0.0009
+      },
+      {
+        "eui": 124.1,
+        "access_score": 0.987,
+        "green_score": 0
+      },
+      {
+        "eui": 571.2,
+        "access_score": 0.902,
+        "green_score": 0
+      },
+      {
+        "eui": 191.1,
+        "access_score": 0.88,
+        "green_score": 0
+      },
+      {
+        "eui": 201,
+        "access_score": 0.855,
+        "green_score": 0
+      },
+      {
+        "eui": 160,
+        "access_score": 0.872,
+        "green_score": 0
+      },
+      {
+        "eui": 224.3,
+        "access_score": 0.859,
+        "green_score": 0
+      },
+      {
+        "eui": 183.1,
+        "access_score": 0.921,
+        "green_score": 0
+      },
+      {
+        "eui": 222.8,
+        "access_score": 0.921,
+        "green_score": 0
+      },
+      {
+        "eui": 50.6,
+        "access_score": 0.95,
+        "green_score": 0
+      },
+      {
+        "eui": 211,
+        "access_score": 0.96,
+        "green_score": 0
+      },
+      {
+        "eui": 237.7,
+        "access_score": 0.954,
+        "green_score": 0
+      },
+      {
+        "eui": 151.1,
+        "access_score": 0.9,
+        "green_score": 0
+      },
+      {
+        "eui": 173.1,
+        "access_score": 0.903,
+        "green_score": 0
+      },
+      {
+        "eui": 251,
+        "access_score": 0.901,
+        "green_score": 0
+      },
+      {
+        "eui": 457.8,
+        "access_score": 0.9,
+        "green_score": 0
+      },
+      {
+        "eui": 144,
+        "access_score": 0.903,
+        "green_score": 0
+      },
+      {
+        "eui": 184.6,
+        "access_score": 0.89,
+        "green_score": 0
+      },
+      {
+        "eui": 250,
+        "access_score": 0.922,
+        "green_score": 0
+      },
+      {
+        "eui": 74.7,
+        "access_score": 0.909,
+        "green_score": 0
+      },
+      {
+        "eui": 233.4,
+        "access_score": 0.913,
+        "green_score": 0
+      },
+      {
+        "eui": 242.4,
+        "access_score": 0.939,
+        "green_score": 0
+      },
+      {
+        "eui": 316,
+        "access_score": 0.983,
+        "green_score": 0
+      },
+      {
+        "eui": 127.1,
+        "access_score": 0.967,
+        "green_score": 0
+      },
+      {
+        "eui": 116,
+        "access_score": 0.987,
+        "green_score": 0
+      }
+    ],
+    "external": {}
+  },
+  "constraints": {
+    "budget": false
+  },
+  "metadata": {
+    "engine_version": "machiavelli-v26-modular",
+    "source_hash": "07c32ae5b857cc52ade743d7d199bad1dece315fd1f35fdc39894d6796e53310",
+    "input_boundary": "raw-observation/dynamic-decision"
+  }
+}

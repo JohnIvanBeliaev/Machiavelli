@@ -1,0 +1,2300 @@
+{
+  "schemaVersion": "revision-vertical-slice-v0.2",
+  "engineVersion": "machiavelli-v26-modular",
+  "case": {
+    "caseId": "RVS_QTSZ12_CLIMATE_TO_BALANCED_BASELINE",
+    "subzoneId": "QTSZ12",
+    "stateFrom": {
+      "priorityProfileId": "Climate-first",
+      "scenarioId": "baseline"
+    },
+    "stateTo": {
+      "priorityProfileId": "Balanced",
+      "scenarioId": "baseline"
+    },
+    "selectionRationale": "Verified non-tie priority transition; original winner has four components and clean traces.",
+    "acceptanceRule": "PREFERRED_RECOVERY",
+    "maxRevisionOperations": 1,
+    "maxBundleSize": 4
+  },
+  "originalAlternative": "Deep green",
+  "newFixedBundleWinner": "Balanced",
+  "originalExecutionId": "mx-mt0av064-3",
+  "changedExecutionId": "mx-mt0av06a-3",
+  "manifest": {
+    "schemaVersion": "alternative-manifest-v0.1",
+    "representationIndependent": true,
+    "alternatives": {
+      "Climate package": {
+        "alternativeId": "Climate package",
+        "interventions": [
+          {
+            "interventionId": "shading_trees",
+            "displayName": "Shading + trees",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -8,
+                -5,
+                -2
+              ],
+              "heat_delta": [
+                -2.8,
+                -2.2,
+                -1.5
+              ],
+              "green_delta": [
+                4,
+                3,
+                1.5
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "CFD SG: -2.2°C measured, NParks"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "additional_canopy_m2",
+                "affected_shade_area_m2"
+              ],
+              "requiredEvidence": [
+                "baseline_canopy_or_shade",
+                "planting_or_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "cool_roof",
+            "displayName": "Cool roof",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -5,
+                -3,
+                -1
+              ],
+              "heat_delta": [
+                -2.5,
+                -1.3,
+                -0.8
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "Mughal 2020: -1.3°C air temp"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "treated_roof_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_roof_geometry",
+                "treatment_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "green_corridors",
+            "displayName": "Green corridors",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -4,
+                -2,
+                -0.5
+              ],
+              "heat_delta": [
+                -2.2,
+                -1.8,
+                -1
+              ],
+              "green_delta": [
+                3,
+                2,
+                1
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "SMU 2024: park cool island 300m"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "green_area_m2",
+                "corridor_length_m"
+              ],
+              "requiredEvidence": [
+                "corridor_geometry",
+                "allocation_or_continuity_rule"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      },
+      "Energy package": {
+        "alternativeId": "Energy package",
+        "interventions": [
+          {
+            "interventionId": "hvac_upgrade",
+            "displayName": "HVAC upgrade",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -17.5,
+                -12
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "high",
+              "lock": true,
+              "source": "BCA Republic Plaza 17.5%; range 12–25%"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "equipment_capacity"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "smart_controls",
+            "displayName": "Smart controls",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -20,
+                -12
+              ],
+              "heat_delta": [
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "Mughal 2020 thermostat shift"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "controlled_floor_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "control_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "envelope_retrofit",
+            "displayName": "Envelope retrofit",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -20,
+                -15,
+                -8
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "high",
+              "lock": false,
+              "source": "BCA: double-glazing + insulation"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "eligible_buildings_count",
+                "facade_area_m2"
+              ],
+              "requiredEvidence": [
+                "building_level_GFA",
+                "retrofit_eligibility_rule"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      },
+      "Deep green": {
+        "alternativeId": "Deep green",
+        "interventions": [
+          {
+            "interventionId": "shading_trees",
+            "displayName": "Shading + trees",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -8,
+                -5,
+                -2
+              ],
+              "heat_delta": [
+                -2.8,
+                -2.2,
+                -1.5
+              ],
+              "green_delta": [
+                4,
+                3,
+                1.5
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "CFD SG: -2.2°C measured, NParks"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "additional_canopy_m2",
+                "affected_shade_area_m2"
+              ],
+              "requiredEvidence": [
+                "baseline_canopy_or_shade",
+                "planting_or_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "green_corridors",
+            "displayName": "Green corridors",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -4,
+                -2,
+                -0.5
+              ],
+              "heat_delta": [
+                -2.2,
+                -1.8,
+                -1
+              ],
+              "green_delta": [
+                3,
+                2,
+                1
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "SMU 2024: park cool island 300m"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "green_area_m2",
+                "corridor_length_m"
+              ],
+              "requiredEvidence": [
+                "corridor_geometry",
+                "allocation_or_continuity_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "cool_roof",
+            "displayName": "Cool roof",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -5,
+                -3,
+                -1
+              ],
+              "heat_delta": [
+                -2.5,
+                -1.3,
+                -0.8
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "Mughal 2020: -1.3°C air temp"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "treated_roof_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_roof_geometry",
+                "treatment_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "district_cooling",
+            "displayName": "District cooling",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -40,
+                -30,
+                -20
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "vhigh",
+              "lock": true,
+              "source": "BCA: up to 40% savings"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "connected_GFA_m2",
+                "service_area_m2",
+                "corridor_length_m"
+              ],
+              "requiredEvidence": [
+                "service_area_or_network_geometry",
+                "connection_rule"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      },
+      "Balanced": {
+        "alternativeId": "Balanced",
+        "interventions": [
+          {
+            "interventionId": "smart_controls",
+            "displayName": "Smart controls",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -20,
+                -12
+              ],
+              "heat_delta": [
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "Mughal 2020 thermostat shift"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "controlled_floor_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "control_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "shading_trees",
+            "displayName": "Shading + trees",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -8,
+                -5,
+                -2
+              ],
+              "heat_delta": [
+                -2.8,
+                -2.2,
+                -1.5
+              ],
+              "green_delta": [
+                4,
+                3,
+                1.5
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "CFD SG: -2.2°C measured, NParks"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "additional_canopy_m2",
+                "affected_shade_area_m2"
+              ],
+              "requiredEvidence": [
+                "baseline_canopy_or_shade",
+                "planting_or_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "hvac_upgrade",
+            "displayName": "HVAC upgrade",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -17.5,
+                -12
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "high",
+              "lock": true,
+              "source": "BCA Republic Plaza 17.5%; range 12–25%"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "equipment_capacity"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "mixed_use_zoning",
+            "displayName": "Mixed-use zoning",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                0,
+                0,
+                0
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "URA density/access",
+              "access_bonus": 0.15,
+              "equity_bonus": 0.12
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "NOT_REVISION_READY",
+            "allowedActions": [
+              "KEEP"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "added_GFA_m2",
+                "programme_GFA_by_use"
+              ],
+              "requiredEvidence": [
+                "planning_authority",
+                "GPR_GFA_conversion",
+                "allowed_zoning_transition"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      },
+      "Quick wins": {
+        "alternativeId": "Quick wins",
+        "interventions": [
+          {
+            "interventionId": "smart_controls",
+            "displayName": "Smart controls",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -20,
+                -12
+              ],
+              "heat_delta": [
+                -0.5,
+                -0.3,
+                -0.1
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "Mughal 2020 thermostat shift"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "controlled_floor_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "control_coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "cool_roof",
+            "displayName": "Cool roof",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -5,
+                -3,
+                -1
+              ],
+              "heat_delta": [
+                -2.5,
+                -1.3,
+                -0.8
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "low",
+              "lock": false,
+              "source": "Mughal 2020: -1.3°C air temp"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "treated_roof_area_m2"
+              ],
+              "requiredEvidence": [
+                "eligible_roof_geometry",
+                "treatment_rule"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      },
+      "Transformative": {
+        "alternativeId": "Transformative",
+        "interventions": [
+          {
+            "interventionId": "district_cooling",
+            "displayName": "District cooling",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -40,
+                -30,
+                -20
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "vhigh",
+              "lock": true,
+              "source": "BCA: up to 40% savings"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "connected_GFA_m2",
+                "service_area_m2",
+                "corridor_length_m"
+              ],
+              "requiredEvidence": [
+                "service_area_or_network_geometry",
+                "connection_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "hvac_upgrade",
+            "displayName": "HVAC upgrade",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -25,
+                -17.5,
+                -12
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "high",
+              "lock": true,
+              "source": "BCA Republic Plaza 17.5%; range 12–25%"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "equipment_capacity"
+              ],
+              "requiredEvidence": [
+                "eligible_building_GFA",
+                "coverage_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "green_corridors",
+            "displayName": "Green corridors",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -4,
+                -2,
+                -0.5
+              ],
+              "heat_delta": [
+                -2.2,
+                -1.8,
+                -1
+              ],
+              "green_delta": [
+                3,
+                2,
+                1
+              ],
+              "capex": "med",
+              "lock": false,
+              "source": "SMU 2024: park cool island 300m"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "green_area_m2",
+                "corridor_length_m"
+              ],
+              "requiredEvidence": [
+                "corridor_geometry",
+                "allocation_or_continuity_rule"
+              ]
+            }
+          },
+          {
+            "interventionId": "envelope_retrofit",
+            "displayName": "Envelope retrofit",
+            "state": "active",
+            "parameters": {
+              "eui_pct": [
+                -20,
+                -15,
+                -8
+              ],
+              "heat_delta": [
+                0,
+                0,
+                0
+              ],
+              "green_delta": [
+                0,
+                0,
+                0
+              ],
+              "capex": "high",
+              "lock": false,
+              "source": "BCA: double-glazing + insulation"
+            },
+            "dependencies": [],
+            "constraints": [],
+            "readiness": "PARTIALLY_DEFINED",
+            "allowedActions": [
+              "KEEP",
+              "REMOVE",
+              "ADD"
+            ],
+            "physicalTranslation": {
+              "status": "NOT_AVAILABLE",
+              "source": null,
+              "method": null,
+              "unit": null,
+              "confidence": "NOT_ASSESSABLE",
+              "quantityCandidates": [
+                "retrofit_GFA_m2",
+                "eligible_buildings_count",
+                "facade_area_m2"
+              ],
+              "requiredEvidence": [
+                "building_level_GFA",
+                "retrofit_eligibility_rule"
+              ]
+            }
+          }
+        ],
+        "dependencies": [],
+        "constraints": [],
+        "metadata": {
+          "source": "authoritative E.portfolios mirror",
+          "numericalAuthority": false
+        }
+      }
+    },
+    "interventionLibrary": {
+      "HVAC upgrade": {
+        "id": "hvac_upgrade",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Smart controls": {
+        "id": "smart_controls",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Shading + trees": {
+        "id": "shading_trees",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Cool roof": {
+        "id": "cool_roof",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "District cooling": {
+        "id": "district_cooling",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Green corridors": {
+        "id": "green_corridors",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Envelope retrofit": {
+        "id": "envelope_retrofit",
+        "readiness": "PARTIALLY_DEFINED",
+        "allowedActions": [
+          "KEEP",
+          "REMOVE",
+          "ADD"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      },
+      "Mixed-use zoning": {
+        "id": "mixed_use_zoning",
+        "readiness": "NOT_REVISION_READY",
+        "allowedActions": [
+          "KEEP"
+        ],
+        "physicalTranslationStatus": "NOT_AVAILABLE"
+      }
+    }
+  },
+  "diagnosis": {
+    "schemaVersion": "revision-diagnosis-v0.1",
+    "originalAlternative": "Deep green",
+    "stateFrom": {
+      "subzoneId": "QTSZ12",
+      "scenarioId": "baseline",
+      "priorityProfileId": "Climate-first"
+    },
+    "stateTo": {
+      "subzoneId": "QTSZ12",
+      "scenarioId": "baseline",
+      "priorityProfileId": "Balanced"
+    },
+    "preferredBefore": [
+      "Deep green"
+    ],
+    "preferredAfter": [
+      "Balanced"
+    ],
+    "preferredSetChanged": true,
+    "alternativeFeasibleBefore": true,
+    "alternativeFeasibleAfter": true,
+    "scoreBefore": 31.159008165486966,
+    "scoreAfter": 31.854564544931037,
+    "rankBefore": 1,
+    "rankAfter": 4,
+    "changedDecisionDrivers": [
+      {
+        "nodeId": "intervention.shading_+_trees.weightedContribution.eui",
+        "before": 1.1316510481886142,
+        "after": 2.829127620471535,
+        "delta": 1.697476572282921
+      },
+      {
+        "nodeId": "intervention.shading_+_trees.weightedContribution.carbon",
+        "before": 2.2633020963772283,
+        "after": 2.829127620471535,
+        "delta": 0.5658255240943069
+      },
+      {
+        "nodeId": "intervention.shading_+_trees.weightedContribution.heat",
+        "before": 8.924026641286828,
+        "after": 3.7183444338695115,
+        "delta": -5.205682207417317
+      },
+      {
+        "nodeId": "intervention.shading_+_trees.weightedContribution.green",
+        "before": 9.494395351018667,
+        "after": 4.747197675509334,
+        "delta": -4.747197675509334
+      },
+      {
+        "nodeId": "intervention.green_corridors.weightedContribution.eui",
+        "before": 0.45318132701552627,
+        "after": 1.1329533175388156,
+        "delta": 0.6797719905232893
+      },
+      {
+        "nodeId": "intervention.green_corridors.weightedContribution.carbon",
+        "before": 0.9063626540310525,
+        "after": 1.1329533175388156,
+        "delta": 0.22659066350776302
+      },
+      {
+        "nodeId": "intervention.green_corridors.weightedContribution.heat",
+        "before": 7.309878658114561,
+        "after": 3.0457827742144006,
+        "delta": -4.264095883900161
+      },
+      {
+        "nodeId": "intervention.green_corridors.weightedContribution.green",
+        "before": 6.336880806840889,
+        "after": 3.1684404034204445,
+        "delta": -3.1684404034204445
+      },
+      {
+        "nodeId": "intervention.cool_roof.weightedContribution.eui",
+        "before": 0.8922369177688328,
+        "after": 2.230592294422082,
+        "delta": 1.338355376653249
+      },
+      {
+        "nodeId": "intervention.cool_roof.weightedContribution.carbon",
+        "before": 1.7844738355376657,
+        "after": 2.230592294422082,
+        "delta": 0.44611845888441626
+      },
+      {
+        "nodeId": "intervention.cool_roof.weightedContribution.heat",
+        "before": 6.929436800000001,
+        "after": 2.887265333333334,
+        "delta": -4.042171466666668
+      },
+      {
+        "nodeId": "intervention.district_cooling.weightedContribution.eui",
+        "before": 5.312937797787647,
+        "after": 13.282344494469118,
+        "delta": 7.969406696681471
+      },
+      {
+        "nodeId": "intervention.district_cooling.weightedContribution.carbon",
+        "before": 10.625875595575295,
+        "after": 13.282344494469118,
+        "delta": 2.6564688988938236
+      },
+      {
+        "nodeId": "intervention.district_cooling.weightedContribution.economy",
+        "before": 3.334590967386905,
+        "after": 4.1682387092336315,
+        "delta": 0.8336477418467263
+      },
+      {
+        "nodeId": "aggregate.coreScore",
+        "before": 46.53336337168325,
+        "after": 48.60142799522035,
+        "delta": 2.068064623537097
+      },
+      {
+        "nodeId": "aggregate.auxScore",
+        "before": 19.16586712524646,
+        "after": 12.083876788163408,
+        "delta": -7.081990337083052
+      },
+      {
+        "nodeId": "aggregate.mean",
+        "before": 42.42823893471773,
+        "after": 43.123795314161804,
+        "delta": 0.6955563794440707
+      },
+      {
+        "nodeId": "risk.p05",
+        "before": 37.1974697039485,
+        "after": 37.89302608339257,
+        "delta": 0.6955563794440707
+      },
+      {
+        "nodeId": "risk.score",
+        "before": 31.159008165486966,
+        "after": 31.854564544931037,
+        "delta": 0.6955563794440707
+      },
+      {
+        "nodeId": "rank.rank_mean",
+        "before": 1,
+        "after": 4,
+        "delta": 3
+      },
+      {
+        "nodeId": "rank.rank_risk",
+        "before": 1,
+        "after": 4,
+        "delta": 3
+      },
+      {
+        "nodeId": "risk.formal",
+        "before": 31.159008165486966,
+        "after": 31.854564544931037,
+        "delta": 0.6955563794440707
+      },
+      {
+        "nodeId": "rank.formalRisk",
+        "before": 1,
+        "after": 4,
+        "delta": 3
+      }
+    ],
+    "interventionStatuses": [
+      {
+        "interventionId": "Shading + trees",
+        "structuralStatus": "KEPT",
+        "decisionRole": "SUPPORT_WEAKENED",
+        "alternativeFeasibility": "FEASIBLE",
+        "weightedContributionShift": -7.689577786549423,
+        "contributionBefore": 14.088683881785737,
+        "contributionAfter": 14.088683881785737,
+        "contributionDelta": 0
+      },
+      {
+        "interventionId": "Green corridors",
+        "structuralStatus": "KEPT",
+        "decisionRole": "SUPPORT_WEAKENED",
+        "alternativeFeasibility": "FEASIBLE",
+        "weightedContributionShift": -6.526173633289554,
+        "contributionBefore": 8.451367550498075,
+        "contributionAfter": 8.451367550498075,
+        "contributionDelta": 0
+      },
+      {
+        "interventionId": "Cool roof",
+        "structuralStatus": "KEPT",
+        "decisionRole": "SUPPORT_WEAKENED",
+        "alternativeFeasibility": "FEASIBLE",
+        "weightedContributionShift": -2.2576976311290027,
+        "contributionBefore": 7.321184588844164,
+        "contributionAfter": 7.321184588844164,
+        "contributionDelta": 0
+      },
+      {
+        "interventionId": "District cooling",
+        "structuralStatus": "KEPT",
+        "decisionRole": "SUPPORT_STRENGTHENED",
+        "alternativeFeasibility": "FEASIBLE",
+        "weightedContributionShift": 11.45952333742202,
+        "contributionBefore": 30.732927698171867,
+        "contributionAfter": 30.732927698171867,
+        "contributionDelta": 0
+      }
+    ],
+    "implicatedExecutionPaths": [
+      "intervention.shading_+_trees.weightedContribution.eui",
+      "intervention.shading_+_trees.weightedContribution.carbon",
+      "intervention.shading_+_trees.weightedContribution.heat",
+      "intervention.shading_+_trees.weightedContribution.green",
+      "intervention.green_corridors.weightedContribution.eui",
+      "intervention.green_corridors.weightedContribution.carbon",
+      "intervention.green_corridors.weightedContribution.heat",
+      "intervention.green_corridors.weightedContribution.green",
+      "intervention.cool_roof.weightedContribution.eui",
+      "intervention.cool_roof.weightedContribution.carbon",
+      "intervention.cool_roof.weightedContribution.heat",
+      "intervention.district_cooling.weightedContribution.eui",
+      "intervention.district_cooling.weightedContribution.carbon",
+      "intervention.district_cooling.weightedContribution.economy",
+      "aggregate.coreScore",
+      "aggregate.auxScore",
+      "aggregate.mean",
+      "risk.p05",
+      "risk.score",
+      "rank.rank_mean",
+      "rank.rank_risk",
+      "risk.formal",
+      "rank.formalRisk"
+    ]
+  },
+  "marginDecomposition": {
+    "schemaVersion": "margin-decomposition-v0.1",
+    "alternativeA": "Deep green",
+    "alternativeB": "Balanced",
+    "marginBefore": 5.335163974381558,
+    "marginAfter": -8.418074961440198,
+    "deltaMargin": -13.753238935821756,
+    "terms": [
+      {
+        "nodeId": "aggregate.coreScore",
+        "aBefore": 46.53336337168325,
+        "bBefore": 39.759891709491754,
+        "aAfter": 48.60142799522035,
+        "bAfter": 56.24046668919303,
+        "marginBefore": 6.773471662191497,
+        "marginAfter": -7.6390386939726795,
+        "deltaMargin": -14.412510356164177
+      },
+      {
+        "nodeId": "aggregate.auxScore",
+        "aBefore": 19.16586712524646,
+        "bBefore": 21.9811133817879,
+        "aAfter": 12.083876788163408,
+        "bAfter": 24.916490598586257,
+        "marginBefore": -2.815246256541439,
+        "marginAfter": -12.832613810422849,
+        "deltaMargin": -10.01736755388141
+      },
+      {
+        "nodeId": "aggregate.auxShift",
+        "aBefore": -4.105124436965518,
+        "bBefore": -2.666816749155579,
+        "aAfter": -5.4776326810585445,
+        "bAfter": -4.698596413591019,
+        "marginBefore": -1.4383076878099388,
+        "marginAfter": -0.7790362674675251,
+        "deltaMargin": 0.6592714203424137
+      },
+      {
+        "nodeId": "aggregate.mean",
+        "aBefore": 42.42823893471773,
+        "bBefore": 37.093074960336175,
+        "aAfter": 43.123795314161804,
+        "bAfter": 51.54187027560201,
+        "marginBefore": 5.335163974381558,
+        "marginAfter": -8.418074961440205,
+        "deltaMargin": -13.753238935821763
+      },
+      {
+        "nodeId": "risk.p05",
+        "aBefore": 37.1974697039485,
+        "bBefore": 31.862305729566945,
+        "aAfter": 37.89302608339257,
+        "bAfter": 46.311101044832775,
+        "marginBefore": 5.335163974381555,
+        "marginAfter": -8.418074961440205,
+        "deltaMargin": -13.75323893582176
+      },
+      {
+        "nodeId": "risk.lowerTail",
+        "aBefore": 35.732854319333114,
+        "bBefore": 30.39769034495156,
+        "aAfter": 36.428410698777185,
+        "bAfter": 44.84648566021739,
+        "marginBefore": 5.335163974381555,
+        "marginAfter": -8.418074961440205,
+        "deltaMargin": -13.75323893582176
+      },
+      {
+        "nodeId": "risk.score",
+        "aBefore": 31.159008165486966,
+        "bBefore": 25.823844191105408,
+        "aAfter": 31.854564544931037,
+        "bAfter": 40.272639506371235,
+        "marginBefore": 5.335163974381558,
+        "marginAfter": -8.418074961440198,
+        "deltaMargin": -13.753238935821756
+      },
+      {
+        "nodeId": "risk.formal",
+        "aBefore": 31.159008165486966,
+        "bBefore": 25.823844191105408,
+        "aAfter": 31.854564544931037,
+        "bAfter": 40.272639506371235,
+        "marginBefore": 5.335163974381558,
+        "marginAfter": -8.418074961440198,
+        "deltaMargin": -13.753238935821756
+      }
+    ],
+    "reconciliation": {
+      "authoritativeNode": "risk.formal",
+      "reconstructedDelta": -13.753238935821756,
+      "residual": 0,
+      "tolerance": 1e-8,
+      "valid": true
+    }
+  },
+  "policy": {
+    "maxRevisionOperations": 1,
+    "maxBundleSize": 4,
+    "enableSwap": true,
+    "wRemove": 1,
+    "wAdd": 1,
+    "wSwap": 1,
+    "wModify": 1,
+    "acceptanceRule": "PREFERRED_RECOVERY",
+    "authority": "PREDECLARED_PHASE_2_POLICY"
+  },
+  "candidates": [
+    {
+      "candidateId": "deep_green__R01",
+      "parentAlternativeId": "Deep green",
+      "operations": [],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "modelExecutionId": "mx-mt0av06j-3",
+      "feasible": true,
+      "score": 31.854564544931037,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [],
+      "addedInterventions": [],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R01.json",
+      "nRemoved": 0,
+      "nAdded": 0,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 0,
+      "revisionDistance": 0
+    },
+    {
+      "candidateId": "deep_green__R02",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "REMOVE__shading_trees",
+          "type": "REMOVE",
+          "interventionId": "Shading + trees",
+          "parameterId": null,
+          "oldValue": "active",
+          "newValue": null,
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "allowedRange": null,
+          "reason": "bounded removal"
+        }
+      ],
+      "interventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "modelExecutionId": "mx-mt0av06p-3",
+      "feasible": true,
+      "score": 23.17237517001395,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Shading + trees"
+      ],
+      "addedInterventions": [],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R02.json",
+      "nRemoved": 1,
+      "nAdded": 0,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 0,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R03",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "REMOVE__green_corridors",
+          "type": "REMOVE",
+          "interventionId": "Green corridors",
+          "parameterId": null,
+          "oldValue": "active",
+          "newValue": null,
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "allowedRange": null,
+          "reason": "bounded removal"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling"
+      ],
+      "modelExecutionId": "mx-mt0av06v-3",
+      "feasible": true,
+      "score": 26.86436248651975,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Green corridors"
+      ],
+      "addedInterventions": [],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R03.json",
+      "nRemoved": 1,
+      "nAdded": 0,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 0,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R04",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "REMOVE__cool_roof",
+          "type": "REMOVE",
+          "interventionId": "Cool roof",
+          "parameterId": null,
+          "oldValue": "active",
+          "newValue": null,
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "allowedRange": null,
+          "reason": "bounded removal"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling"
+      ],
+      "modelExecutionId": "mx-mt0av06z-3",
+      "feasible": true,
+      "score": 25.608382111080168,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Cool roof"
+      ],
+      "addedInterventions": [],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R04.json",
+      "nRemoved": 1,
+      "nAdded": 0,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 0,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R05",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "REMOVE__district_cooling",
+          "type": "REMOVE",
+          "interventionId": "District cooling",
+          "parameterId": null,
+          "oldValue": "active",
+          "newValue": null,
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "allowedRange": null,
+          "reason": "bounded removal"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof"
+      ],
+      "modelExecutionId": "mx-mt0av074-3",
+      "feasible": true,
+      "score": 18.34934309794849,
+      "rank": 5,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof"
+      ],
+      "removedInterventions": [
+        "District cooling"
+      ],
+      "addedInterventions": [],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R05.json",
+      "nRemoved": 1,
+      "nAdded": 0,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 0,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R06",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__shading_trees__hvac_upgrade",
+          "type": "SWAP",
+          "removeInterventionId": "Shading + trees",
+          "addInterventionId": "HVAC upgrade",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling",
+        "HVAC upgrade"
+      ],
+      "modelExecutionId": "mx-mt0av07f-3",
+      "feasible": true,
+      "score": 31.59746029160253,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Shading + trees"
+      ],
+      "addedInterventions": [
+        "HVAC upgrade"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R06.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R07",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__shading_trees__smart_controls",
+          "type": "SWAP",
+          "removeInterventionId": "Shading + trees",
+          "addInterventionId": "Smart controls",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling",
+        "Smart controls"
+      ],
+      "modelExecutionId": "mx-mt0av07k-3",
+      "feasible": true,
+      "score": 43.826109517439605,
+      "rank": 1,
+      "preferredStatus": "PREFERRED",
+      "retainedInterventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Shading + trees"
+      ],
+      "addedInterventions": [
+        "Smart controls"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R07.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R08",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__shading_trees__envelope_retrofit",
+          "type": "SWAP",
+          "removeInterventionId": "Shading + trees",
+          "addInterventionId": "Envelope retrofit",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling",
+        "Envelope retrofit"
+      ],
+      "modelExecutionId": "mx-mt0av07p-3",
+      "feasible": true,
+      "score": 38.13227728564509,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Green corridors",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Shading + trees"
+      ],
+      "addedInterventions": [
+        "Envelope retrofit"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R08.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R09",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__green_corridors__hvac_upgrade",
+          "type": "SWAP",
+          "removeInterventionId": "Green corridors",
+          "addInterventionId": "HVAC upgrade",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling",
+        "HVAC upgrade"
+      ],
+      "modelExecutionId": "mx-mt0av07u-3",
+      "feasible": true,
+      "score": 35.66237055712308,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Green corridors"
+      ],
+      "addedInterventions": [
+        "HVAC upgrade"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R09.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R10",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__green_corridors__smart_controls",
+          "type": "SWAP",
+          "removeInterventionId": "Green corridors",
+          "addInterventionId": "Smart controls",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling",
+        "Smart controls"
+      ],
+      "modelExecutionId": "mx-mt0av07y-3",
+      "feasible": true,
+      "score": 47.89101978296014,
+      "rank": 1,
+      "preferredStatus": "PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Green corridors"
+      ],
+      "addedInterventions": [
+        "Smart controls"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R10.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R11",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__green_corridors__envelope_retrofit",
+          "type": "SWAP",
+          "removeInterventionId": "Green corridors",
+          "addInterventionId": "Envelope retrofit",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling",
+        "Envelope retrofit"
+      ],
+      "modelExecutionId": "mx-mt0av083-3",
+      "feasible": true,
+      "score": 42.19718755116563,
+      "rank": 1,
+      "preferredStatus": "PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Cool roof",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Green corridors"
+      ],
+      "addedInterventions": [
+        "Envelope retrofit"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R11.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R12",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__cool_roof__hvac_upgrade",
+          "type": "SWAP",
+          "removeInterventionId": "Cool roof",
+          "addInterventionId": "HVAC upgrade",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling",
+        "HVAC upgrade"
+      ],
+      "modelExecutionId": "mx-mt0av088-3",
+      "feasible": true,
+      "score": 33.62561004423762,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Cool roof"
+      ],
+      "addedInterventions": [
+        "HVAC upgrade"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R12.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R13",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__cool_roof__smart_controls",
+          "type": "SWAP",
+          "removeInterventionId": "Cool roof",
+          "addInterventionId": "Smart controls",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling",
+        "Smart controls"
+      ],
+      "modelExecutionId": "mx-mt0av08c-3",
+      "feasible": true,
+      "score": 45.85425927007468,
+      "rank": 1,
+      "preferredStatus": "PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Cool roof"
+      ],
+      "addedInterventions": [
+        "Smart controls"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R13.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R14",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__cool_roof__envelope_retrofit",
+          "type": "SWAP",
+          "removeInterventionId": "Cool roof",
+          "addInterventionId": "Envelope retrofit",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling",
+        "Envelope retrofit"
+      ],
+      "modelExecutionId": "mx-mt0av08h-3",
+      "feasible": true,
+      "score": 40.16042703828016,
+      "rank": 2,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "District cooling"
+      ],
+      "removedInterventions": [
+        "Cool roof"
+      ],
+      "addedInterventions": [
+        "Envelope retrofit"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R14.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R15",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__district_cooling__hvac_upgrade",
+          "type": "SWAP",
+          "removeInterventionId": "District cooling",
+          "addInterventionId": "HVAC upgrade",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof",
+        "HVAC upgrade"
+      ],
+      "modelExecutionId": "mx-mt0av08m-3",
+      "feasible": true,
+      "score": 23.857426427310195,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof"
+      ],
+      "removedInterventions": [
+        "District cooling"
+      ],
+      "addedInterventions": [
+        "HVAC upgrade"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R15.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R16",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__district_cooling__smart_controls",
+          "type": "SWAP",
+          "removeInterventionId": "District cooling",
+          "addInterventionId": "Smart controls",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof",
+        "Smart controls"
+      ],
+      "modelExecutionId": "mx-mt0av08q-3",
+      "feasible": true,
+      "score": 36.5142782692717,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof"
+      ],
+      "removedInterventions": [
+        "District cooling"
+      ],
+      "addedInterventions": [
+        "Smart controls"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R16.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    },
+    {
+      "candidateId": "deep_green__R17",
+      "parentAlternativeId": "Deep green",
+      "operations": [
+        {
+          "operatorId": "SWAP__district_cooling__envelope_retrofit",
+          "type": "SWAP",
+          "removeInterventionId": "District cooling",
+          "addInterventionId": "Envelope retrofit",
+          "authority": "DECLARED_EXISTING_INTERVENTION_LIBRARY",
+          "reason": "bounded fixed-size local substitution"
+        }
+      ],
+      "interventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof",
+        "Envelope retrofit"
+      ],
+      "modelExecutionId": "mx-mt0av08v-3",
+      "feasible": true,
+      "score": 31.67452087224637,
+      "rank": 4,
+      "preferredStatus": "NOT_PREFERRED",
+      "retainedInterventions": [
+        "Shading + trees",
+        "Green corridors",
+        "Cool roof"
+      ],
+      "removedInterventions": [
+        "District cooling"
+      ],
+      "addedInterventions": [
+        "Envelope retrofit"
+      ],
+      "modifiedInterventions": [],
+      "traceVerification": {
+        "valid": true,
+        "errors": []
+      },
+      "oracleInput": "revision/results/oracle_inputs/deep_green__R17.json",
+      "nRemoved": 1,
+      "nAdded": 1,
+      "nModified": 0,
+      "normalisedParameterChange": 0,
+      "nSwapped": 1,
+      "revisionDistance": 1
+    }
+  ],
+  "outcome": {
+    "status": "REVISION_SET_FOUND",
+    "minimumDistance": 1,
+    "acceptedCandidateIds": [
+      "deep_green__R07",
+      "deep_green__R10",
+      "deep_green__R11",
+      "deep_green__R13"
+    ],
+    "replacementAlternative": "Balanced",
+    "acceptanceRule": "PREFERRED_RECOVERY",
+    "humanSelectionRequired": true
+  },
+  "physicalTranslationStatus": "NOT_AVAILABLE"
+}
